@@ -21,7 +21,7 @@ final class FillChip extends FrameLayout {
         fill = new View(c);
         fill.setBackground(Ui.round(c, Colors.ACCENT, radius));
         addView(fill, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT));
-        label = Widgets.text(c, sp, Colors.WHITE, Widgets.bold());
+        label = Widgets.text(c, sp, Colors.TEXT, Widgets.bold());
         label.setText(text);
         label.setGravity(Gravity.CENTER);
         addView(label, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT));
@@ -41,7 +41,7 @@ final class FillChip extends FrameLayout {
     void set(boolean on, boolean animate) {
         if (animate && on == this.on) return;
         this.on = on;
-        int to = on ? Colors.ON_ACCENT : Colors.WHITE, from = label.getCurrentTextColor();
+        int to = on ? Colors.ON_ACCENT : Colors.TEXT, from = label.getCurrentTextColor();
         fill.animate().cancel();
         if (!animate || !Motion.enabled(getContext())) { fill.setAlpha(on ? 1f : 0f); label.setTextColor(to); return; }
         fill.animate().alpha(on ? 1f : 0f).setDuration(Motion.CONTROL).setInterpolator(Motion.FAST_OUT_SLOW_IN).start();

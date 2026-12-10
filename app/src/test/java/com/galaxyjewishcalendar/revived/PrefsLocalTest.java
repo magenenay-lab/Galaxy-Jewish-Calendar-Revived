@@ -15,7 +15,7 @@ import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
-/** What belongs to this phone only (place, location question, update check) lives apart from the backed-up settings. */
+/** What belongs to this phone only (place, location question) lives apart from the backed-up settings; stale keys from older versions are moved out too. */
 @RunWith(RobolectricTestRunner.class)
 public class PrefsLocalTest {
     private final Context c = RuntimeEnvironment.getApplication();
@@ -28,7 +28,6 @@ public class PrefsLocalTest {
         assertEquals(32.1, p.savedPlace()[0], 0);
         assertEquals("the old placeholder text means no name", "", p.savedPlaceName());
         assertFalse("not carried over: an old backup on a new phone must ask for the permission again", p.askedLocation());
-        assertEquals("0.1.9", p.skippedVersion());
         android.content.SharedPreferences settings = c.getSharedPreferences("settings", Context.MODE_PRIVATE);
         assertFalse("moved out of the backed-up file", settings.contains("lat") || settings.contains("askedLocation") || settings.contains("updSkip"));
         assertFalse("an ordinary setting stays", p.showOtherDate());

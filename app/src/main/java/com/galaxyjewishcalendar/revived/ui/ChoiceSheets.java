@@ -38,7 +38,7 @@ public final class ChoiceSheets {
     public void options(String title, List<Item> items, int selected, OnChoice onChoice) {
         LinearLayout b = sheet.body();
         b.removeAllViews();
-        TextView t = Widgets.text(ctx, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView t = Widgets.text(ctx, 20, Colors.TEXT, Typeface.DEFAULT_BOLD);
         t.setText(title);
         Ui.heading(t);
         t.setPadding(0, Ui.dpi(ctx, 6), 0, Ui.dpi(ctx, 8));
@@ -48,13 +48,13 @@ public final class ChoiceSheets {
             if (it.header) {
                 LinearLayout h = Widgets.row(ctx);
                 h.setPadding(Ui.dpi(ctx, 4), Ui.dpi(ctx, 14), Ui.dpi(ctx, 4), Ui.dpi(ctx, 6));
-                TextView badge = Widgets.text(ctx, 12, Colors.WHITE, Typeface.DEFAULT);
+                TextView badge = Widgets.text(ctx, 12, Colors.TEXT, Typeface.DEFAULT);
                 badge.setText(it.badge);
                 badge.setGravity(Gravity.CENTER);
                 badge.setMinWidth(Ui.dpi(ctx, 30));
                 badge.setMinHeight(Ui.dpi(ctx, 22));
                 badge.setPadding(Ui.dpi(ctx, 6), 0, Ui.dpi(ctx, 6), 0);
-                badge.setBackground(Widgets.ring(ctx, 0xFF1C2029, 0xFF6B7280, 11));
+                badge.setBackground(Widgets.ring(ctx, Colors.RAISED, Colors.FIELD_EDGE, 11));
                 h.addView(badge);
                 TextView name = Widgets.text(ctx, 14, Colors.DISABLED_TEXT, Widgets.bold());
                 name.setText(it.title);
@@ -112,7 +112,7 @@ public final class ChoiceSheets {
         b.removeAllViews();
         LinearLayout top = Widgets.column(ctx); // title, note and the years strip stay put while the rows scroll
         top.setPadding(Ui.dpi(ctx, 20), Ui.dpi(ctx, 4), Ui.dpi(ctx, 20), 0);
-        TextView t = Widgets.text(ctx, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView t = Widgets.text(ctx, 20, Colors.TEXT, Typeface.DEFAULT_BOLD);
         t.setText(title);
         Ui.heading(t);
         t.setPadding(0, Ui.dpi(ctx, 6), 0, Ui.dpi(ctx, 2));
@@ -151,10 +151,10 @@ public final class ChoiceSheets {
             foot.addView(end, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT));
             return;
         }
-        TextView button = Widgets.outline(ctx, moreLabel, Colors.WHITE, 52);
+        TextView button = Widgets.outline(ctx, moreLabel, Colors.TEXT, 52);
         foot.addView(button, Widgets.fill(ctx, 52));
         android.widget.ProgressBar spinner = new android.widget.ProgressBar(ctx);
-        spinner.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(Colors.WHITE));
+        spinner.setIndeterminateTintList(android.content.res.ColorStateList.valueOf(Colors.TEXT));
         spinner.setVisibility(View.GONE);
         spinner.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         FrameLayout.LayoutParams sp = new FrameLayout.LayoutParams(Ui.dpi(ctx, 20), Ui.dpi(ctx, 20), Gravity.START | Gravity.CENTER_VERTICAL);
@@ -322,7 +322,7 @@ public final class ChoiceSheets {
 
     private View divider() {
         View d = new View(ctx);
-        d.setBackgroundColor(0x1FFFFFFF);
+        d.setBackgroundColor(Colors.HAIRLINE);
         d.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, Ui.dpi(ctx, 1));
         lp.setMargins(Ui.dpi(ctx, 20), 0, Ui.dpi(ctx, 20), 0);
@@ -340,7 +340,7 @@ public final class ChoiceSheets {
         LinearLayout date = Widgets.column(ctx); // the date as it is read first, and under it the other calendar in muted letters
         date.setGravity(Gravity.CENTER_VERTICAL | Gravity.START);
         date.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-        date.addView(cell(l.date, 17, Colors.WHITE, Typeface.create("sans-serif-medium", Typeface.NORMAL), -1));
+        date.addView(cell(l.date, 17, Colors.TEXT, Typeface.create("sans-serif-medium", Typeface.NORMAL), -1));
         TextView other = cell(l.otherDate, 13, Colors.MUTED, Typeface.DEFAULT, -1);
         other.setPadding(0, Ui.dpi(ctx, 2), 0, 0);
         date.addView(other);
@@ -375,7 +375,7 @@ public final class ChoiceSheets {
     private void confirm(String title, View header, String message, String main, Runnable onMain, String second, boolean danger, Runnable onSecond, String third, Runnable onThird) {
         LinearLayout b = sheet.body();
         b.removeAllViews();
-        TextView t = Widgets.text(ctx, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView t = Widgets.text(ctx, 20, Colors.TEXT, Typeface.DEFAULT_BOLD);
         t.setText(title);
         Ui.heading(t);
         b.addView(t);
@@ -393,7 +393,7 @@ public final class ChoiceSheets {
         a.setOnClickListener(v -> { sheet.dismiss(); if (onMain != null) onMain.run(); });
         b.addView(a, Widgets.fill(ctx, 52));
         Widgets.gap(ctx, b, 12);
-        TextView s = Widgets.outline(ctx, second, danger ? Widgets.DANGER : Colors.WHITE, 52);
+        TextView s = Widgets.outline(ctx, second, danger ? Widgets.DANGER : Colors.TEXT, 52);
         s.setOnClickListener(v -> { sheet.dismiss(); if (onSecond != null) onSecond.run(); });
         b.addView(s, Widgets.fill(ctx, 52));
         if (third != null) {

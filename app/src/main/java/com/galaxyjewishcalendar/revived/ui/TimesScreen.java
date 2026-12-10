@@ -51,7 +51,7 @@ public final class TimesScreen {
         LinearLayout head = new LinearLayout(c);
         head.setOrientation(LinearLayout.VERTICAL);
         head.setPadding(Ui.dpi(c, 8), 0, Ui.dpi(c, 8), Ui.dpi(c, 16));
-        dayLine = Widgets.text(ctx, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        dayLine = Widgets.text(ctx, 22, Colors.TEXT, Fonts.displayBold(ctx));
         gregLine = Widgets.text(ctx, 15, Colors.GRAY, Typeface.DEFAULT);
         head.addView(dayLine);
         head.addView(gregLine);
@@ -74,7 +74,7 @@ public final class TimesScreen {
      */
     private LinearLayout placeCard(Context c) {
         card = Widgets.column(c);
-        card.setBackground(Ui.round(c, Colors.BAR, 16));
+        card.setBackground(Ui.round(c, Colors.RAISED, 16));
         row = Widgets.row(c);
         row.setGravity(Gravity.CENTER_VERTICAL);
         row.setMinimumHeight(Ui.dpi(c, 64));
@@ -88,7 +88,7 @@ public final class TimesScreen {
         pin.setBackground(Ui.round(c, Colors.SELECTED, 10));
         pin.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         row.addView(pin, new LinearLayout.LayoutParams(Ui.dpi(c, 40), Ui.dpi(c, 40)));
-        placeName = Widgets.text(ctx, 18, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        placeName = Widgets.text(ctx, 18, Colors.TEXT, Typeface.DEFAULT_BOLD);
         placeName.setPadding(0, 0, Ui.dpi(c, 14), 0); // right = start (the pin side) in this always right-to-left screen: the gap goes between pin and name
         placeName.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         row.addView(placeName, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1)); // wraps to two lines at a big font
@@ -159,7 +159,7 @@ public final class TimesScreen {
         LinearLayout cell = Widgets.column(c);
         cell.setGravity(Gravity.CENTER_HORIZONTAL);
         TextView l = Widgets.text(ctx, 14, Colors.MUTED, Typeface.DEFAULT);
-        TextView v = Widgets.text(ctx, 17, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView v = Widgets.text(ctx, 17, Colors.TEXT, Typeface.DEFAULT_BOLD);
         v.setPadding(0, Ui.dpi(c, 3), 0, 0);
         l.setText(label);
         l.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
@@ -201,29 +201,9 @@ public final class TimesScreen {
         return bar;
     }
 
-    private static int tint(String kind) {
-        switch (kind) {
-            case "sun": return 0x21F5B93A;
-            case "mid": return 0x2195D2EB;
-            case "set": return 0x29D9603B;
-            case "night": return 0x21B07CD6;
-            case "night2": return 0x1A7846A0;
-            case "dark": return 0x61000000;
-            default: return 0x00000000;
-        }
-    }
+    private static int tint(String kind) { return Colors.zmanTint(kind); }
 
-    private static int dot(String kind) {
-        switch (kind) {
-            case "sun": return 0xFFF5B93A;
-            case "mid": return 0xFF95D2EB;
-            case "set": return 0xFFE8794A;
-            case "night": return 0xFFB07CD6;
-            case "night2": return 0xFF9468BC;
-            case "dark": return 0xFF8A93A3;
-            default: return 0xFF3D424D;
-        }
-    }
+    private static int dot(String kind) { return Colors.zmanDot(kind); }
 
     /** Only set by debug builds (screenshots, tests): pretend it is this time of day. */
     public LocalTime fakeNow;
@@ -350,7 +330,7 @@ public final class TimesScreen {
         LinearLayout texts = new LinearLayout(ctx);
         texts.setOrientation(LinearLayout.VERTICAL);
         boolean key = r.kind.equals("sun") || r.kind.equals("mid") || r.kind.equals("set");
-        TextView name = Widgets.text(ctx, 17, Colors.WHITE, Typeface.create("sans-serif-medium", key ? Typeface.BOLD : Typeface.NORMAL));
+        TextView name = Widgets.text(ctx, 17, Colors.TEXT, Typeface.create("sans-serif-medium", key ? Typeface.BOLD : Typeface.NORMAL));
         name.setText(r.name);
         texts.addView(name);
         if (!r.sub.isEmpty()) {
@@ -360,7 +340,7 @@ public final class TimesScreen {
         }
         row.addView(texts, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
 
-        TextView time = Widgets.text(ctx, 20, Colors.WHITE, Typeface.create("sans-serif-medium", key ? Typeface.BOLD : Typeface.NORMAL));
+        TextView time = Widgets.text(ctx, 20, Colors.TEXT, Typeface.create("sans-serif-medium", key ? Typeface.BOLD : Typeface.NORMAL));
         time.setText(r.time);
         time.setTextDirection(View.TEXT_DIRECTION_LTR);
         time.setFontFeatureSettings("tnum");

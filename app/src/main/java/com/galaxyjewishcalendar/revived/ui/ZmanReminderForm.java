@@ -78,7 +78,7 @@ public final class ZmanReminderForm extends FormPage {
         // summary
         LinearLayout sum = Widgets.card(c, 16);
         sum.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 16), Ui.dpi(c, 16), Ui.dpi(c, 16));
-        summaryTitle = Widgets.text(c, 22, Colors.WHITE, Widgets.bold());
+        summaryTitle = Widgets.text(c, 22, Colors.TEXT, Widgets.bold());
         summaryTitle.setLineSpacing(0, 1.1f);
         sum.addView(summaryTitle);
         summaryDays = Widgets.text(c, 15, Colors.MUTED, Typeface.DEFAULT);
@@ -118,8 +118,8 @@ public final class ZmanReminderForm extends FormPage {
         noteField = new EditText(c);
         noteField.setId(View.generateViewId());
         noteHeading.setLabelFor(noteField.getId()); // TalkBack reads the label and then what is typed
-        noteField.setTextColor(Colors.WHITE);
-        noteField.setHintTextColor(0xFF8A93A3);
+        noteField.setTextColor(Colors.TEXT);
+        noteField.setHintTextColor(Colors.HINT);
         noteField.setTextSize(17);
         noteField.setSingleLine(true);
         noteField.setImeOptions(EditorInfo.IME_ACTION_DONE);
@@ -128,7 +128,7 @@ public final class ZmanReminderForm extends FormPage {
         noteField.setFilters(new InputFilter[] {new InputFilter.LengthFilter(ZmanReminder.MAX_NOTE)});
         noteField.setPadding(Ui.dpi(c, 16), 0, Ui.dpi(c, 16), 0);
         GradientDrawable box = Ui.round(c, Colors.CARD, 16);
-        box.setStroke(Ui.dpi(c, 2), 0xFF6B7280);
+        box.setStroke(Ui.dpi(c, 2), Colors.FIELD_EDGE);
         noteField.setBackground(box);
         noteField.setOnEditorActionListener((v, action, e) -> {
             if (action != EditorInfo.IME_ACTION_DONE) return false;

@@ -86,12 +86,18 @@ public final class HomeScreen extends LinearLayout {
         setOrientation(VERTICAL);
         setBackgroundColor(Colors.BG);
 
+        // ---- brand line: the shield and the name, centred above the bar (one header surface with it)
+        addView(brandLine(c), new LayoutParams(LayoutParams.MATCH_PARENT, Ui.dpi(c, 36)));
+
         // ---- top bar: switch | today | icons (today is centred between the two groups)
         LinearLayout bar = new LinearLayout(c);
         bar.setGravity(Gravity.CENTER_VERTICAL);
         bar.setBackgroundColor(Colors.BAR);
         bar.setPadding(Ui.dpi(c, 4), 0, Ui.dpi(c, 12), 0);
         addView(bar, new LayoutParams(LayoutParams.MATCH_PARENT, Ui.dpi(c, 56)));
+        View headerEdge = new View(c); // the header ends in a hairline, so the white header and the grey page part cleanly
+        headerEdge.setBackgroundColor(Colors.DIVIDER);
+        addView(headerEdge, new LayoutParams(LayoutParams.MATCH_PARENT, Ui.dpi(c, 1)));
 
         LinearLayout start = new LinearLayout(c);
         start.setGravity(Gravity.CENTER_VERTICAL);
@@ -117,32 +123,31 @@ public final class HomeScreen extends LinearLayout {
         LinearLayout end = new LinearLayout(c);
         end.setGravity(Gravity.END | Gravity.CENTER_VERTICAL);
         bar.addView(end, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
-        end.addView(iconButton(R.drawable.ic_times, "זמני היום", 44, Colors.WHITE, v -> host().openTimes()));
-        end.addView(iconButton(R.drawable.ic_events, "אירועי היום", 44, Colors.WHITE, v -> host().openEvents()));
-        end.addView(iconButton(R.drawable.ic_more, "עוד", 44, Colors.WHITE, v -> host().openMenu()));
+        end.addView(iconButton(R.drawable.ic_times, "זמני היום", 44, Colors.TEXT, v -> host().openTimes()));
+        end.addView(iconButton(R.drawable.ic_events, "אירועי היום", 44, Colors.TEXT, v -> host().openEvents()));
+        end.addView(iconButton(R.drawable.ic_more, "עוד", 44, Colors.TEXT, v -> host().openMenu()));
 
         // ---- month / year bar
         LinearLayout nav = new LinearLayout(c);
         nav.setGravity(Gravity.CENTER_VERTICAL);
-        nav.setPadding(Ui.dpi(c, 8), Ui.dpi(c, 14), Ui.dpi(c, 8), Ui.dpi(c, 10));
+        nav.setPadding(Ui.dpi(c, 8), Ui.dpi(c, 8), Ui.dpi(c, 8), Ui.dpi(c, 6));
         addView(nav, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
-        nav.addView(iconButton(R.drawable.ic_chev2_right, "שנה אחורה", 44, Colors.WHITE, v -> shiftYear(-1)));
-        nav.addView(iconButton(R.drawable.ic_chev_right, "חודש אחורה", 44, Colors.WHITE, v -> shiftMonth(-1)));
+        nav.addView(iconButton(R.drawable.ic_chev2_right, "שנה אחורה", 44, Colors.TEXT, v -> shiftYear(-1)));
+        nav.addView(iconButton(R.drawable.ic_chev_right, "חודש אחורה", 44, Colors.TEXT, v -> shiftMonth(-1)));
         monthBtn = titleButton();
         yearBtn = titleButton();
         nav.addView(monthBtn, titleParams());
         nav.addView(yearBtn, titleParams());
-        nav.addView(iconButton(R.drawable.ic_chev_left, "חודש קדימה", 44, Colors.WHITE, v -> shiftMonth(1)));
-        nav.addView(iconButton(R.drawable.ic_chev2_left, "שנה קדימה", 44, Colors.WHITE, v -> shiftYear(1)));
+        nav.addView(iconButton(R.drawable.ic_chev_left, "חודש קדימה", 44, Colors.TEXT, v -> shiftMonth(1)));
+        nav.addView(iconButton(R.drawable.ic_chev2_left, "שנה קדימה", 44, Colors.TEXT, v -> shiftYear(1)));
 
         // ---- weekday row + grid
         LinearLayout body = new LinearLayout(c);
         body.setOrientation(VERTICAL);
-        body.setPadding(Ui.dpi(c, 3), 0, Ui.dpi(c, 3), Ui.dpi(c, 12));
+        body.setPadding(Ui.dpi(c, 4), 0, Ui.dpi(c, 4), Ui.dpi(c, 8));
         addView(body, new LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
 
-        LinearLayout wd = new LinearLayout(c);
-        wd.setBackgroundColor(Colors.BAR);
+        LinearLayout wd = new LinearLayout(c); // the weekday letters stand on the page itself, quiet, like the head of a printed luach
         String[] letters = {"א׳", "ב׳", "ג׳", "ד׳", "ה׳", "ו׳", "ש׳"};
         for (int i = 0; i < 7; i++) {
             TextView t = new TextView(c);
@@ -151,7 +156,7 @@ public final class HomeScreen extends LinearLayout {
             t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
             t.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
             t.setTextColor(i == 5 ? Colors.FRIDAY_HEADER : i == 6 ? Colors.SATURDAY_HEADER : Colors.GRAY);
-            t.setPadding(0, Ui.dpi(c, 6), 0, Ui.dpi(c, 6));
+            t.setPadding(0, Ui.dpi(c, 5), 0, Ui.dpi(c, 5));
             t.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO); // each day cell already says its weekday
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1);
             lp.setMargins(Ui.dpi(c, 1), 0, Ui.dpi(c, 2), 0);
@@ -182,7 +187,7 @@ public final class HomeScreen extends LinearLayout {
         cardBg.setColor(Colors.CARD);
         cardBg.setStroke(Ui.dpi(c, 1), Colors.DIVIDER);
         card.setBackground(cardBg);
-        card.setPadding(Ui.dpi(c, 20), Ui.dpi(c, 16), Ui.dpi(c, 20), Ui.dpi(c, 22));
+        card.setPadding(Ui.dpi(c, 20), Ui.dpi(c, 14), Ui.dpi(c, 20), Ui.dpi(c, 16));
         card.setClipToPadding(false);
         card.setClipChildren(false); // the next-event row slides up from below its slot
         addView(card, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
@@ -199,7 +204,7 @@ public final class HomeScreen extends LinearLayout {
 
         names = Widgets.text(ctx, 15, Colors.kindTint(""), Typeface.create("sans-serif-medium", Typeface.BOLD));
         names.setMinLines(ctx.getResources().getConfiguration().fontScale >= 1.5f ? 2 : 1); // the slot never changes height
-        heb = Widgets.text(ctx, 24, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        heb = Widgets.text(ctx, 25, Colors.TEXT, Fonts.displayBold(ctx));
         greg = Widgets.text(ctx, 14, Colors.GRAY, Typeface.DEFAULT);
         dateBlock.addView(names);
         dateBlock.addView(heb);
@@ -238,13 +243,13 @@ public final class HomeScreen extends LinearLayout {
         eventRow.setGravity(Gravity.CENTER_VERTICAL);
         eventRow.setMinimumHeight(Ui.dpi(c, 48));
         eventRow.setPadding(Ui.dpi(c, 12), Ui.dpi(c, 6), Ui.dpi(c, 12), Ui.dpi(c, 6));
-        eventRow.setBackground(Ui.ripple(c, Colors.BAR, 12));
+        eventRow.setBackground(Ui.ripple(c, Colors.RAISED, 12));
         eventRow.setClickable(true);
         eventRow.setOnClickListener(v -> host().openEvents());
         View stripe = new View(c);
-        stripe.setBackground(Ui.round(c, 0xFF8DBBF5, 2));
+        stripe.setBackground(Ui.round(c, Colors.STRIPE, 2));
         eventRow.addView(stripe, new LinearLayout.LayoutParams(Ui.dpi(c, 4), LayoutParams.MATCH_PARENT));
-        eventTitle = Widgets.text(ctx, 15, Colors.WHITE, Typeface.create("sans-serif-medium", Typeface.NORMAL));
+        eventTitle = Widgets.text(ctx, 15, Colors.TEXT, Typeface.create("sans-serif-medium", Typeface.NORMAL));
         eventTitle.setSingleLine(true);
         eventTitle.setEllipsize(android.text.TextUtils.TruncateAt.END);
         eventTitle.setPadding(Ui.dpi(c, 10), 0, Ui.dpi(c, 10), 0);
@@ -299,11 +304,49 @@ public final class HomeScreen extends LinearLayout {
         return v;
     }
 
+    /**
+     * The brand line: the Magen Einai shield on a small white tile (so its charcoal half shows on the dark theme too), then the app's
+     * name and whose it is. One line; at very large font sizes the second half gives way first.
+     */
+    private View brandLine(Context c) {
+        LinearLayout l = new LinearLayout(c);
+        l.setGravity(Gravity.CENTER);
+        l.setBackgroundColor(Colors.BAR);
+        l.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 6), Ui.dpi(c, 16), 0);
+        FrameLayout tile = new FrameLayout(c);
+        tile.setBackground(Ui.round(c, Colors.PLATE, 7));
+        if (!Colors.dark()) { GradientDrawable g = Ui.round(c, Colors.PLATE, 7); g.setStroke(Ui.dpi(c, 1), Colors.DIVIDER); tile.setBackground(g); }
+        ImageView shield = new ImageView(c);
+        shield.setImageResource(R.drawable.brand_shield);
+        shield.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        shield.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
+        FrameLayout.LayoutParams sp = new FrameLayout.LayoutParams(Ui.dpi(c, 20), Ui.dpi(c, 20), Gravity.CENTER);
+        tile.addView(shield, sp);
+        l.addView(tile, new LinearLayout.LayoutParams(Ui.dpi(c, 26), Ui.dpi(c, 26)));
+        TextView name = new TextView(c);
+        android.text.SpannableStringBuilder s = new android.text.SpannableStringBuilder();
+        s.append("לוח שנה עברי");
+        s.setSpan(new android.text.style.ForegroundColorSpan(Colors.TEXT), 0, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        s.setSpan(new android.text.style.RelativeSizeSpan(1.12f), 0, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        int from = s.length();
+        s.append("  ·  מבית מגן עיניי | נטלוק");
+        s.setSpan(new android.text.style.ForegroundColorSpan(Colors.GOLD), from, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        name.setText(s);
+        name.setTypeface(Fonts.displayBold(c));
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+        name.setSingleLine(true);
+        name.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        name.setContentDescription("לוח שנה עברי, מבית מגן עיניי ונטלוק");
+        name.setPadding(0, 0, Ui.dpi(c, 8), 0); // right = start: the gap after the shield (the screen is always right to left)
+        l.addView(name, new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT));
+        return l;
+    }
+
     private TextView titleButton() {
         TextView t = new TextView(ctx);
-        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20);
-        t.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-        t.setTextColor(Colors.WHITE);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
+        t.setTypeface(Fonts.displayBold(ctx));
+        t.setTextColor(Colors.TEXT);
         t.setGravity(Gravity.CENTER);
         t.setBackground(Ui.ripple(ctx, Colors.CARD, 18));
         t.setClickable(true);
@@ -312,7 +355,7 @@ public final class HomeScreen extends LinearLayout {
     }
 
     private LinearLayout.LayoutParams titleParams() {
-        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, Ui.dpi(ctx, 52), 1);
+        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, Ui.dpi(ctx, 46), 1);
         p.setMargins(Ui.dpi(ctx, 3), 0, Ui.dpi(ctx, 3), 0);
         return p;
     }

@@ -16,7 +16,6 @@ import android.widget.EditText;
 import android.widget.TextView;
 import com.galaxyjewishcalendar.revived.MainActivity;
 import com.galaxyjewishcalendar.revived.Today;
-import com.galaxyjewishcalendar.revived.update.UpdateCheck;
 import java.time.Clock;
 import java.time.Instant;
 import java.time.ZoneId;
@@ -37,11 +36,10 @@ public abstract class AppDriver {
 
     @Before public void animationsOff() throws Exception {
         ValueAnimator.class.getMethod("setDurationScale", float.class).invoke(null, 0f); // Motion then changes state at once
-        UpdateCheck.offline = true; // no real request to GitHub from a test
         Today.use(Clock.fixed(Instant.parse("2026-12-15T09:00:00Z"), ZoneId.of("Asia/Jerusalem"))); // mid-month, so no test depends on the real date
     }
 
-    @After public void realClock() { Today.use(null); UpdateCheck.offline = false; }
+    @After public void realClock() { Today.use(null); }
 
     protected void launch() { launch(new Intent()); }
 

@@ -52,17 +52,17 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
           export KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
           ./gradlew assembleRelease -PappVersion=$APP_VERSION -PappVersionCode=$APP_VERSION_CODE
-          cp app/build/outputs/apk/release/app-release.apk "galaxy-jewish-calendar-$APP_VERSION.apk"
+          cp app/build/outputs/apk/release/app-release.apk "luach-magen-einai-$APP_VERSION.apk"
           rm -f "$RUNNER_TEMP/release.jks"
 
       - name: Check the APK is signed with the project's key
         run: |
           apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
-          "$apksigner" verify --print-certs "galaxy-jewish-calendar-$APP_VERSION.apk" > "$RUNNER_TEMP/certs.txt" 2>&1 || { cat "$RUNNER_TEMP/certs.txt"; exit 1; }
+          "$apksigner" verify --print-certs "luach-magen-einai-$APP_VERSION.apk" > "$RUNNER_TEMP/certs.txt" 2>&1 || { cat "$RUNNER_TEMP/certs.txt"; exit 1; }
           actual=$(sed -n 's/^.*Signer.*certificate SHA-256 digest: *//p' "$RUNNER_TEMP/certs.txt" | sort -u | tr -d '[:space:]') # every signer line, one distinct value
           expected=$(tr -d '[:space:]' < .github/signing-cert.sha256)
           [ -n "$actual" ] && [ "$actual" = "$expected" ] || { echo "the APK is not signed with the expected certificate: expected $expected, got ${actual:-nothing}"; cat "$RUNNER_TEMP/certs.txt"; exit 1; }
-          sha256sum galaxy-jewish-calendar-*.apk > SHA256SUMS.txt
+          sha256sum luach-magen-einai-*.apk > SHA256SUMS.txt
 
       - name: Keep the APK of a dry run
         if: github.ref_type != 'tag'
@@ -70,7 +70,7 @@ jobs:
         with:
           name: dry-run-apk
           path: |
-            galaxy-jewish-calendar-*.apk
+            luach-magen-einai-*.apk
             SHA256SUMS.txt
           retention-days: 1
 
@@ -80,5 +80,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # a draft first: once a release is published (immutable releases) its assets can no longer be added
-          gh release create "$GITHUB_REF_NAME" galaxy-jewish-calendar-*.apk SHA256SUMS.txt --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
+          gh release create "$GITHUB_REF_NAME" luach-magen-einai-*.apk SHA256SUMS.txt --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
           gh release edit "$GITHUB_REF_NAME" --draft=false

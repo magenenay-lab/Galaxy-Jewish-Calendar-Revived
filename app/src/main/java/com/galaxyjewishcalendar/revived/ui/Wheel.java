@@ -45,7 +45,7 @@ final class Wheel extends LinearLayout {
         setContentDescription(name);
         for (int i = 0; i < ROWS; i++) {
             int off = i - 2;
-            TextView t = Widgets.text(c, off == 0 ? 24 : 19, off == 0 ? Colors.WHITE : Math.abs(off) == 1 ? Colors.GRAY : 0xFF8A93A3,
+            TextView t = Widgets.text(c, off == 0 ? 24 : 19, off == 0 ? Colors.TEXT : Math.abs(off) == 1 ? Colors.GRAY : Colors.HINT,
                     off == 0 ? Typeface.DEFAULT_BOLD : Widgets.medium());
             t.setGravity(Gravity.CENTER);
             t.setSingleLine(true);

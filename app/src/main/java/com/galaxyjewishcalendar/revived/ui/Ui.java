@@ -51,7 +51,7 @@ public final class Ui {
     /** Rounded background with the system press ripple on top. */
     public static Drawable ripple(Context c, int color, float radiusDp) {
         GradientDrawable mask = round(c, Color.WHITE, radiusDp);
-        return new RippleDrawable(ColorStateList.valueOf(0x33FFFFFF), round(c, color, radiusDp), mask);
+        return new RippleDrawable(ColorStateList.valueOf(Colors.RIPPLE), round(c, color, radiusDp), mask);
     }
 
     /** Mark a view as a heading for TalkBack (API 28+; older phones simply skip it). */

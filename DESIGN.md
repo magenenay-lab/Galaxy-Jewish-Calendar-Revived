@@ -1,26 +1,29 @@
 ---
 version: alpha
-name: Galaxy Jewish Calendar Revived
-description: Dark, calm, high-contrast Hebrew (right-to-left) calendar for Android, made for weak eyesight. Plain Android Views, no UI library.
+name: Hebrew Calendar, Magen Einai and Netluk edition (based on Galaxy Jewish Calendar Revived)
+description: Calm, high-contrast Hebrew (right-to-left) calendar for Android in the Magen Einai and Netluk edition, light or dark as the phone is set. Plain Android Views, no UI library.
 colors:
-  background: "#0D0F14"
-  bar: "#1C2029"
-  card: "#161A22"
-  divider: "#2A2E38"
-  text: "#FFFFFF"
-  text-secondary: "#A3A3A3"
-  text-muted: "#C3C8D2"
-  disabled-text: "#AAB1BE"
-  accent: "#8FC1FF"
-  on-accent: "#0B1B33"
-  selected: "#1F4E8C"
-  today: "#1B2A44"
-  friday: "#14AAF9"
-  saturday: "#E34C23"
-  danger: "#FF8A80"
-  error: "#FFB4AB"
-  edge: "#3D424D"
-  button-quiet: "#2A3442"
+  # light set (the dark set is in ui/Colors.java; both follow the phone's setting)
+  background: "#F2F4F6"
+  bar: "#FFFFFF"
+  card: "#FFFFFF"
+  raised: "#EFF3F5"
+  divider: "#E3E7EB"
+  text: "#1B2328"
+  text-secondary: "#5B6770"
+  text-muted: "#46525B"
+  disabled-text: "#66727B"
+  accent: "#1A7C9B"
+  on-accent: "#FFFFFF"
+  selected: "#D9EEF5"
+  today: "#EDF6F9"
+  friday: "#1A7C9B"
+  saturday: "#B0372B"
+  gold: "#9A7432"
+  danger: "#B3261E"
+  error: "#B3261E"
+  edge: "#CED5DB"
+  button-quiet: "#E9EEF1"
 typography:
   title:
     fontFamily: sans-serif-medium
@@ -35,6 +38,10 @@ typography:
   button:
     fontFamily: sans-serif-medium
     fontSize: 16px
+    fontWeight: 700
+  display:
+    fontFamily: Frank Ruhl Libre (bundled, res/font)
+    fontSize: 22px
     fontWeight: 700
   time:
     fontFamily: sans-serif-medium
@@ -93,21 +100,28 @@ components:
 
 ## Overview
 
-A calm, dark, high-contrast calendar for people who do not see well. Nothing flashes, nothing is faint, every target is large. The app is Hebrew and always right to left; the start of a line is the right edge. It follows the system font, so the typography tokens name Android system families, not a bundled font.
+A calm, high-contrast calendar for people who do not see well, in the Magen Einai and Netluk edition. Nothing flashes, nothing is faint, every target is large. The app is Hebrew and always right to left; the start of a line is the right edge. It is light or dark as the phone is set: `Colors.apply` picks the set before any screen is built, and the screen is rebuilt when the phone switches.
 
-The source of truth in code is `ui/Colors.java`, `ui/Motion.java`, `ui/Ui.java`, `ui/Widgets.java` and `ui/TopBar.java`. This file lists the main values and rules; when you change one, update the other in the same commit. Do not put a new colour, duration or radius in a screen: add it to those files first.
+The source of truth in code is `ui/Colors.java`, `ui/Fonts.java`, `ui/Motion.java`, `ui/Ui.java`, `ui/Widgets.java` and `ui/TopBar.java`. This file lists the main values and rules; when you change one, update the other in the same commit. Do not put a new colour, duration or radius in a screen: add it to those files first.
+
+## Brand
+
+- The palette comes from the Magen Einai shield: its teal is the one interactive colour (`accent`), its charcoal is the text, and a quiet gold (from the Netluk mark) is for holidays and the brand line.
+- The home screen opens with a 36 dp brand line on the header surface: the shield on a small white tile (so its charcoal half shows on the dark theme), then "לוח שנה עברי · מבית מגן עיניי | נטלוק". The header ends in a 1 dp `divider` hairline.
+- Settings, "על האפליקציה", shows both logos on a white plate (they are drawn for white, so the plate stays white in both themes), the name, and where the code comes from.
+- The launcher icon is the shield on a white tile (`tools/make_shield.py` writes it and `brand_shield` from the traced logo).
 
 ## Colors
 
-- **background / bar / card:** three dark steps. Pages sit on `background`, the title bar of a page is `bar`, cards and sheets are `card`.
-- **text** is pure white; **text-secondary** and **text-muted** are for captions. Nothing smaller than 14 sp is lighter than `text-secondary`. Past rows are only slightly dimmed (85 % opacity), never faded out.
+- **background / bar / card / raised:** pages sit on `background`, title bars are `bar`, cards and sheets are `card`, and a block inside a card is `raised`. On the light set the bar and cards are white on a pale grey page, and each day of the month is a white tile with a fine `divider` edge.
+- **text** is near black (light) or near white (dark); **text-secondary** and **text-muted** are for captions. Past rows are only slightly dimmed (85 % opacity), never faded out.
 - **accent** is the one interactive colour (selected rings, primary buttons, the "now" line). **selected** and **today** are fills behind a day.
-- **friday / saturday** are the weekday blue and red. **danger** and **error** are for delete and validation only.
+- **friday / saturday** are the weekday teal and red. Holidays are gold, Rosh Chodesh lavender, fasts slate (`Colors.kindStrong` / `kindTint`). **danger** and **error** are for delete and validation only.
 - State is never colour alone: switches carry a check mark, options a check, errors a sentence.
 
 ## Typography
 
-System font. Title 20 sp bold, body 17 sp, secondary 14 sp, button 16 sp bold, times use tabular figures so columns line up. Text follows the user's font scale; layouts must still work at 130 % and above.
+System font for everything you read in sentences: title 20 sp bold, body 17 sp, secondary 14 sp, button 16 sp bold, times use tabular figures so columns line up. The large dates (the month grid, the month and year titles, the date on the bottom card and on the times card) use the bundled display face, Frank Ruhl Libre, the book letter of a printed luach (`Fonts.display` / `displayBold`; SIL Open Font License in docs/licenses). Text follows the user's font scale; layouts must still work at 130 % and above.
 
 ## Layout
 

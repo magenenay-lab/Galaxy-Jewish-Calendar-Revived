@@ -9,10 +9,10 @@ public final class Prefs {
     public static final int CANDLE_DEFAULT = 18, CANDLE_MIN = 1, CANDLE_MAX = 60;
 
     /** The keys of {@link #local}. */
-    private static final String[] LOCAL_KEYS = {"lat", "lon", "elev", "placeName", "updLast", "updSkip"};
+    private static final String[] LOCAL_KEYS = {"lat", "lon", "elev", "placeName", "updLast", "updSkip"}; // updLast/updSkip: stale keys from the versions that had an update check; moved out so the backed-up file stays clean
 
     private final SharedPreferences p;
-    /** What belongs to this phone only: the place, whether the location and notification questions were asked, the update check. Android's backup leaves this file out, so a restore on a new phone asks and checks again. */
+    /** What belongs to this phone only: the place, and whether the location and notification questions were asked. Android's backup leaves this file out, so a restore on a new phone asks and checks again. */
     private final SharedPreferences local;
 
     public Prefs(Context c) {
@@ -77,15 +77,6 @@ public final class Prefs {
     }
 
     /** Check for a new version when the app opens (at most once a day). Off by default: nothing goes to the network unless the user asks. */
-    public boolean updateAuto() { return p.getBoolean("updAuto", false); }
-    public void setUpdateAuto(boolean v) { p.edit().putBoolean("updAuto", v).apply(); }
-
-    /** When the last update check succeeded (millis), and the version the user chose to stay without. */
-    public long lastUpdateCheck() { return local.getLong("updLast", 0); }
-    public void setLastUpdateCheck(long millis) { local.edit().putLong("updLast", millis).apply(); }
-    public String skippedVersion() { return local.getString("updSkip", ""); }
-    public void setSkippedVersion(String v) { local.edit().putString("updSkip", v).apply(); }
-
     /** The location permission is asked once; after that the user decides in the system settings. */
     public boolean askedLocation() { return local.getBoolean("askedLocation", false); }
     public void setAskedLocation() { local.edit().putBoolean("askedLocation", true).apply(); }

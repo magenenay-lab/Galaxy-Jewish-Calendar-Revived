@@ -85,8 +85,8 @@ public final class DatePickerSheet {
             cols.addView(yearW, Widgets.weight(ctx, 1.2f, 200, 4));
             modes = new Segmented(ctx, new String[] {"עברי", "לועזי"}, 40);
             modes.setOnPick(i -> { model.setMode(i == 0 ? Mode.HEBREW : Mode.GREGORIAN); lastMonthKey = Integer.MIN_VALUE; lastDate = null; refresh(); });
-            unitName = new SlideLabel(ctx, 16, Colors.WHITE);
-            monthName = new SlideLabel(ctx, 16, Colors.WHITE);
+            unitName = new SlideLabel(ctx, 16, Colors.TEXT);
+            monthName = new SlideLabel(ctx, 16, Colors.TEXT);
             body.addView(top);
             body.addView(Widgets.wheelBand(ctx, cols));
             body.addView(bottom);
@@ -100,7 +100,7 @@ public final class DatePickerSheet {
         LocalDate d = model.date();
 
         LinearLayout head = Widgets.row(ctx);
-        TextView titleView = Widgets.text(ctx, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView titleView = Widgets.text(ctx, 20, Colors.TEXT, Typeface.DEFAULT_BOLD);
         titleView.setText(title);
         Ui.heading(titleView);
         head.addView(titleView, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
@@ -139,18 +139,18 @@ public final class DatePickerSheet {
         TextView ql = Widgets.text(ctx, 13, Colors.DISABLED_TEXT, Typeface.DEFAULT);
         ql.setText("קפיצה מהירה");
         qh.addView(ql, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
-        TextView todayBtn = pill("היום", Colors.SELECTED, Colors.WHITE, 32, 14);
+        TextView todayBtn = pill("היום", Colors.SELECTED, Colors.TEXT, 32, 14);
         todayBtn.setOnClickListener(v -> { model.setDate(today); refresh(); });
         qh.addView(todayBtn, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, Ui.dpi(ctx, 32)));
         b.addView(qh);
         Widgets.gap(ctx, b, 8);
         LinearLayout jump = Widgets.row(ctx);
-        TextView back = Widgets.outline(ctx, "אחורה", Colors.WHITE, 48, 15);
+        TextView back = Widgets.outline(ctx, "אחורה", Colors.TEXT, 48, 15);
         back.setContentDescription(UNIT_NAME[unit] + " אחורה");
         back.setOnClickListener(v -> { model.jump(UNITS[unit], -1); refresh(); });
         jump.addView(back, Widgets.weight(ctx, 1, 48, 4));
         jump.addView(unitSelector(), new LinearLayout.LayoutParams(Ui.dpi(ctx, 116), Ui.dpi(ctx, 48)));
-        TextView fwd = Widgets.outline(ctx, "קדימה", Colors.WHITE, 48, 15);
+        TextView fwd = Widgets.outline(ctx, "קדימה", Colors.TEXT, 48, 15);
         fwd.setContentDescription(UNIT_NAME[unit] + " קדימה");
         fwd.setOnClickListener(v -> { model.jump(UNITS[unit], 1); refresh(); });
         jump.addView(fwd, Widgets.weight(ctx, 1, 48, 4));
@@ -172,7 +172,7 @@ public final class DatePickerSheet {
         Widgets.gap(ctx, b, 18);
 
         LinearLayout actions = Widgets.row(ctx);
-        TextView cancel = Widgets.outline(ctx, "ביטול", Colors.WHITE, 52);
+        TextView cancel = Widgets.outline(ctx, "ביטול", Colors.TEXT, 52);
         cancel.setBackground(Widgets.ring(ctx, 0x00000000, Colors.DIVIDER, 26));
         cancel.setOnClickListener(v -> sheet.dismiss());
         actions.addView(cancel, Widgets.weight(ctx, 1, 52, 5));
@@ -198,7 +198,7 @@ public final class DatePickerSheet {
     private View unitSelector() {
         SwipeRow box = new SwipeRow(ctx);
         box.setOnSwipe(dir -> { unit = (unit + dir + UNITS.length) % UNITS.length; unitDir = dir; refresh(); }); // swipe or the arrows
-        box.setBackground(ringFill(Colors.BG, 0xFF2A2E38, 24));
+        box.setBackground(ringFill(Colors.BG, Colors.DIVIDER, 24));
         box.addView(arrow(R_RIGHT, "יחידה קודמת", -1), new LinearLayout.LayoutParams(Ui.dpi(ctx, 30), LinearLayout.LayoutParams.MATCH_PARENT));
         unitName.set(UNIT_NAME[unit], unitDir);
         unitDir = 0;
@@ -237,7 +237,7 @@ public final class DatePickerSheet {
     private View monthStepper(String name) {
         SwipeRow box = new SwipeRow(ctx);
         box.setOnSwipe(this::stepMonth); // swipe or the arrows
-        box.setBackground(ringFill(Colors.BG, 0xFF3D424D, 14));
+        box.setBackground(ringFill(Colors.BG, Widgets.EDGE, 14));
         int key = model.year() * 100 + model.monthIndex();
         int dir = monthDir != 0 ? monthDir : lastMonthKey == Integer.MIN_VALUE ? 0 : Integer.compare(key, lastMonthKey); // wheels and typing slide the way the date moved
         monthDir = 0;
@@ -275,13 +275,13 @@ public final class DatePickerSheet {
         e.setContentDescription(description);
         e.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
         e.setTypeface(Typeface.DEFAULT_BOLD);
-        e.setTextColor(Colors.WHITE);
+        e.setTextColor(Colors.TEXT);
         e.setGravity(Gravity.CENTER);
         e.setSingleLine(true);
         e.setSelectAllOnFocus(true); // typing replaces what is there
         e.setInputType(model.mode() == Mode.HEBREW ? InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS : InputType.TYPE_CLASS_NUMBER); // digits only for the Gregorian calendar
         e.setImeOptions(EditorInfo.IME_ACTION_DONE);
-        e.setBackground(ringFill(Colors.BG, 0xFF3D424D, 14));
+        e.setBackground(ringFill(Colors.BG, Widgets.EDGE, 14));
         e.setPadding(0, 0, 0, 0);
         e.setOnEditorActionListener((v, action, ev) -> { applyTyped(); return false; });
         e.setFilters(new android.text.InputFilter[] {guard(new EditText[] {e}, ok)}); // after setText: only typing is checked

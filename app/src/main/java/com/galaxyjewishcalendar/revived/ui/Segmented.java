@@ -52,7 +52,7 @@ final class Segmented extends FrameLayout {
         int pillW = 0;
         for (int i = 0; i < labels.length; i++) {
             final int idx = i;
-            TextView t = Widgets.text(c, textSp, i == 0 ? Colors.WHITE : Colors.GRAY, Typeface.create("sans-serif-medium", Typeface.NORMAL));
+            TextView t = Widgets.text(c, textSp, i == 0 ? Colors.TEXT : Colors.GRAY, Typeface.create("sans-serif-medium", Typeface.NORMAL));
             t.setText(labels[i]);
             t.setGravity(Gravity.CENTER);
             t.setMinHeight(Ui.dpi(c, heightDp));
@@ -149,11 +149,11 @@ final class Segmented extends FrameLayout {
         stop();
         sel = i;
         for (int k = 0; k < pills.length; k++) { pills[k].setSelected(k == i); pills[k].setTypeface(Typeface.create("sans-serif-medium", k == i ? Typeface.BOLD : Typeface.NORMAL)); }
-        if (pills[0].getWidth() == 0 || dragging) { for (int k = 0; k < pills.length; k++) pills[k].setTextColor(k == i ? Colors.WHITE : Colors.GRAY); place(); return; }
+        if (pills[0].getWidth() == 0 || dragging) { for (int k = 0; k < pills.length; k++) pills[k].setTextColor(k == i ? Colors.TEXT : Colors.GRAY); place(); return; }
         fitThumb();
         float x0 = thumb.getTranslationX(), x1 = thumbX(i);
         if (!animate || !Motion.enabled(getContext()) || Math.abs(x1 - x0) < 0.5f) {
-            for (int k = 0; k < pills.length; k++) pills[k].setTextColor(k == i ? Colors.WHITE : Colors.GRAY);
+            for (int k = 0; k < pills.length; k++) pills[k].setTextColor(k == i ? Colors.TEXT : Colors.GRAY);
             place();
             return;
         }
@@ -165,7 +165,7 @@ final class Segmented extends FrameLayout {
         a.addUpdateListener(u -> {
             float f = (float) u.getAnimatedValue();
             thumb.setTranslationX(x0 + (x1 - x0) * f);
-            for (int k = 0; k < pills.length; k++) pills[k].setTextColor(AmtView.mix(c0[k], k == i ? Colors.WHITE : Colors.GRAY, f));
+            for (int k = 0; k < pills.length; k++) pills[k].setTextColor(AmtView.mix(c0[k], k == i ? Colors.TEXT : Colors.GRAY, f));
         });
         a.addListener(new android.animation.AnimatorListenerAdapter() {
             @Override public void onAnimationEnd(android.animation.Animator x) { if (anim == a) { anim = null; place(); } }

@@ -18,7 +18,7 @@ import com.galaxyjewishcalendar.revived.calendar.MonthModel;
  * holiday name (or a dot) at the bottom. A real View per day so TalkBack gets one focusable button per day.
  */
 public final class CellView extends View {
-    private final Paint bg = new Paint(Paint.ANTI_ALIAS_FLAG), ring = new Paint(Paint.ANTI_ALIAS_FLAG), dot = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Paint bg = new Paint(Paint.ANTI_ALIAS_FLAG), edge = new Paint(Paint.ANTI_ALIAS_FLAG), ring = new Paint(Paint.ANTI_ALIAS_FLAG), dot = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final TextPaint main = new TextPaint(Paint.ANTI_ALIAS_FLAG), sub = new TextPaint(Paint.ANTI_ALIAS_FLAG), label = new TextPaint(Paint.ANTI_ALIAS_FLAG);
     private final RectF rect = new RectF();
 
@@ -33,9 +33,11 @@ public final class CellView extends View {
     public CellView(Context c) {
         super(c);
         ring.setStyle(Paint.Style.STROKE);
+        edge.setStyle(Paint.Style.STROKE);
+        edge.setStrokeWidth(Ui.dp(c, 1));
         ring.setStrokeWidth(Ui.dp(c, 2));
         main.setTextAlign(Paint.Align.CENTER);
-        main.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
+        main.setTypeface(Fonts.display(c)); // the book letter of a printed luach
         sub.setTextAlign(Paint.Align.CENTER);
         sub.setTextSize(Ui.sp(c, 11));
         label.setTextSize(Ui.sp(c, 11));
@@ -99,17 +101,23 @@ public final class CellView extends View {
         if (!cell.kind.isEmpty()) return Colors.kindStrong(cell.kind);
         if (cell.column == 5) return Colors.FRIDAY;
         if (cell.column == 6) return Colors.SATURDAY;
-        return Colors.WHITE;
+        return Colors.TEXT;
     }
 
     @Override protected void onDraw(Canvas canvas) {
         if (cell == null || style == null) return;
         Context c = getContext();
-        float w = getWidth(), h = getHeight(), r = Ui.dp(c, 7);
+        float w = getWidth(), h = getHeight(), r = Ui.dp(c, 9);
 
         bg.setColor(cell.today ? Colors.TODAY : Colors.CARD);
         rect.set(0, 0, w, h);
         canvas.drawRoundRect(rect, r, r, bg);
+        if (!Colors.dark() && !cell.today) { // on the light page a white day needs a fine edge to stand as a tile
+            float e = edge.getStrokeWidth() / 2;
+            edge.setColor(Colors.DIVIDER);
+            rect.set(e, e, w - e, h - e);
+            canvas.drawRoundRect(rect, r - e, r - e, edge);
+        }
         float in = ring.getStrokeWidth() / 2;
         if (cell.today && selAmt < 1f) { // the today ring gives way as the selection comes in
             ring.setColor(alpha(Colors.RING_TODAY, 1f - selAmt));

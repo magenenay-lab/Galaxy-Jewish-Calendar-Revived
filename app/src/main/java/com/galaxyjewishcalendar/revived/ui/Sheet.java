@@ -32,7 +32,7 @@ public final class Sheet extends FrameLayout {
         setClickable(true);
 
         scrim = new View(c);
-        scrim.setBackgroundColor(0x8C000000);
+        scrim.setBackgroundColor(Colors.SCRIM);
         scrim.setContentDescription("סגירה");
         scrim.setClickable(true);
         scrim.setOnClickListener(v -> dismiss());
@@ -43,7 +43,7 @@ public final class Sheet extends FrameLayout {
         panel.setBackground(Ui.topRound(c, Colors.CARD, 28));
         panel.setClickable(true); // swallow taps so they do not reach the scrim
         View handle = new View(c);
-        handle.setBackground(Ui.round(c, 0xFF3D424D, 2));
+        handle.setBackground(Ui.round(c, Colors.HANDLE, 2));
         LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(Ui.dpi(c, 36), Ui.dpi(c, 4));
         hp.gravity = Gravity.CENTER_HORIZONTAL;
         hp.topMargin = Ui.dpi(c, 12);
@@ -68,10 +68,10 @@ public final class Sheet extends FrameLayout {
         closeBtn = new TextView(c);
         closeBtn.setText("סגירה");
         closeBtn.setTextSize(16);
-        closeBtn.setTextColor(Colors.WHITE);
+        closeBtn.setTextColor(Colors.TEXT);
         closeBtn.setTypeface(Widgets.bold());
         closeBtn.setGravity(Gravity.CENTER);
-        closeBtn.setBackground(Ui.ripple(c, 0xFF2A3442, 24));
+        closeBtn.setBackground(Ui.ripple(c, Colors.BUTTON_QUIET, 24));
         closeBtn.setClickable(true);
         closeBtn.setVisibility(GONE);
         closeBtn.setOnClickListener(v -> dismiss());

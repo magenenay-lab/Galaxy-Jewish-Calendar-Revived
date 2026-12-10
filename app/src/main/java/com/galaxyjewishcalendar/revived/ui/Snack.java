@@ -22,15 +22,15 @@ public final class Snack extends FrameLayout {
         super(c);
         setVisibility(GONE);
         bar = Widgets.row(c);
-        bar.setBackground(Ui.round(c, 0xFF2E3440, 16));
+        bar.setBackground(Ui.round(c, Colors.SNACK, 16));
         bar.setPadding(Ui.dpi(c, 2), Ui.dpi(c, 8), Ui.dpi(c, 20), Ui.dpi(c, 8)); // physical: the screen is right to left, so right = text side, left = close button side
         bar.setMinimumHeight(Ui.dpi(c, 64));
-        message = Widgets.text(c, 16, Colors.WHITE, Typeface.DEFAULT);
+        message = Widgets.text(c, 16, Colors.SNACK_TEXT, Typeface.DEFAULT);
         message.setMaxLines(3);
         message.setEllipsize(android.text.TextUtils.TruncateAt.END);
         message.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         bar.addView(message, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
-        undo = Widgets.text(c, 16, Colors.ACCENT, Widgets.bold());
+        undo = Widgets.text(c, 16, Colors.SNACK_ACTION, Widgets.bold());
         undo.setText("ביטול");
         undo.setGravity(Gravity.CENTER);
         undo.setMinWidth(Ui.dpi(c, 72));
@@ -38,7 +38,7 @@ public final class Snack extends FrameLayout {
         undo.setClickable(true);
         undo.setOnClickListener(v -> { Runnable r = onUndo; hideNow(); if (r != null) r.run(); });
         bar.addView(undo);
-        close = Widgets.icon(c, R.drawable.ic_close, Colors.WHITE, 24);
+        close = Widgets.icon(c, R.drawable.ic_close, Colors.TEXT, 24);
         close.setContentDescription("סגור הודעה");
         close.setPadding(Ui.dpi(c, 12), Ui.dpi(c, 12), Ui.dpi(c, 12), Ui.dpi(c, 12));
         close.setClickable(true);

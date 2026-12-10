@@ -20,14 +20,14 @@ final class TopBar extends LinearLayout {
         setPadding(Ui.dpi(c, 4), 0, Ui.dpi(c, 12), 0);
         ImageView icon = new ImageView(c);
         icon.setImageResource(iconRes);
-        icon.setColorFilter(Colors.WHITE);
+        icon.setColorFilter(Colors.TEXT);
         icon.setScaleType(ImageView.ScaleType.CENTER);
         icon.setContentDescription(iconDescription);
         icon.setBackground(Ui.ripple(c, 0x00000000, 24));
         icon.setClickable(true);
         icon.setOnClickListener(v -> onIcon.run());
         addView(icon, new LayoutParams(Ui.dpi(c, 48), Ui.dpi(c, 48)));
-        title = Widgets.text(c, 20, Colors.WHITE, Widgets.bold());
+        title = Widgets.text(c, 20, Colors.TEXT, Widgets.bold());
         title.setPadding(0, 0, Ui.dpi(c, 8), 0); // right = start (the screen is always right to left; setPaddingRelative came out mirrored)
         Ui.heading(title);
         addView(title, new LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));

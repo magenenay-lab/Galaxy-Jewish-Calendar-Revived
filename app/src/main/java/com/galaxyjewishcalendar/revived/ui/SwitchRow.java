@@ -25,18 +25,18 @@ public final class SwitchRow extends LinearLayout {
         setClickable(true);
         setOnClickListener(v -> toggle.run());
         LinearLayout texts = Widgets.column(c);
-        TextView t = Widgets.text(c, 17, Colors.WHITE, Widgets.bold());
+        TextView t = Widgets.text(c, 17, Colors.TEXT, Widgets.bold());
         t.setText(title);
         texts.addView(t);
         help = Widgets.text(c, 14, Colors.DISABLED_TEXT, Typeface.DEFAULT);
         help.setLineSpacing(0, 1.1f);
         texts.addView(help);
         addView(texts, new LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
-        word = Widgets.text(c, 14, Colors.WHITE, Widgets.bold());
+        word = Widgets.text(c, 14, Colors.TEXT, Widgets.bold());
         word.setPadding(Ui.dpi(c, 8), 0, Ui.dpi(c, 10), 0);
         addView(word);
         sv = new SwitchView(c);
-        sv.setOnAmt(a -> word.setTextColor(AmtView.mix(Colors.DISABLED_TEXT, Colors.WHITE, a)));
+        sv.setOnAmt(a -> word.setTextColor(AmtView.mix(Colors.DISABLED_TEXT, Colors.TEXT, a)));
         addView(sv);
         setAccessibilityDelegate(new AccessibilityDelegate() {
             @Override public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
@@ -57,7 +57,7 @@ public final class SwitchRow extends LinearLayout {
         help.setVisibility(has ? VISIBLE : GONE);
         word.setText(on ? "פעיל" : "כבוי");
         sv.setOn(on, animate);
-        word.setTextColor(AmtView.mix(Colors.DISABLED_TEXT, Colors.WHITE, sv.amt)); // the word fades with the switch (the listener below follows the motion)
+        word.setTextColor(AmtView.mix(Colors.DISABLED_TEXT, Colors.TEXT, sv.amt)); // the word fades with the switch (the listener below follows the motion)
         setContentDescription(title + (has ? ", " + helpText : ""));
     }
 }

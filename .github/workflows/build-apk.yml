@@ -1,0 +1,51 @@
+name: Build APK
+
+# Builds an installable APK you can download. Press "Run workflow" on this workflow in the Actions tab; when it finishes,
+# the APK is under the run's "Artifacts". This build is debug-signed (no secrets needed) and installs for personal use;
+# it cannot update a copy that was installed from a differently signed APK, so uninstall an older one first if Android refuses.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version name to stamp on the build (e.g. 1.0.0)'
+        required: false
+        default: '1.0.0'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Version code from the version name
+        run: |
+          v="${{ github.event.inputs.version }}"
+          IFS=. read -r major minor patch <<< "$v"
+          echo "APP_VERSION=$v" >> "$GITHUB_ENV"
+          echo "APP_VERSION_CODE=$(( ${major:-1} * 10000 + ${minor:-0} * 100 + ${patch:-0} ))" >> "$GITHUB_ENV"
+
+      - name: Unit and UI tests
+        run: ./gradlew testDebugUnitTest lintDebug
+
+      - name: Build the APK
+        run: |
+          ./gradlew assembleDebug -PappVersion=$APP_VERSION -PappVersionCode=$APP_VERSION_CODE
+          cp app/build/outputs/apk/debug/app-debug.apk "luach-magen-einai-$APP_VERSION.apk"
+
+      - name: Upload the APK
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: luach-magen-einai-apk
+          path: luach-magen-einai-*.apk
+          retention-days: 14

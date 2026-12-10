@@ -75,7 +75,7 @@ public final class ZmanReminderList extends LinearLayout {
         LinearLayout b = Widgets.column(ctx);
         b.setBackground(Widgets.ring(ctx, Colors.CARD, Widgets.ERROR, 16));
         b.setPadding(Ui.dpi(ctx, 16), Ui.dpi(ctx, 14), Ui.dpi(ctx, 16), Ui.dpi(ctx, 14));
-        TextView t = Widgets.text(ctx, 16, Colors.WHITE, Widgets.bold());
+        TextView t = Widgets.text(ctx, 16, Colors.TEXT, Widgets.bold());
         t.setText(w.title);
         b.addView(t);
         if (w.hint != null) {
@@ -85,7 +85,7 @@ public final class ZmanReminderList extends LinearLayout {
             b.addView(h);
         }
         if (w.button != null) {
-            TextView fix = Widgets.outline(ctx, w.button, Colors.WHITE, 44);
+            TextView fix = Widgets.outline(ctx, w.button, Colors.TEXT, 44);
             fix.setOnClickListener(v -> { if (cb != null) cb.fix(w); });
             LinearLayout.LayoutParams flp = Widgets.fill(ctx, 44);
             flp.topMargin = Ui.dpi(ctx, 10);
@@ -102,7 +102,7 @@ public final class ZmanReminderList extends LinearLayout {
         e.setGravity(Gravity.CENTER_HORIZONTAL);
         e.setPadding(Ui.dpi(ctx, 16), Ui.dpi(ctx, 48), Ui.dpi(ctx, 16), Ui.dpi(ctx, 16));
         e.addView(Widgets.icon(ctx, R.drawable.ic_bell, Colors.DISABLED_TEXT, 48));
-        TextView t = Widgets.text(ctx, 20, Colors.WHITE, Widgets.bold());
+        TextView t = Widgets.text(ctx, 20, Colors.TEXT, Widgets.bold());
         t.setText("אין תזכורות");
         t.setGravity(Gravity.CENTER);
         t.setPadding(0, Ui.dpi(ctx, 12), 0, Ui.dpi(ctx, 6));
@@ -123,7 +123,7 @@ public final class ZmanReminderList extends LinearLayout {
         card.setClickable(true);
         card.setOnClickListener(v -> { if (cb != null) cb.open(r); });
         LinearLayout texts = Widgets.column(ctx);
-        TextView title = Widgets.text(ctx, 18, r.on ? Colors.WHITE : Colors.DISABLED_TEXT, Widgets.bold());
+        TextView title = Widgets.text(ctx, 18, r.on ? Colors.TEXT : Colors.DISABLED_TEXT, Widgets.bold());
         title.setText(ZmanReminderText.title(r));
         texts.addView(title);
         TextView days = Widgets.text(ctx, 14, Colors.MUTED, Typeface.DEFAULT);

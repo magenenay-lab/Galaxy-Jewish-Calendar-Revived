@@ -64,7 +64,7 @@ public final class DayEventsSheet {
         head.addView(arrow(R.drawable.ic_chev_right, "היום הקודם", -1));
         LinearLayout mid = Widgets.column(ctx);
         mid.setGravity(Gravity.CENTER_HORIZONTAL);
-        TextView line = Widgets.text(ctx, 19, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView line = Widgets.text(ctx, 19, Colors.TEXT, Typeface.DEFAULT_BOLD);
         line.setText(MonthModel.dayName(day) + " · " + MonthModel.hebrewFull(day));
         line.setGravity(Gravity.CENTER);
         Ui.heading(line);
@@ -95,10 +95,10 @@ public final class DayEventsSheet {
             ImageView ic = new ImageView(ctx);
             ic.setImageResource(R.drawable.ic_calendar_big);
             ic.setScaleType(ImageView.ScaleType.CENTER);
-            ic.setBackground(Ui.round(ctx, Colors.BAR, 28));
+            ic.setBackground(Ui.round(ctx, Colors.RAISED, 28));
             empty.addView(ic, new LinearLayout.LayoutParams(Ui.dpi(ctx, 56), Ui.dpi(ctx, 56)));
             Widgets.gap(ctx, empty, 8);
-            TextView t = Widgets.text(ctx, 17, Colors.WHITE, Widgets.bold());
+            TextView t = Widgets.text(ctx, 17, Colors.TEXT, Widgets.bold());
             t.setText("אין אירועים ביום זה");
             empty.addView(t);
             TextView s = Widgets.text(ctx, 14, Colors.DISABLED_TEXT, Typeface.DEFAULT);
@@ -129,7 +129,7 @@ public final class DayEventsSheet {
     }
 
     private View arrow(int res, String description, int step) {
-        ImageView v = Widgets.icon(ctx, res, Colors.WHITE, 48);
+        ImageView v = Widgets.icon(ctx, res, Colors.TEXT, 48);
         v.setContentDescription(description);
         v.setBackground(Ui.ripple(ctx, 0x00000000, 24));
         v.setClickable(true);
@@ -143,7 +143,7 @@ public final class DayEventsSheet {
         LinearLayout card = Widgets.row(ctx);
         card.setMinimumHeight(Ui.dpi(ctx, 68));
         card.setPadding(Ui.dpi(ctx, 14), Ui.dpi(ctx, 10), Ui.dpi(ctx, 14), Ui.dpi(ctx, 10));
-        card.setBackground(Ui.ripple(ctx, Colors.BAR, 16));
+        card.setBackground(Ui.ripple(ctx, Colors.RAISED, 16));
         card.setClickable(true);
         String title = e.title.isEmpty() ? "ללא כותרת" : e.title;
         String rep = e.repeat == Event.Repeat.ONCE ? "" : repeatText(e.repeat);
@@ -151,13 +151,13 @@ public final class DayEventsSheet {
         card.setContentDescription(title + ", " + Event.hhmm(e.startMin) + " עד " + Event.hhmm(e.endMin) + (rep.isEmpty() ? "" : ", " + rep) + (rem.isEmpty() ? "" : ", " + rem) + ". לחיצה לעריכה");
         card.setOnClickListener(v -> cb.edit(e, day));
         View bar = new View(ctx);
-        bar.setBackground(Ui.round(ctx, 0xFF8DBBF5, 2));
+        bar.setBackground(Ui.round(ctx, Colors.STRIPE, 2));
         card.addView(bar, new LinearLayout.LayoutParams(Ui.dpi(ctx, 4), LinearLayout.LayoutParams.MATCH_PARENT));
         LinearLayout times = Widgets.column(ctx);
         times.setGravity(Gravity.CENTER_HORIZONTAL);
         times.setMinimumWidth(Ui.dpi(ctx, 52));
         times.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
-        TextView st = Widgets.text(ctx, 18, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView st = Widgets.text(ctx, 18, Colors.TEXT, Typeface.DEFAULT_BOLD);
         st.setText(Event.hhmm(e.startMin));
         st.setFontFeatureSettings("tnum");
         TextView et = Widgets.text(ctx, 13, Colors.DISABLED_TEXT, Typeface.DEFAULT);
@@ -169,7 +169,7 @@ public final class DayEventsSheet {
         tp.setMarginStart(Ui.dpi(ctx, 12));
         card.addView(times, tp);
         LinearLayout texts = Widgets.column(ctx);
-        TextView tt = Widgets.text(ctx, 16, Colors.WHITE, Widgets.bold());
+        TextView tt = Widgets.text(ctx, 16, Colors.TEXT, Widgets.bold());
         tt.setText(title);
         tt.setMaxLines(3);
         tt.setEllipsize(android.text.TextUtils.TruncateAt.END);
@@ -186,7 +186,7 @@ public final class DayEventsSheet {
         wrap.addView(card, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
 
         ImageView del = Widgets.icon(ctx, R.drawable.ic_trash, Widgets.DANGER, 56);
-        del.setBackground(Widgets.ring(ctx, Colors.BAR, 0xFF3D424D, 16));
+        del.setBackground(Widgets.ring(ctx, Colors.RAISED, Widgets.EDGE, 16));
         del.setContentDescription("מחק את " + title);
         del.setClickable(true);
         del.setOnClickListener(v -> cb.delete(e));

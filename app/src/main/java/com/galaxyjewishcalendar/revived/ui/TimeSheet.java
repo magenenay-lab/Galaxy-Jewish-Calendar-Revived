@@ -69,7 +69,7 @@ public final class TimeSheet {
         LinearLayout b = sheet.body();
         b.removeAllViews();
         LinearLayout head = Widgets.row(ctx);
-        TextView t = Widgets.text(ctx, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView t = Widgets.text(ctx, 20, Colors.TEXT, Typeface.DEFAULT_BOLD);
         t.setText(title);
         Ui.heading(t);
         head.addView(t, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
@@ -106,7 +106,7 @@ public final class TimeSheet {
         hourField = field("שעה", true);
         minField = field("דקות", false);
         typed.addView(hourField, new LinearLayout.LayoutParams(Ui.dpi(ctx, 96), Ui.dpi(ctx, 56)));
-        TextView colon = Widgets.text(ctx, 22, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView colon = Widgets.text(ctx, 22, Colors.TEXT, Typeface.DEFAULT_BOLD);
         colon.setText(":");
         colon.setPadding(Ui.dpi(ctx, 8), 0, Ui.dpi(ctx, 8), 0);
         typed.addView(colon);
@@ -115,7 +115,7 @@ public final class TimeSheet {
         Widgets.gap(ctx, b, 18);
 
         LinearLayout actions = Widgets.row(ctx);
-        TextView cancel = Widgets.outline(ctx, "ביטול", Colors.WHITE, 52);
+        TextView cancel = Widgets.outline(ctx, "ביטול", Colors.TEXT, 52);
         cancel.setOnClickListener(v -> sheet.dismiss());
         actions.addView(cancel, Widgets.weight(ctx, 1, 52, 5));
         TextView ok = Widgets.primary(ctx, "אישור", 52);
@@ -125,7 +125,7 @@ public final class TimeSheet {
     }
 
     private TextView quickButton(String label, Runnable r) {
-        TextView t = Widgets.outline(ctx, label, Colors.WHITE, 48);
+        TextView t = Widgets.outline(ctx, label, Colors.TEXT, 48);
         t.setTextSize(15);
         t.setOnClickListener(v -> r.run());
         return t;
@@ -137,13 +137,13 @@ public final class TimeSheet {
         e.setContentDescription(description);
         e.setTextSize(22);
         e.setTypeface(Typeface.DEFAULT_BOLD);
-        e.setTextColor(Colors.WHITE);
+        e.setTextColor(Colors.TEXT);
         e.setGravity(Gravity.CENTER);
         e.setSingleLine(true);
         e.setInputType(InputType.TYPE_CLASS_NUMBER);
         e.setImeOptions(EditorInfo.IME_ACTION_DONE);
         e.setSelectAllOnFocus(true);
-        e.setBackground(Widgets.ring(ctx, Colors.BG, 0xFF6B7280, 14));
+        e.setBackground(Widgets.ring(ctx, Colors.BG, Colors.FIELD_EDGE, 14));
         e.setOnClickListener(v -> e.selectAll()); // a second tap would otherwise park the cursor and block typing
         e.setFilters(new InputFilter[] { (src, s, en, dest, ds, de) -> {
             if (src.length() == 0) return null; // deletion

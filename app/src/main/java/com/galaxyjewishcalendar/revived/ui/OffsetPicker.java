@@ -68,7 +68,7 @@ public final class OffsetPicker extends LinearLayout {
         row.addView(stepButton("−", "הפחתת דקה", -1));
         LinearLayout num = Widgets.column(c);
         num.setGravity(Gravity.CENTER);
-        number = Widgets.text(c, 28, Colors.WHITE, Widgets.bold());
+        number = Widgets.text(c, 28, Colors.TEXT, Widgets.bold());
         number.setGravity(Gravity.CENTER);
         TextView word = Widgets.text(c, 14, Colors.MUTED, Typeface.DEFAULT);
         word.setText("דקות");
@@ -82,10 +82,10 @@ public final class OffsetPicker extends LinearLayout {
 
     private View stepButton(String sign, String description, int delta) {
         Context c = getContext();
-        TextView b = Widgets.text(c, 24, Colors.WHITE, Widgets.bold());
+        TextView b = Widgets.text(c, 24, Colors.TEXT, Widgets.bold());
         b.setText(sign);
         b.setGravity(Gravity.CENTER);
-        b.setBackground(Widgets.ring(c, Colors.BAR, Widgets.EDGE, 24));
+        b.setBackground(Widgets.ring(c, Colors.RAISED, Widgets.EDGE, 24));
         b.setContentDescription(description);
         b.setClickable(true);
         b.setOnClickListener(v -> change(cur.withMinutes(cur.minutes + delta)));

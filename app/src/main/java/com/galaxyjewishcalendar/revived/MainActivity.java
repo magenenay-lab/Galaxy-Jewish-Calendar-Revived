@@ -24,7 +24,6 @@ public class MainActivity extends Activity implements HomeScreen.Host {
     private Prefs prefs;
     private EventsController events;
     private ZmanRemindersController zmanReminders;
-    private UpdateController updates;
     private com.galaxyjewishcalendar.revived.place.PlaceProvider place;
     private FrameLayout root;
     private static final String STATE_DAY = "day";
@@ -35,6 +34,8 @@ public class MainActivity extends Activity implements HomeScreen.Host {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        Colors.apply(this); // light or dark, as the phone is set; the screen is rebuilt when that changes
+        com.galaxyjewishcalendar.revived.ui.Fonts.init(this);
         // phones stay portrait (the manifest says so, and the month grid has no room sideways); a tablet or an unfolded foldable may rotate
         if (mayRotate(getResources().getConfiguration().smallestScreenWidthDp)) setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
         getWindow().setStatusBarColor(Color.TRANSPARENT);
@@ -54,6 +55,7 @@ public class MainActivity extends Activity implements HomeScreen.Host {
             }
         };
         root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL); // Hebrew app: always right to left
+        root.setBackgroundColor(Colors.BAR); // behind the status and navigation bars: the colour of the header and the bottom card
         prefs = new Prefs(this);
         home = new HomeScreen(this, prefs);
         home.setHost(this);
@@ -77,9 +79,6 @@ public class MainActivity extends Activity implements HomeScreen.Host {
         events = new EventsController(this, root, home);
         zmanReminders = new ZmanRemindersController(this, root, place::current, home::mode, prefs);
         settings.setReminders(zmanReminders::openList, zmanReminders::summary);
-        updates = new UpdateController(this, root, prefs);
-        settings.setUpdates(updates::checkNow, updates::status);
-        updates.setOnStatus(settings::rebuild);
         times.setOnReminders(zmanReminders::openList);
         times.setOnNewReminder(zmanReminders::openNew);
         zmanReminders.setOnListClosed(settings::rebuild);
@@ -95,6 +94,20 @@ public class MainActivity extends Activity implements HomeScreen.Host {
             return insets;
         });
         setContentView(root);
+        lightBars();
+    }
+
+    /** Dark status and navigation icons on the light theme, light ones on the dark theme. */
+    @SuppressWarnings("deprecation")
+    private void lightBars() {
+        if (Colors.dark()) return;
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            android.view.WindowInsetsController ic = getWindow().getInsetsController();
+            int both = android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS | android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+            if (ic != null) ic.setSystemBarsAppearance(both, both);
+        } else {
+            getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+        }
     }
 
     @Override protected void onSaveInstanceState(Bundle out) {
@@ -106,7 +119,7 @@ public class MainActivity extends Activity implements HomeScreen.Host {
         super.onResume();
         home.refreshToday();
         place.refresh(this::placeFound);
-        updates.checkOnOpen();
+        // this edition has no update check: it is installed from the business, not from the original project's releases
         zmanReminders.refresh(); // back from the system settings: the warning on the reminders list may have gone
     }
 

@@ -7,7 +7,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = 'com.galaxyjewishcalendar.revived'
+        applicationId = 'com.magenenai.luach' // this edition installs as its own app, next to the original
         minSdk = 26
         targetSdk = 35
         // the release workflow passes the tag's version; local builds stay 0.0.1
@@ -58,6 +58,7 @@ android {
         unitTests.returnDefaultValues = true
         unitTests.includeAndroidResources = true // Robolectric loads the app's resources
         unitTests.all {
+            if (project.hasProperty('brandShots')) systemProperty 'brandShots', 'true' // BrandScreensTest takes its pictures only when asked
             testLogging {
                 events 'passed', 'failed', 'skipped' // one line per test; add -PtestLog to also see every tap and what was on screen
                 showStandardStreams = project.hasProperty('testLog')

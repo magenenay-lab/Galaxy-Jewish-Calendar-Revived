@@ -2,6 +2,8 @@
 
 # לוח שנה עברי · Galaxy Jewish Calendar Revived
 
+> **Branded edition** of [Galaxy Jewish Calendar Revived](https://github.com/AmihayHassan/Galaxy-Jewish-Calendar-Revived) by Amihay Hassan, with his permission and under GPL-3.0, for Magen Einai and Netluk. What differs: the name, icon and logos, a light and a dark theme that follow the phone in the brand colours, a display face (Frank Ruhl Libre) for dates, and no update check and no internet permission. Package id: `com.magenenai.luach`. The screenshots below still show the original design.
+
 A simple Hebrew calendar for Android: Hebrew and Gregorian months, holidays, Shabbat and holiday entry/exit times, daily zmanim (Or HaChaim method), and your own events with reminders. Everything is computed on the phone with [KosherJava](https://github.com/KosherJava/zmanim); no account, no ads. The app itself is in Hebrew.
 
 Inspired by the Jewish calendar of the old Galaxy devices.

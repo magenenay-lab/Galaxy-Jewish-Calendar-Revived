@@ -17,7 +17,8 @@ import com.galaxyjewishcalendar.revived.R;
 public final class Widgets {
     private Widgets() { }
 
-    public static final int DANGER = 0xFFFF8A80, ERROR = 0xFFFFB4AB, EDGE = 0xFF3D424D;
+    /** Delete and validation red, and the visible line on a card; (re)set with the rest of the theme by {@link Colors#apply}. The inline values are the light-theme defaults, so these are never garbage before the first apply. */
+    public static int DANGER = 0xFFB3261E, ERROR = 0xFFB3261E, EDGE = 0xFFCED5DB;
 
     public static TextView text(Context c, float sp, int color, Typeface face) {
         TextView t = new TextView(c);
@@ -78,7 +79,7 @@ public final class Widgets {
     public static android.graphics.drawable.Drawable ring(Context c, int fill, int stroke, float radiusDp) {
         GradientDrawable g = Ui.round(c, fill, radiusDp);
         g.setStroke(Ui.dpi(c, 1), stroke);
-        return new RippleDrawable(ColorStateList.valueOf(0x33FFFFFF), g, Ui.round(c, 0xFFFFFFFF, radiusDp));
+        return new RippleDrawable(ColorStateList.valueOf(Colors.RIPPLE), g, Ui.round(c, 0xFFFFFFFF, radiusDp));
     }
 
     /**
@@ -96,7 +97,7 @@ public final class Widgets {
         r.addView(icon(c, iconRes, Colors.ACCENT, 24));
         LinearLayout texts = column(c);
         texts.setPadding(0, 0, Ui.dpi(c, 12), 0); // right = start (the screen is always right to left; setPaddingRelative came out mirrored)
-        TextView t = text(c, two ? 17 : 16, Colors.WHITE, bold());
+        TextView t = text(c, two ? 17 : 16, Colors.TEXT, bold());
         t.setText(title);
         texts.addView(t);
         if (two) {
@@ -140,7 +141,7 @@ public final class Widgets {
         t.setText(label);
         t.setGravity(Gravity.CENTER);
         t.setMinHeight(Ui.dpi(c, heightDp));
-        t.setBackground(ring(c, 0x00000000, color == Colors.WHITE ? EDGE : color, heightDp / 2f));
+        t.setBackground(ring(c, 0x00000000, color == Colors.TEXT ? EDGE : color, heightDp / 2f));
         t.setClickable(true);
         Ui.press(t);
         return t;

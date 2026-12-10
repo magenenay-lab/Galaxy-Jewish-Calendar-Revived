@@ -16,7 +16,6 @@ import com.galaxyjewishcalendar.revived.R;
 import com.galaxyjewishcalendar.revived.Today;
 import com.galaxyjewishcalendar.revived.calendar.MonthModel;
 import com.galaxyjewishcalendar.revived.calendar.ShabbatLine;
-import com.galaxyjewishcalendar.revived.update.UpdateCheck;
 import com.galaxyjewishcalendar.revived.zmanim.MomentTimes;
 import com.kosherjava.zmanim.util.GeoLocation;
 import java.time.DayOfWeek;
@@ -31,8 +30,7 @@ public final class SettingsScreen extends LinearLayout {
     private final Context ctx;
     private final Prefs prefs;
     private final LinearLayout column;
-    private Runnable onBack, onChange, onReminders, onCheckUpdate;
-    private java.util.function.Supplier<String> updateStatus = () -> "";
+    private Runnable onBack, onChange, onReminders;
     private java.util.function.Supplier<String> remindersSummary = () -> "";
     private int tier = Tier.A;
     private MonthModel.Mode mode = MonthModel.Mode.HEBREW;
@@ -77,7 +75,6 @@ public final class SettingsScreen extends LinearLayout {
     public void setReminders(Runnable open, java.util.function.Supplier<String> summary) { onReminders = open; remindersSummary = summary; }
 
     /** The row that checks for a new version; {@code status} is its second line (read each time the screen is built). */
-    public void setUpdates(Runnable check, java.util.function.Supplier<String> status) { onCheckUpdate = check; updateStatus = status; }
 
     /** Rebuild for the current screen tier and calendar mode (the other-date switch names the other calendar). */
     public void show(int tier, MonthModel.Mode mode, GeoLocation place, LocalDate selected) {
@@ -182,7 +179,7 @@ public final class SettingsScreen extends LinearLayout {
         foot.setPadding(Ui.dpi(ctx, 16), 0, Ui.dpi(ctx, 16), Ui.dpi(ctx, 8)); // left: the button keeps off the card edge
         TextView cap = caption("כך ייראה השבוע, לפי ההגדרות שלמטה. לחצו על יום כדי לראות איך הוא נראה כשהוא נבחר");
         foot.addView(cap, new LinearLayout.LayoutParams(0, LayoutParams.WRAP_CONTENT, 1));
-        TextView today = Widgets.outline(ctx, "היום", Colors.WHITE, 44);
+        TextView today = Widgets.outline(ctx, "היום", Colors.TEXT, 44);
         today.setContentDescription("הצג את היום הנוכחי בתצוגה המקדימה");
         today.setOnClickListener(v -> movePreview(Today.date()));
         today.setPadding(Ui.dpi(ctx, 24), 0, Ui.dpi(ctx, 24), 0);
@@ -256,16 +253,63 @@ public final class SettingsScreen extends LinearLayout {
         heading("תזכורות");
         LinearLayout reminders = card();
         reminders.addView(remindersRow());
-        heading("עדכונים");
-        LinearLayout updates = card();
-        updates.addView(updateRow());
-        updates.addView(Widgets.divider(ctx));
-        LinearLayout auto = group(updates, "מתי לבדוק עדכונים?", "הבדיקה היא מול דף הגרסאות ב־GitHub");
-        auto.addView(radio("upd:open", "בפתיחת האפליקציה", "פעם ביום לכל היותר", prefs.updateAuto(), () -> { prefs.setUpdateAuto(true); changed(); }));
-        auto.addView(radio("upd:manual", "ידנית בלבד", "רק כשתלחצו על \"בדיקת עדכונים\"", !prefs.updateAuto(), () -> { prefs.setUpdateAuto(false); changed(); }));
+        // this edition has no update check (it never goes online), so no "updates" group here
         heading("על האפליקציה");
-        card().addView(githubRow());
+        LinearLayout about = card();
+        about.addView(brandBlock());
+        about.addView(Widgets.divider(ctx));
+        about.addView(githubRow());
         column.addView(versionLine());
+    }
+
+    /**
+     * Whose app this is: both logos on a white plate (they are drawn for white, so the plate stays white on the dark theme too), the
+     * name, and where the code comes from.
+     */
+    private View brandBlock() {
+        LinearLayout b = new LinearLayout(ctx);
+        b.setOrientation(VERTICAL);
+        b.setPadding(Ui.dpi(ctx, 16), Ui.dpi(ctx, 16), Ui.dpi(ctx, 16), Ui.dpi(ctx, 14));
+        LinearLayout plate = new LinearLayout(ctx);
+        plate.setGravity(Gravity.CENTER_VERTICAL);
+        android.graphics.drawable.GradientDrawable pg = Ui.round(ctx, Colors.PLATE, 14);
+        pg.setStroke(Ui.dpi(ctx, 1), Colors.DIVIDER);
+        plate.setBackground(pg);
+        plate.setPadding(Ui.dpi(ctx, 12), Ui.dpi(ctx, 14), Ui.dpi(ctx, 12), Ui.dpi(ctx, 14));
+        plate.addView(logo(R.drawable.brand_logo_magen, "מגן עיניי, להכניס טוב לבית"), new LayoutParams(0, Ui.dpi(ctx, 128), 1));
+        View rule = new View(ctx);
+        rule.setBackgroundColor(0xFFE3E7EB); // on the white plate in both themes
+        LayoutParams rp = new LayoutParams(Ui.dpi(ctx, 1), Ui.dpi(ctx, 96));
+        rp.setMargins(Ui.dpi(ctx, 10), 0, Ui.dpi(ctx, 10), 0);
+        plate.addView(rule, rp);
+        plate.addView(logo(R.drawable.brand_logo_netluk, "נטלוק, מפתחים טכנולוגיה נקייה, בשבילך"), new LayoutParams(0, Ui.dpi(ctx, 128), 1));
+        b.addView(plate);
+        TextView name = Widgets.text(ctx, 19, Colors.TEXT, Fonts.displayBold(ctx));
+        name.setText("לוח שנה עברי");
+        name.setGravity(Gravity.CENTER);
+        name.setPadding(0, Ui.dpi(ctx, 14), 0, 0);
+        Ui.heading(name);
+        b.addView(name);
+        TextView by = Widgets.text(ctx, 15, Colors.GOLD, Typeface.create("sans-serif-medium", Typeface.BOLD));
+        by.setText("מבית מגן עיניי ונטלוק");
+        by.setGravity(Gravity.CENTER);
+        b.addView(by);
+        TextView note = Widgets.text(ctx, 14, Colors.MUTED, Typeface.DEFAULT);
+        note.setText("כל החישובים נעשים בטלפון. האפליקציה לא מתחברת לאינטרנט, בלי פרסומות ובלי חשבון. מבוססת על הקוד הפתוח של Galaxy Jewish Calendar Revived מאת עמיחי חסן, ברישיון GPL-3.0.");
+        note.setGravity(Gravity.CENTER);
+        note.setLineSpacing(0, 1.15f);
+        note.setPadding(0, Ui.dpi(ctx, 10), 0, 0);
+        b.addView(note);
+        return b;
+    }
+
+    private View logo(int res, String description) {
+        android.widget.ImageView v = new android.widget.ImageView(ctx);
+        v.setImageResource(res);
+        v.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
+        v.setAdjustViewBounds(true);
+        v.setContentDescription(description);
+        return v;
     }
 
     private View remindersRow() {
@@ -274,18 +318,12 @@ public final class SettingsScreen extends LinearLayout {
         return row;
     }
 
-    private View updateRow() {
-        View row = Widgets.linkRow(ctx, R.drawable.ic_repeat, "בדיקת עדכונים", updateStatus.get(), () -> { if (onCheckUpdate != null) onCheckUpdate.run(); });
-        row.setContentDescription("בדיקת עדכונים, " + updateStatus.get());
-        return row;
-    }
-
     private View githubRow() {
-        View row = Widgets.linkRow(ctx, R.drawable.ic_github, "הקוד זמין באתר GitHub", "קוד פתוח. אפשר לדווח על תקלות ולהציע שיפורים", () -> {
-            try { ctx.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(UpdateCheck.repoUrl())).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
+        View row = Widgets.linkRow(ctx, R.drawable.ic_github, "קוד המקור ב־GitHub", "הפרויקט המקורי, קוד פתוח", () -> {
+            try { ctx.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/AmihayHassan/Galaxy-Jewish-Calendar-Revived")).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
             catch (ActivityNotFoundException e) { /* no browser: nothing to open */ }
         }, Widgets.icon(ctx, R.drawable.ic_external, Colors.DISABLED_TEXT, 24)); // the trailing icon says it leaves the app
-        row.setContentDescription("הקוד זמין באתר GitHub. קוד פתוח, אפשר לדווח על תקלות ולהציע שיפורים");
+        row.setContentDescription("קוד המקור באתר GitHub. הפרויקט המקורי, קוד פתוח");
         return row;
     }
 
@@ -304,7 +342,7 @@ public final class SettingsScreen extends LinearLayout {
     private LinearLayout group(LinearLayout parent, String title, String subtitle) {
         LinearLayout g = new LinearLayout(ctx);
         g.setOrientation(VERTICAL);
-        TextView t = Widgets.text(ctx, 17, Colors.WHITE, Typeface.create("sans-serif-medium", Typeface.BOLD));
+        TextView t = Widgets.text(ctx, 17, Colors.TEXT, Typeface.create("sans-serif-medium", Typeface.BOLD));
         t.setText(title);
         Ui.heading(t);
         t.setPadding(Ui.dpi(ctx, 16), Ui.dpi(ctx, 14), Ui.dpi(ctx, 16), Ui.dpi(ctx, subtitle == null ? 2 : 0));
@@ -350,7 +388,7 @@ public final class SettingsScreen extends LinearLayout {
         row.setPadding(Ui.dpi(ctx, 16), Ui.dpi(ctx, 4), Ui.dpi(ctx, 16), Ui.dpi(ctx, 16));
         row.addView(stepButton("−5", "הפחת 5 דקות", value - 5));
         row.addView(stepButton("−1", "הפחת דקה", value - 1));
-        TextView num = Widgets.text(ctx, 24, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView num = Widgets.text(ctx, 24, Colors.TEXT, Typeface.DEFAULT_BOLD);
         num.setText(value + " דק׳");
         num.setGravity(Gravity.CENTER);
         num.setBackground(Ui.round(ctx, Colors.BG, 28));
@@ -364,7 +402,7 @@ public final class SettingsScreen extends LinearLayout {
     }
 
     private View stepButton(String label, String description, int target) {
-        TextView b = Widgets.text(ctx, 16, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView b = Widgets.text(ctx, 16, Colors.TEXT, Typeface.DEFAULT_BOLD);
         b.setText(label);
         b.setTextDirection(View.TEXT_DIRECTION_LTR);
         b.setGravity(Gravity.CENTER);

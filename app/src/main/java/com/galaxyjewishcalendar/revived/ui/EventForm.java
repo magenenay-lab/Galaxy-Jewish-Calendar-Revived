@@ -61,8 +61,8 @@ public final class EventForm extends FormPage {
         Widgets.gap(c, body, 6);
         titleField = new EditText(c);
         titleField.setHint("הקלדת כותרת");
-        titleField.setHintTextColor(0xFF8A93A3);
-        titleField.setTextColor(Colors.WHITE);
+        titleField.setHintTextColor(Colors.HINT);
+        titleField.setTextColor(Colors.TEXT);
         titleField.setTextSize(20);
         titleField.setSingleLine(true);
         titleField.setFilters(new android.text.InputFilter[] {new android.text.InputFilter.LengthFilter(Event.MAX_TITLE)});
@@ -133,14 +133,14 @@ public final class EventForm extends FormPage {
         col.addView(l);
         Widgets.gap(ctx, col, 8);
         LinearLayout r = Widgets.row(ctx);
-        TextView date = Widgets.text(ctx, 17, Colors.WHITE, Widgets.bold());
+        TextView date = Widgets.text(ctx, 17, Colors.TEXT, Widgets.bold());
         date.setPadding(Ui.dpi(ctx, 14), Ui.dpi(ctx, 6), Ui.dpi(ctx, 14), Ui.dpi(ctx, 6));
         date.setGravity(Gravity.CENTER_VERTICAL | Gravity.START);
         date.setMinHeight(Ui.dpi(ctx, 56));
         date.setClickable(true);
         date.setBackground(boxBg(false));
         date.setOnClickListener(v -> { hideKeyboard(); if (cb != null) cb.pickDate(isStart ? "תאריך התחלה" : "תאריך סיום", isStart ? working.start : working.end, d -> setDate(isStart, d)); });
-        TextView time = Widgets.text(ctx, 24, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView time = Widgets.text(ctx, 24, Colors.TEXT, Typeface.DEFAULT_BOLD);
         time.setTextDirection(View.TEXT_DIRECTION_LTR);
         time.setGravity(Gravity.CENTER);
         time.setFontFeatureSettings("tnum");
@@ -159,14 +159,14 @@ public final class EventForm extends FormPage {
     }
 
     private GradientDrawable boxBg(boolean error) {
-        GradientDrawable g = Ui.round(ctx, Colors.BAR, 16);
+        GradientDrawable g = Ui.round(ctx, Colors.RAISED, 16);
         g.setStroke(Ui.dpi(ctx, 2), error ? Widgets.DANGER : 0x00000000);
         return g;
     }
 
     private void styleTitle(boolean error) {
         GradientDrawable g = Ui.round(ctx, Colors.CARD, 16);
-        g.setStroke(Ui.dpi(ctx, 2), error ? Widgets.DANGER : 0xFF6B7280);
+        g.setStroke(Ui.dpi(ctx, 2), error ? Widgets.DANGER : Colors.FIELD_EDGE);
         titleField.setBackground(g);
     }
 

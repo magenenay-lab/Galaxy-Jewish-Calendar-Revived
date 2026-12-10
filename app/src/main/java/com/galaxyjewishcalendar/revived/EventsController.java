@@ -220,7 +220,7 @@ final class EventsController {
         r.setOnClickListener(v -> click.run());
         r.addView(Widgets.icon(activity, icon, Colors.ACCENT, 40));
         LinearLayout t = Widgets.column(activity);
-        TextView l = Widgets.text(activity, 17, Colors.WHITE, Widgets.bold());
+        TextView l = Widgets.text(activity, 17, Colors.TEXT, Widgets.bold());
         l.setText(label);
         t.addView(l);
         if (help != null) {
@@ -252,7 +252,7 @@ final class EventsController {
     private void exportSheet(List<Event> all, int choice, int years) {
         LinearLayout b = sheet.body();
         b.removeAllViews();
-        TextView title = Widgets.text(activity, 20, Colors.WHITE, Typeface.DEFAULT_BOLD);
+        TextView title = Widgets.text(activity, 20, Colors.TEXT, Typeface.DEFAULT_BOLD);
         title.setText("ייצוא אירועים");
         Ui.heading(title);
         b.addView(title);
@@ -280,7 +280,7 @@ final class EventsController {
         }
         Widgets.gap(activity, b, 18);
         LinearLayout actions = Widgets.row(activity);
-        TextView cancel = Widgets.outline(activity, "ביטול", Colors.WHITE, 52);
+        TextView cancel = Widgets.outline(activity, "ביטול", Colors.TEXT, 52);
         cancel.setOnClickListener(v -> sheet.dismiss());
         actions.addView(cancel, Widgets.weight(activity, 1, 52, 5));
         TextView go = Widgets.primary(activity, "ייצוא", 52);
@@ -301,7 +301,7 @@ final class EventsController {
         int[] steps = {-5, -1, 1, 5};
         for (int i = 0; i < 4; i++) {
             if (i == 2) {
-                TextView num = Widgets.text(activity, 22, Colors.WHITE, Typeface.DEFAULT_BOLD);
+                TextView num = Widgets.text(activity, 22, Colors.TEXT, Typeface.DEFAULT_BOLD);
                 num.setText(String.valueOf(years));
                 num.setGravity(android.view.Gravity.CENTER);
                 num.setBackground(Ui.round(activity, Colors.BG, 28));
@@ -311,7 +311,7 @@ final class EventsController {
                 row.addView(num, np);
             }
             int step = steps[i], target = Math.max(1, Math.min(100, years + step));
-            TextView bt = Widgets.outline(activity, (step > 0 ? "+" : "−") + Math.abs(step), Colors.WHITE, 48);
+            TextView bt = Widgets.outline(activity, (step > 0 ? "+" : "−") + Math.abs(step), Colors.TEXT, 48);
             bt.setTextDirection(View.TEXT_DIRECTION_LTR);
             bt.setContentDescription((step > 0 ? "הוסף " : "הפחת ") + Math.abs(step) + (Math.abs(step) == 1 ? " שנה" : " שנים"));
             bt.setOnClickListener(v -> exportSheet(all, 2, target));

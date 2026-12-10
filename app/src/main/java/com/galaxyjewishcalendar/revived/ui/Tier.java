@@ -11,8 +11,12 @@ public final class Tier {
     private Tier() {}
 
     public static final int A = 3, B = 2, C = 1, D = 0;
-    /** Height in dp of everything except the 6 week rows (bars, card, weekday row): 397 measured on the final design + 56 for the reserved next-event slot. */
-    static final float CHROME_DP = 453f;
+    /**
+     * Height in dp of everything except the 6 week rows (bars, card, weekday row): 397 measured on the original design + 56 for the
+     * reserved next-event slot, + 8 for this edition's header (the 37 dp brand line and hairline, less 30 dp taken from the paddings of
+     * the month bar, the card and the weekday row, plus a little for the larger display letters).
+     */
+    static final float CHROME_DP = 461f;
     static final float[] LOWER_BOUND = {Float.NEGATIVE_INFINITY, 48f, 56f, 65f}; // index = tier
     static final float HYSTERESIS_DP = 2f;
 

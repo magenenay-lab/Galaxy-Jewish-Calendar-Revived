@@ -24,12 +24,12 @@ public final class SwitchView extends AmtView {
         Context ctx = getContext();
         float w = getWidth(), h = getHeight(), edge = Ui.dp(ctx, 2), radius = h / 2;
         p.setStyle(Paint.Style.FILL);
-        p.setColor(mix(Colors.BAR, Colors.ACCENT, amt));
+        p.setColor(mix(Colors.RAISED, Colors.ACCENT, amt));
         r.set(0, 0, w, h);
         c.drawRoundRect(r, radius, radius, p);
         p.setStyle(Paint.Style.STROKE);
         p.setStrokeWidth(edge);
-        p.setColor(mix(0xFF8A93A3, Colors.ACCENT, amt));
+        p.setColor(mix(Colors.HINT, Colors.ACCENT, amt));
         r.set(edge / 2, edge / 2, w - edge / 2, h - edge / 2);
         c.drawRoundRect(r, radius, radius, p);
 
@@ -40,14 +40,14 @@ public final class SwitchView extends AmtView {
         float offX = rtl ? right : left, onX = rtl ? left : right;
         float cx = offX + (onX - offX) * amt;
         p.setStyle(Paint.Style.FILL);
-        p.setColor(mix(0xFFAAB1BE, Colors.WHITE, amt));
+        p.setColor(mix(Colors.DISABLED_TEXT, 0xFFFFFFFF, amt));
         c.drawCircle(cx, h / 2, t / 2, p);
         if (amt > 0.05f) {
             p.setStyle(Paint.Style.STROKE);
             p.setStrokeCap(Paint.Cap.ROUND);
             p.setStrokeJoin(Paint.Join.ROUND);
             p.setStrokeWidth(Ui.dp(ctx, 3));
-            p.setColor(Colors.SELECTED);
+            p.setColor(Colors.dark() ? Colors.SELECTED : Colors.ACCENT); // the tick on the white thumb
             p.setAlpha((int) (255 * amt));
             float u = Ui.dp(ctx, 1) * amt;
             tick[0] = cx - 6 * u;
