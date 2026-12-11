@@ -30,6 +30,13 @@
             </intent-filter>
         </activity>
 
+        <!-- hands the shared calendar picture to the app the user picks, read-only, by a one-time grant -->
+        <provider
+            android:name=".ShareProvider"
+            android:authorities="${applicationId}.share"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
         <receiver
             android:name=".events.ReminderReceiver"
             android:exported="false">

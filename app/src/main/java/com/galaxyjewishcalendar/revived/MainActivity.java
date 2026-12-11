@@ -193,7 +193,9 @@ public class MainActivity extends Activity implements HomeScreen.Host {
     @Override public java.util.List<com.galaxyjewishcalendar.revived.events.Event> eventsOn(LocalDate d) { return events == null ? java.util.Collections.emptyList() : events.eventsOn(d); }
     @Override public void openEvents() { events.openDay(home.selectedDate()); }
     @Override public void openMenu() {
-        events.openMenu(this::openLearning, this::openAgenda, this::openPicker, this::openSettings);
+        events.openMenu(this::openLearning, this::openAgenda, this::openPicker, this::openSettings, () -> Sharing.shareApp(this), () -> {
+            Sharing.shareScreen(this, home, () -> events.showMessage("לא הצלחנו להכין את התמונה"));
+        });
     }
 
     private void openAgenda() {

@@ -201,7 +201,7 @@ final class EventsController {
     }
 
     // ---------- ⋮ menu ----------
-    void openMenu(Runnable learning, Runnable agenda, Runnable goToDate, Runnable settings) {
+    void openMenu(Runnable learning, Runnable agenda, Runnable goToDate, Runnable settings, Runnable shareApp, Runnable shareScreen) {
         LinearLayout b = sheet.body();
         b.removeAllViews();
         b.addView(menuRow(R.drawable.ic_book, "לימוד יומי", "דף יומי, משנה, רמב״ם ועוד, לפי היום שנבחר", () -> { sheet.dismiss(); learning.run(); }));
@@ -210,6 +210,8 @@ final class EventsController {
         b.addView(menuRow(R.drawable.ic_settings, "הגדרות", null, () -> { sheet.dismiss(); settings.run(); }));
         b.addView(menuRow(R.drawable.ic_export, "ייצוא אירועים", "קובץ ‎.ics‎ לגוגל קלנדר ולוחות שנה אחרים", () -> { sheet.dismiss(); startExport(); }));
         b.addView(menuRow(R.drawable.ic_import, "ייבוא אירועים", "מקובץ ‎.ics‎", () -> { sheet.dismiss(); startImport(); }));
+        b.addView(menuRow(R.drawable.ic_share, "שיתוף האפליקציה", "קישור להורדה, לשלוח לחברים", () -> { sheet.dismiss(); shareApp.run(); }));
+        b.addView(menuRow(R.drawable.ic_image, "שיתוף צילום מסך", "תמונה של הלוח כפי שהוא עכשיו", () -> { sheet.dismiss(); shareScreen.run(); }));
         sheet.show();
     }
 
