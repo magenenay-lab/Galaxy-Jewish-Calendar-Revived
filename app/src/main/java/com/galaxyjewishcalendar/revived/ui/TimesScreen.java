@@ -57,7 +57,7 @@ public final class TimesScreen {
         head.addView(gregLine);
         col.addView(head);
         dayInfo = Widgets.column(c); // the week's portion, the Omer and the molad: filled in build()
-        dayInfo.setBackground(Ui.round(c, Colors.BAR, 16));
+        dayInfo.setBackground(Ui.round(c, Colors.RAISED, 16));
         dayInfo.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 4), Ui.dpi(c, 16), Ui.dpi(c, 12));
         col.addView(dayInfo, cardParams(c));
         col.addView(placeCard(c), cardParams(c));
@@ -194,7 +194,7 @@ public final class TimesScreen {
         a.setText(l.label);
         a.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         r.addView(a);
-        TextView b = Widgets.text(ctx, 17, Colors.WHITE, Typeface.DEFAULT);
+        TextView b = Widgets.text(ctx, 17, Colors.TEXT, Typeface.DEFAULT);
         b.setText(l.text);
         b.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         r.addView(b);
