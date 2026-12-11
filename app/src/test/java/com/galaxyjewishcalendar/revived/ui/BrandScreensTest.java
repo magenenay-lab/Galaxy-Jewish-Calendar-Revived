@@ -66,12 +66,12 @@ public class BrandScreensTest extends AppDriver {
         return null;
     }
 
-    @Test @Config(qualifiers = "w384dp-h832dp-xxhdpi-notnight")
+    @Test @Config(qualifiers = "w384dp-h832dp-notnight-xxhdpi")
     public void light() throws Exception { assumeTrue(wanted()); tour("light"); }
 
-    @Test @Config(qualifiers = "w384dp-h832dp-xxhdpi-night")
+    @Test @Config(qualifiers = "w384dp-h832dp-night-xxhdpi")
     public void dark() throws Exception { assumeTrue(wanted()); tour("dark"); }
 
-    @Test @Config(qualifiers = "w360dp-h740dp-xxhdpi-notnight")
+    @Test @Config(qualifiers = "w360dp-h740dp-notnight-xxhdpi")
     public void smallLight() throws Exception { assumeTrue(wanted()); launch(); shoot("small-light-home"); }
 }

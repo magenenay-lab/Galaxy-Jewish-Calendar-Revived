@@ -276,8 +276,8 @@ public final class SettingsScreen extends LinearLayout {
         about.addView(brandBlock());
         about.addView(Widgets.divider(ctx));
         about.addView(contactBlock());
-        column.addView(versionLine());
         column.addView(licenseLine());
+        column.addView(versionLine()); // the version stays the very last line, as in the original app
     }
 
     /** Save the appearance choice and rebuild the whole screen in the new colours (every view reads the colours when it is built). */
@@ -353,10 +353,10 @@ public final class SettingsScreen extends LinearLayout {
     /** One small, quiet line: this app is a modified version of free software, as its licence (GPL-3.0) requires it to state. */
     private TextView licenseLine() {
         TextView t = Widgets.text(ctx, 12, Colors.DISABLED_TEXT, Typeface.DEFAULT);
-        t.setText("מבוסס על תוכנה חופשית, גרסה שעברה שינויים, ברישיון GPL-3.0. קוד המקור זמין לפי בקשה.");
+        t.setText("מבוסס על תוכנה חופשית, עם שינויים, ברישיון GPL-3.0. קוד המקור זמין לפי בקשה.");
         t.setGravity(Gravity.CENTER);
         t.setLineSpacing(0, 1.1f);
-        t.setPadding(Ui.dpi(ctx, 24), 0, Ui.dpi(ctx, 24), Ui.dpi(ctx, 20));
+        t.setPadding(Ui.dpi(ctx, 24), Ui.dpi(ctx, 16), Ui.dpi(ctx, 24), 0);
         return t;
     }
 
