@@ -303,7 +303,7 @@ public final class SettingsScreen extends LinearLayout {
         plate.addView(logo(R.drawable.brand_logo_netluk, "נטלוק, מפתחים טכנולוגיה נקייה, בשבילך"), new LayoutParams(0, Ui.dpi(ctx, 128), 1));
         b.addView(plate);
         TextView name = Widgets.text(ctx, 19, Colors.TEXT, Fonts.displayBold(ctx));
-        name.setText("לוח שנה עברי");
+        name.setText("תאריך עברי");
         name.setGravity(Gravity.CENTER);
         name.setPadding(0, Ui.dpi(ctx, 14), 0, 0);
         Ui.heading(name);

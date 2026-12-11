@@ -315,7 +315,7 @@ public final class HomeScreen extends LinearLayout {
         l.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 6), Ui.dpi(c, 16), 0);
         TextView name = new TextView(c);
         android.text.SpannableStringBuilder s = new android.text.SpannableStringBuilder();
-        s.append("לוח שנה עברי");
+        s.append("תאריך עברי");
         s.setSpan(new android.text.style.ForegroundColorSpan(Colors.TEXT), 0, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         s.setSpan(new android.text.style.RelativeSizeSpan(1.12f), 0, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         int from = s.length();
@@ -326,7 +326,7 @@ public final class HomeScreen extends LinearLayout {
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
         name.setSingleLine(true);
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        name.setContentDescription("לוח שנה עברי, מבית מגן עיניי");
+        name.setContentDescription("תאריך עברי, מבית מגן עיניי");
         name.setGravity(Gravity.CENTER);
         l.addView(name, new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT));
         return l;

@@ -95,6 +95,7 @@ public class MainActivity extends Activity implements HomeScreen.Host {
         });
         setContentView(root);
         lightBars();
+        registerBack();
     }
 
     /** Dark status and navigation icons on the light theme, light ones on the dark theme. */
@@ -142,11 +143,34 @@ public class MainActivity extends Activity implements HomeScreen.Host {
 
     @Override public void openTimes() { times.show(home.selectedDate(), home.place(), home.isSelectedToday()); }
 
+    /**
+     * Back on Android 15 and older (and in tests): close the top layer, or leave the app when nothing is open. Kept on
+     * purpose: phones before Android 13 have no OnBackInvokedDispatcher. Android 16 never calls it; registerBack() covers that.
+     */
+    @SuppressWarnings("deprecation")
+    @android.annotation.SuppressLint("GestureBackNavigation")
     @Override public void onBackPressed() {
-        if (events.onBack() || zmanReminders.onBack()) return;
-        if (settings.getVisibility() == View.VISIBLE) closeSettings();
-        else if (timesSheet.isShowing()) timesSheet.dismiss();
-        else super.onBackPressed();
+        if (!closeTopLayer()) super.onBackPressed();
+    }
+
+    /** Closes the top-most open layer (a sheet, a form, settings, the times card); false when nothing was open. */
+    private boolean closeTopLayer() {
+        if (events.onBack() || zmanReminders.onBack()) return true;
+        if (settings.getVisibility() == View.VISIBLE) { closeSettings(); return true; }
+        if (timesSheet.isShowing()) { timesSheet.dismiss(); return true; }
+        return false;
+    }
+
+    /**
+     * Back on Android 16 and newer: an app that targets API 36 no longer gets onBackPressed, so the same logic is
+     * registered here. On Android 13 to 15 the system ignores this callback (the app does not opt in) and calls onBackPressed.
+     */
+    @SuppressWarnings("deprecation")
+    private void registerBack() {
+        if (android.os.Build.VERSION.SDK_INT < 33) return;
+        getOnBackInvokedDispatcher().registerOnBackInvokedCallback(android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, () -> {
+            if (!closeTopLayer()) super.onBackPressed(); // nothing open: the system's own back (the app goes to the background)
+        });
     }
     @Override public java.util.List<com.galaxyjewishcalendar.revived.events.Event> allEvents() { return events == null ? java.util.Collections.emptyList() : events.allEvents(); }
     @Override public java.util.List<com.galaxyjewishcalendar.revived.events.Event> eventsOn(LocalDate d) { return events == null ? java.util.Collections.emptyList() : events.eventsOn(d); }
