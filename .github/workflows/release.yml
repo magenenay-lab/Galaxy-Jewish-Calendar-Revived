@@ -1,7 +1,7 @@
-name: Release APK
+name: Release (APK and Google Play bundle)
 
 # Runs when a version tag is pushed (git tag v0.1.0 && git push origin v0.1.0). Nothing runs on ordinary pushes.
-# Every run waits for the maintainer's approval (environment "release"). The Run workflow button is a dry run: the same build and checks (version 0.0.1), the APK is kept for a day as a download, nothing is published.
+# Every run waits for approval (environment "release", which holds the signing secrets). The Run workflow button is a dry run: the same build and checks (version 0.0.1), the APK and the .aab are kept for a day as a download, nothing is published.
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+']
@@ -35,12 +35,13 @@ jobs:
           [ "$GITHUB_REF_TYPE" = tag ] && v="${GITHUB_REF_NAME#v}"
           IFS=. read -r major minor patch <<< "$v"
           echo "APP_VERSION=$v" >> "$GITHUB_ENV"
-          echo "APP_VERSION_CODE=$((major * 10000 + minor * 100 + patch))" >> "$GITHUB_ENV"
+          # this edition's codes: 1.4.0 was 14000, so 1.5.0 is 15000 and 1.5.1 is 15001 (minor stays below 10, patch below 1000)
+          echo "APP_VERSION_CODE=$((major * 10000 + minor * 1000 + patch))" >> "$GITHUB_ENV"
 
       - name: Unit tests
         run: ./gradlew testDebugUnitTest
 
-      - name: Build the signed APK
+      - name: Build the signed APK and the Google Play bundle
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
@@ -51,18 +52,21 @@ jobs:
           [ -n "$KEYSTORE_BASE64" ] || { echo "KEYSTORE_BASE64 is not set"; exit 1; }
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
           export KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
-          ./gradlew assembleRelease -PappVersion=$APP_VERSION -PappVersionCode=$APP_VERSION_CODE
-          cp app/build/outputs/apk/release/app-release.apk "luach-magen-einai-$APP_VERSION.apk"
+          ./gradlew assembleRelease bundleRelease -PappVersion=$APP_VERSION -PappVersionCode=$APP_VERSION_CODE
+          cp app/build/outputs/apk/release/app-release.apk "taarich-ivri-$APP_VERSION.apk"
+          cp app/build/outputs/bundle/release/app-release.aab "taarich-ivri-$APP_VERSION.aab"
           rm -f "$RUNNER_TEMP/release.jks"
 
-      - name: Check the APK is signed with the project's key
+      - name: Check the APK and the bundle are signed with the project's key
         run: |
           apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
-          "$apksigner" verify --print-certs "luach-magen-einai-$APP_VERSION.apk" > "$RUNNER_TEMP/certs.txt" 2>&1 || { cat "$RUNNER_TEMP/certs.txt"; exit 1; }
+          "$apksigner" verify --print-certs "taarich-ivri-$APP_VERSION.apk" > "$RUNNER_TEMP/certs.txt" 2>&1 || { cat "$RUNNER_TEMP/certs.txt"; exit 1; }
           actual=$(sed -n 's/^.*Signer.*certificate SHA-256 digest: *//p' "$RUNNER_TEMP/certs.txt" | sort -u | tr -d '[:space:]') # every signer line, one distinct value
           expected=$(tr -d '[:space:]' < .github/signing-cert.sha256)
           [ -n "$actual" ] && [ "$actual" = "$expected" ] || { echo "the APK is not signed with the expected certificate: expected $expected, got ${actual:-nothing}"; cat "$RUNNER_TEMP/certs.txt"; exit 1; }
-          sha256sum luach-magen-einai-*.apk > SHA256SUMS.txt
+          bundle=$(keytool -printcert -jarfile "taarich-ivri-$APP_VERSION.aab" | sed -n 's/^.*SHA256: *//p' | head -1 | tr -d ':[:space:]' | tr 'A-F' 'a-f')
+          [ "$bundle" = "$expected" ] || { echo "the bundle is not signed with the expected certificate: expected $expected, got ${bundle:-nothing}"; exit 1; }
+          sha256sum taarich-ivri-*.apk taarich-ivri-*.aab > SHA256SUMS.txt
 
       - name: Keep the APK of a dry run
         if: github.ref_type != 'tag'
@@ -70,7 +74,8 @@ jobs:
         with:
           name: dry-run-apk
           path: |
-            luach-magen-einai-*.apk
+            taarich-ivri-*.apk
+            taarich-ivri-*.aab
             SHA256SUMS.txt
           retention-days: 1
 
@@ -80,5 +85,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # a draft first: once a release is published (immutable releases) its assets can no longer be added
-          gh release create "$GITHUB_REF_NAME" luach-magen-einai-*.apk SHA256SUMS.txt --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
+          gh release create "$GITHUB_REF_NAME" taarich-ivri-*.apk taarich-ivri-*.aab SHA256SUMS.txt --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
           gh release edit "$GITHUB_REF_NAME" --draft=false

@@ -353,7 +353,7 @@ public final class SettingsScreen extends LinearLayout {
     /** One small, quiet line: this app is a modified version of free software, as its licence (GPL-3.0) requires it to state. */
     private TextView licenseLine() {
         TextView t = Widgets.text(ctx, 12, Colors.DISABLED_TEXT, Typeface.DEFAULT);
-        t.setText("מבוסס על תוכנה חופשית, עם שינויים, ברישיון GPL-3.0. קוד המקור זמין לפי בקשה.");
+        t.setText("מבוסס על תוכנה חופשית, עם שינויים, ברישיון GPL-3.0. קוד המקור זמין לפי בקשה. טבלאות הלימוד היומי נוצרו מ־hebcal (רישיון BSD).");
         t.setGravity(Gravity.CENTER);
         t.setLineSpacing(0, 1.1f);
         t.setPadding(Ui.dpi(ctx, 24), Ui.dpi(ctx, 16), Ui.dpi(ctx, 24), 0);
