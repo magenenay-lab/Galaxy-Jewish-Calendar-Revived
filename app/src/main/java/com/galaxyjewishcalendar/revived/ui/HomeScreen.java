@@ -312,17 +312,12 @@ public final class HomeScreen extends LinearLayout {
         LinearLayout l = new LinearLayout(c);
         l.setGravity(Gravity.CENTER);
         l.setBackgroundColor(Colors.BAR);
-        l.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 6), Ui.dpi(c, 16), 0);
-        FrameLayout tile = new FrameLayout(c);
-        tile.setBackground(Ui.round(c, Colors.PLATE, 7));
-        if (!Colors.dark()) { GradientDrawable g = Ui.round(c, Colors.PLATE, 7); g.setStroke(Ui.dpi(c, 1), Colors.DIVIDER); tile.setBackground(g); }
-        ImageView shield = new ImageView(c);
-        shield.setImageResource(R.drawable.brand_shield);
-        shield.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        shield.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
-        FrameLayout.LayoutParams sp = new FrameLayout.LayoutParams(Ui.dpi(c, 20), Ui.dpi(c, 20), Gravity.CENTER);
-        tile.addView(shield, sp);
-        l.addView(tile, new LinearLayout.LayoutParams(Ui.dpi(c, 26), Ui.dpi(c, 26)));
+        l.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 5), Ui.dpi(c, 16), 0);
+        ImageView icon = new ImageView(c); // the app's own round icon, the same one on the home screen
+        icon.setImageResource(R.drawable.brand_icon);
+        icon.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        icon.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
+        l.addView(icon, new LinearLayout.LayoutParams(Ui.dpi(c, 30), Ui.dpi(c, 30)));
         TextView name = new TextView(c);
         android.text.SpannableStringBuilder s = new android.text.SpannableStringBuilder();
         s.append("לוח שנה עברי");
