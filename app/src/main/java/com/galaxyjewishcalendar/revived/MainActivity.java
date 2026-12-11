@@ -34,7 +34,8 @@ public class MainActivity extends Activity implements HomeScreen.Host {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        Colors.apply(this); // light or dark, as the phone is set; the screen is rebuilt when that changes
+        prefs = new Prefs(this);
+        Colors.apply(this, prefs.themeMode()); // light, dark or automatic, from the in-app appearance setting; a change recreates the screen
         com.galaxyjewishcalendar.revived.ui.Fonts.init(this);
         // phones stay portrait (the manifest says so, and the month grid has no room sideways); a tablet or an unfolded foldable may rotate
         if (mayRotate(getResources().getConfiguration().smallestScreenWidthDp)) setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
@@ -56,7 +57,6 @@ public class MainActivity extends Activity implements HomeScreen.Host {
         };
         root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL); // Hebrew app: always right to left
         root.setBackgroundColor(Colors.BAR); // behind the status and navigation bars: the colour of the header and the bottom card
-        prefs = new Prefs(this);
         home = new HomeScreen(this, prefs);
         home.setHost(this);
         root.addView(home, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));

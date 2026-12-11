@@ -43,6 +43,11 @@ public final class Prefs {
         from.apply();
     }
 
+    /** Appearance: 0 = follow the phone (default), 1 = always light, 2 = always dark. Read at startup to pick the colour set. */
+    public static final int THEME_AUTO = 0, THEME_LIGHT = 1, THEME_DARK = 2;
+    public int themeMode() { return p.getInt("theme", THEME_AUTO); }
+    public void setThemeMode(int v) { p.edit().putInt("theme", v).apply(); }
+
     /** The month screen's calendar: Hebrew (default) or Gregorian, kept for the next start. */
     public boolean gregorian() { return p.getBoolean("greg", false); }
     public void setGregorian(boolean v) { p.edit().putBoolean("greg", v).apply(); }

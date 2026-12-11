@@ -32,6 +32,13 @@ public final class Colors {
         apply(night == Configuration.UI_MODE_NIGHT_YES);
     }
 
+    /** Picks the set for the in-app appearance choice: 1 forces light, 2 forces dark, anything else follows the phone. */
+    public static void apply(Context c, int mode) {
+        if (mode == 1) apply(false);
+        else if (mode == 2) apply(true);
+        else apply(c);
+    }
+
     public static void apply(boolean darkTheme) {
         dark = darkTheme;
         if (darkTheme) {

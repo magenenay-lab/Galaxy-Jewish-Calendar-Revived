@@ -204,6 +204,15 @@ public final class SettingsScreen extends LinearLayout {
         boolean opening = shown.isEmpty(); // the first build after show() has nothing to ease from
         column.removeAllViews();
         preview();
+
+        heading("מראה");
+        LinearLayout look = card();
+        LinearLayout theme = group(look, "בהירות", "בהיר, כהה, או לפי הגדרת הטלפון");
+        int tm = prefs.themeMode();
+        theme.addView(radio("theme:auto", "אוטומטי", "לפי מצב התצוגה של הטלפון", tm == Prefs.THEME_AUTO, () -> setTheme(Prefs.THEME_AUTO)));
+        theme.addView(radio("theme:light", "בהיר", "רקע בהיר תמיד", tm == Prefs.THEME_LIGHT, () -> setTheme(Prefs.THEME_LIGHT)));
+        theme.addView(radio("theme:dark", "כהה", "רקע כהה תמיד, נוח לעיניים בחושך", tm == Prefs.THEME_DARK, () -> setTheme(Prefs.THEME_DARK)));
+
         heading("תצוגת הלוח");
         LinearLayout card = card();
 
@@ -258,8 +267,17 @@ public final class SettingsScreen extends LinearLayout {
         LinearLayout about = card();
         about.addView(brandBlock());
         about.addView(Widgets.divider(ctx));
-        about.addView(githubRow());
+        about.addView(contactBlock());
         column.addView(versionLine());
+        column.addView(licenseLine());
+    }
+
+    /** Save the appearance choice and rebuild the whole screen in the new colours (every view reads the colours when it is built). */
+    private void setTheme(int mode) {
+        if (prefs.themeMode() == mode) return;
+        prefs.setThemeMode(mode);
+        Colors.apply(ctx, mode);
+        if (ctx instanceof android.app.Activity) ((android.app.Activity) ctx).recreate();
     }
 
     /**
@@ -295,12 +313,43 @@ public final class SettingsScreen extends LinearLayout {
         by.setGravity(Gravity.CENTER);
         b.addView(by);
         TextView note = Widgets.text(ctx, 14, Colors.MUTED, Typeface.DEFAULT);
-        note.setText("כל החישובים נעשים בטלפון. האפליקציה לא מתחברת לאינטרנט, בלי פרסומות ובלי חשבון. מבוססת על הקוד הפתוח של Galaxy Jewish Calendar Revived מאת עמיחי חסן, ברישיון GPL-3.0.");
+        note.setText("לוח שנה עברי-לועזי עם זמני היום לפי המיקום. כל החישובים נעשים בטלפון, בלי אינטרנט, בלי פרסומות ובלי חשבון.");
         note.setGravity(Gravity.CENTER);
         note.setLineSpacing(0, 1.15f);
         note.setPadding(0, Ui.dpi(ctx, 10), 0, 0);
         b.addView(note);
         return b;
+    }
+
+    /** The business's contact details: each row opens the matching app (browser, dialer, mail, maps) and reads aloud as label + value. */
+    private View contactBlock() {
+        LinearLayout c = new LinearLayout(ctx);
+        c.setOrientation(VERTICAL);
+        c.setPadding(0, Ui.dpi(ctx, 4), 0, Ui.dpi(ctx, 4));
+        c.addView(contactRow(R.drawable.ic_external, "אתר האינטרנט", "www.magenenay.co.il", "https://www.magenenay.co.il"));
+        c.addView(contactRow(R.drawable.ic_bell, "טלפון", "08-9951414", "tel:089951414"));
+        c.addView(contactRow(R.drawable.ic_events, "אימייל", "magenenay@gmail.com", "mailto:magenenay@gmail.com"));
+        c.addView(contactRow(R.drawable.ic_pin, "כתובת", "בורוכוב 1, אשקלון", "geo:0,0?q=בורוכוב 1 אשקלון"));
+        return c;
+    }
+
+    private View contactRow(int icon, String label, String value, String uri) {
+        View row = Widgets.linkRow(ctx, icon, value, label, () -> {
+            try { ctx.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(uri)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
+            catch (ActivityNotFoundException e) { /* no app to open this kind of link: nothing to do */ }
+        }, Widgets.icon(ctx, R.drawable.ic_external, Colors.DISABLED_TEXT, 24));
+        row.setContentDescription(label + ": " + value);
+        return row;
+    }
+
+    /** One small, quiet line: this app is a modified version of free software, as its licence (GPL-3.0) requires it to state. */
+    private TextView licenseLine() {
+        TextView t = Widgets.text(ctx, 12, Colors.DISABLED_TEXT, Typeface.DEFAULT);
+        t.setText("מבוסס על תוכנה חופשית, גרסה שעברה שינויים, ברישיון GPL-3.0. קוד המקור זמין לפי בקשה.");
+        t.setGravity(Gravity.CENTER);
+        t.setLineSpacing(0, 1.1f);
+        t.setPadding(Ui.dpi(ctx, 24), 0, Ui.dpi(ctx, 24), Ui.dpi(ctx, 20));
+        return t;
     }
 
     private View logo(int res, String description) {
@@ -315,15 +364,6 @@ public final class SettingsScreen extends LinearLayout {
     private View remindersRow() {
         View row = Widgets.linkRow(ctx, R.drawable.ic_bell, "תזכורות לזמני היום", remindersSummary.get(), () -> { if (onReminders != null) onReminders.run(); }, Widgets.chevron(ctx));
         row.setContentDescription("תזכורות לזמני היום, " + remindersSummary.get());
-        return row;
-    }
-
-    private View githubRow() {
-        View row = Widgets.linkRow(ctx, R.drawable.ic_github, "קוד המקור ב־GitHub", "הפרויקט המקורי, קוד פתוח", () -> {
-            try { ctx.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/AmihayHassan/Galaxy-Jewish-Calendar-Revived")).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
-            catch (ActivityNotFoundException e) { /* no browser: nothing to open */ }
-        }, Widgets.icon(ctx, R.drawable.ic_external, Colors.DISABLED_TEXT, 24)); // the trailing icon says it leaves the app
-        row.setContentDescription("קוד המקור באתר GitHub. הפרויקט המקורי, קוד פתוח");
         return row;
     }
 
