@@ -312,27 +312,22 @@ public final class HomeScreen extends LinearLayout {
         LinearLayout l = new LinearLayout(c);
         l.setGravity(Gravity.CENTER);
         l.setBackgroundColor(Colors.BAR);
-        l.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 5), Ui.dpi(c, 16), 0);
-        ImageView icon = new ImageView(c); // the app's own round icon, the same one on the home screen
-        icon.setImageResource(R.drawable.brand_icon);
-        icon.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        icon.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
-        l.addView(icon, new LinearLayout.LayoutParams(Ui.dpi(c, 30), Ui.dpi(c, 30)));
+        l.setPadding(Ui.dpi(c, 16), Ui.dpi(c, 6), Ui.dpi(c, 16), 0);
         TextView name = new TextView(c);
         android.text.SpannableStringBuilder s = new android.text.SpannableStringBuilder();
         s.append("לוח שנה עברי");
         s.setSpan(new android.text.style.ForegroundColorSpan(Colors.TEXT), 0, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         s.setSpan(new android.text.style.RelativeSizeSpan(1.12f), 0, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         int from = s.length();
-        s.append("  ·  מבית מגן עיניי | נטלוק");
+        s.append("  ·  מבית מגן עיניי");
         s.setSpan(new android.text.style.ForegroundColorSpan(Colors.GOLD), from, s.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         name.setText(s);
         name.setTypeface(Fonts.displayBold(c));
         name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
         name.setSingleLine(true);
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        name.setContentDescription("לוח שנה עברי, מבית מגן עיניי ונטלוק");
-        name.setPadding(0, 0, Ui.dpi(c, 8), 0); // right = start: the gap after the shield (the screen is always right to left)
+        name.setContentDescription("לוח שנה עברי, מבית מגן עיניי");
+        name.setGravity(Gravity.CENTER);
         l.addView(name, new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT));
         return l;
     }
