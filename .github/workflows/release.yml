@@ -1,6 +1,6 @@
 name: Release (APK and Google Play bundle)
 
-# Runs when a version tag is pushed (git tag v0.1.0 && git push origin v0.1.0). Nothing runs on ordinary pushes.
+# Runs when a version tag is made: pushed (git tag v1.5.0 && git push origin v1.5.0), or made with a release on GitHub (Releases > Draft a new release > tag v1.5.0, target magen-einai > Publish). Nothing runs on ordinary pushes.
 # Every run waits for approval (environment "release", which holds the signing secrets). The Run workflow button is a dry run: the same build and checks (version 0.0.1), the APK and the .aab are kept for a day as a download, nothing is published.
 on:
   push:
@@ -84,6 +84,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # a draft first: once a release is published (immutable releases) its assets can no longer be added
-          gh release create "$GITHUB_REF_NAME" taarich-ivri-*.apk taarich-ivri-*.aab SHA256SUMS.txt --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
-          gh release edit "$GITHUB_REF_NAME" --draft=false
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            # the release was made by hand on GitHub (Releases > Draft a new release), which also made the tag: add the files to it
+            gh release upload "$GITHUB_REF_NAME" taarich-ivri-*.apk taarich-ivri-*.aab SHA256SUMS.txt --clobber
+          else
+            # a draft first: once a release is published (immutable releases) its assets can no longer be added
+            gh release create "$GITHUB_REF_NAME" taarich-ivri-*.apk taarich-ivri-*.aab SHA256SUMS.txt --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
+            gh release edit "$GITHUB_REF_NAME" --draft=false
+          fi
