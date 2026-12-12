@@ -84,6 +84,7 @@ public class DailyLearningTest {
         assertEquals("ערכין כ״ד", LEARNING.of(Cycle.BAVLI, d));
         assertEquals("סנהדרין נ״ג", LEARNING.of(Cycle.YERUSHALMI, d));
         assertEquals("כתובות ל״ז", LEARNING.of(Cycle.YERUSHALMI_OZ, d));
+        assertEquals("סוכה כ״ח ע״ב", LEARNING.of(Cycle.AMUD, d));
     }
 
     @Test public void noYerushalmiOnYomKippurAndTishaBav() {
@@ -95,6 +96,7 @@ public class DailyLearningTest {
     }
 
     @Test public void nothingBeforeACycleBegan() {
+        assertNull(LEARNING.of(Cycle.AMUD, LocalDate.of(2023, 1, 1)));          // Dirshu's Amud Yomi began in October 2023
         assertNull(LEARNING.of(Cycle.YERUSHALMI_OZ, LocalDate.of(2022, 1, 1)));
     }
 

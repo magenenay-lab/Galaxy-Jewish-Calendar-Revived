@@ -34,6 +34,8 @@ const g = n => {
 // ---------- the Hebrew wording of each schedule ----------
 const daf = r => `${he(r.name)} ${g(r.blatt)}`;
 
+const amud = r => `${he(r.name)} ${g(r.amud)} ע״${r.side === 'a' ? 'א' : 'ב'}`;
+
 // ---------- the schedules ----------
 
 /** id: file name and the key the app stores; label: what the app shows; fn: hebcal reading to Hebrew, or null for "none today". */
@@ -41,6 +43,7 @@ const SCHEDULES = [
     { id: 'bavli', kind: 'cycle', start: greg2abs(new Date(1975, 5, 24)), fn: h => daf(new L.DafYomi(h)) },
     { id: 'yerushalmi', kind: 'vilna', start: L.vilna.startAbs, fn: h => { const r = L.yerushalmiYomi(h, L.vilna); return r ? daf(r) : null; } },
     { id: 'yerushalmi_oz', kind: 'cycle', start: L.schottenstein.startAbs, fn: h => daf(L.yerushalmiYomi(h, L.schottenstein)) },
+    { id: 'amud', kind: 'cycle', start: L.dirshuAmudYomiStart, fn: h => amud(L.calculateDirshuAmud(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it

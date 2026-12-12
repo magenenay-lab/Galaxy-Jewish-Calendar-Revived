@@ -2841,3 +2841,950 @@ day 98679 yerushalmi_oz	בבא בתרא ל״ה
 day 98776 yerushalmi_oz	שבועות י״ח
 day 98873 yerushalmi_oz	נדה ג׳
 day 98970 yerushalmi_oz	ברכות פ״ט
+sha256 amud a15c0f84b711e2562323959edf075c5db392e1471b7eac158b8125dcc072441f
+day 7305 amud	
+day 7402 amud	
+day 7499 amud	
+day 7596 amud	
+day 7693 amud	
+day 7790 amud	
+day 7887 amud	
+day 7984 amud	
+day 8081 amud	
+day 8178 amud	
+day 8275 amud	
+day 8372 amud	
+day 8469 amud	
+day 8566 amud	
+day 8663 amud	
+day 8760 amud	
+day 8857 amud	
+day 8954 amud	
+day 9051 amud	
+day 9148 amud	
+day 9245 amud	
+day 9342 amud	
+day 9439 amud	
+day 9536 amud	
+day 9633 amud	
+day 9730 amud	
+day 9827 amud	
+day 9924 amud	
+day 10021 amud	
+day 10118 amud	
+day 10215 amud	
+day 10312 amud	
+day 10409 amud	
+day 10506 amud	
+day 10603 amud	
+day 10700 amud	
+day 10797 amud	
+day 10894 amud	
+day 10991 amud	
+day 11088 amud	
+day 11185 amud	
+day 11282 amud	
+day 11379 amud	
+day 11476 amud	
+day 11573 amud	
+day 11670 amud	
+day 11767 amud	
+day 11864 amud	
+day 11961 amud	
+day 12058 amud	
+day 12155 amud	
+day 12252 amud	
+day 12349 amud	
+day 12446 amud	
+day 12543 amud	
+day 12640 amud	
+day 12737 amud	
+day 12834 amud	
+day 12931 amud	
+day 13028 amud	
+day 13125 amud	
+day 13222 amud	
+day 13319 amud	
+day 13416 amud	
+day 13513 amud	
+day 13610 amud	
+day 13707 amud	
+day 13804 amud	
+day 13901 amud	
+day 13998 amud	
+day 14095 amud	
+day 14192 amud	
+day 14289 amud	
+day 14386 amud	
+day 14483 amud	
+day 14580 amud	
+day 14677 amud	
+day 14774 amud	
+day 14871 amud	
+day 14968 amud	
+day 15065 amud	
+day 15162 amud	
+day 15259 amud	
+day 15356 amud	
+day 15453 amud	
+day 15550 amud	
+day 15647 amud	
+day 15744 amud	
+day 15841 amud	
+day 15938 amud	
+day 16035 amud	
+day 16132 amud	
+day 16229 amud	
+day 16326 amud	
+day 16423 amud	
+day 16520 amud	
+day 16617 amud	
+day 16714 amud	
+day 16811 amud	
+day 16908 amud	
+day 17005 amud	
+day 17102 amud	
+day 17199 amud	
+day 17296 amud	
+day 17393 amud	
+day 17490 amud	
+day 17587 amud	
+day 17684 amud	
+day 17781 amud	
+day 17878 amud	
+day 17975 amud	
+day 18072 amud	
+day 18169 amud	
+day 18266 amud	
+day 18363 amud	
+day 18460 amud	
+day 18557 amud	
+day 18654 amud	
+day 18751 amud	
+day 18848 amud	
+day 18945 amud	
+day 19042 amud	
+day 19139 amud	
+day 19236 amud	
+day 19333 amud	
+day 19430 amud	
+day 19527 amud	
+day 19624 amud	
+day 19721 amud	ברכות ל״ט ע״ב
+day 19818 amud	שבת כ״ה ע״ב
+day 19915 amud	שבת ע״ד ע״א
+day 20012 amud	שבת קכ״ב ע״ב
+day 20109 amud	עירובין ט״ו ע״א
+day 20206 amud	עירובין ס״ג ע״ב
+day 20303 amud	פסחים ח׳ ע״ב
+day 20400 amud	פסחים נ״ז ע״א
+day 20497 amud	פסחים ק״ה ע״ב
+day 20594 amud	יומא י״ג ע״א
+day 20691 amud	יומא ס״א ע״ב
+day 20788 amud	סוכה כ״ג ע״ב
+day 20885 amud	ביצה י״ז ע״א
+day 20982 amud	ראש השנה כ״ו ע״ב
+day 21079 amud	מגילה י״ב ע״א
+day 21176 amud	חגיגה ב׳ ע״ב
+day 21273 amud	יבמות כ״ה ע״ב
+day 21370 amud	יבמות ע״ד ע״א
+day 21467 amud	יבמות קכ״ב ע״ב
+day 21564 amud	כתובות נ׳ ע״א
+day 21661 amud	כתובות צ״ח ע״ב
+day 21758 amud	נדרים ל״ו ע״א
+day 21855 amud	נדרים פ״ד ע״ב
+day 21952 amud	נזיר מ״ג ע״א
+day 22049 amud	סוטה כ״ו ע״ב
+day 22146 amud	גיטין כ״ז ע״א
+day 22243 amud	גיטין ע״ה ע״ב
+day 22340 amud	קידושין ל״ה ע״א
+day 22437 amud	בבא קמא ב׳ ע״ב
+day 22534 amud	בבא קמא נ״א ע״א
+day 22631 amud	בבא קמא צ״ט ע״ב
+day 22728 amud	בבא מציעא ל׳ ע״א
+day 22825 amud	בבא מציעא ע״ח ע״ב
+day 22922 amud	בבא בתרא ט׳ ע״ב
+day 23019 amud	בבא בתרא נ״ח ע״א
+day 23116 amud	בבא בתרא ק״ו ע״ב
+day 23213 amud	בבא בתרא קנ״ה ע״א
+day 23310 amud	סנהדרין כ״ח ע״ב
+day 23407 amud	סנהדרין ע״ז ע״א
+day 23504 amud	מכות י״ג ע״ב
+day 23601 amud	שבועות ל״ט ע״א
+day 23698 amud	עבודה זרה ל״ט ע״ב
+day 23795 amud	הוריות י״ג ע״א
+day 23892 amud	זבחים מ״ט ע״א
+day 23989 amud	זבחים צ״ז ע״ב
+day 24086 amud	מנחות כ״ז ע״א
+day 24183 amud	מנחות ע״ה ע״ב
+day 24280 amud	חולין ט״ו ע״ב
+day 24377 amud	חולין ס״ד ע״א
+day 24474 amud	חולין קי״ב ע״ב
+day 24571 amud	בכורות כ׳ ע״ב
+day 24668 amud	ערכין ט׳ ע״ב
+day 24765 amud	תמורה כ״ה ע״ב
+day 24862 amud	מעילה י״ד ע״ב
+day 24959 amud	נדה כ״ז ע״א
+day 25056 amud	ברכות ד׳ ע״א
+day 25153 amud	ברכות נ״ב ע״ב
+day 25250 amud	שבת ל״ח ע״ב
+day 25347 amud	שבת פ״ז ע״א
+day 25444 amud	שבת קל״ה ע״ב
+day 25541 amud	עירובין כ״ח ע״א
+day 25638 amud	עירובין ע״ו ע״ב
+day 25735 amud	פסחים כ״א ע״ב
+day 25832 amud	פסחים ע׳ ע״א
+day 25929 amud	פסחים קי״ח ע״ב
+day 26026 amud	יומא כ״ו ע״א
+day 26123 amud	יומא ע״ד ע״ב
+day 26220 amud	סוכה ל״ו ע״ב
+day 26317 amud	ביצה ל׳ ע״א
+day 26414 amud	תענית ו׳ ע״א
+day 26511 amud	מגילה כ״ה ע״א
+day 26608 amud	חגיגה ט״ו ע״ב
+day 26705 amud	יבמות ל״ח ע״ב
+day 26802 amud	יבמות פ״ז ע״א
+day 26899 amud	כתובות י״ד ע״ב
+day 26996 amud	כתובות ס״ג ע״א
+day 27093 amud	כתובות קי״א ע״ב
+day 27190 amud	נדרים מ״ט ע״א
+day 27287 amud	נזיר ז׳ ע״ב
+day 27384 amud	נזיר נ״ו ע״א
+day 27481 amud	סוטה ל״ט ע״ב
+day 27578 amud	גיטין מ׳ ע״א
+day 27675 amud	גיטין פ״ח ע״ב
+day 27772 amud	קידושין מ״ח ע״א
+day 27869 amud	בבא קמא ט״ו ע״ב
+day 27966 amud	בבא קמא ס״ד ע״א
+day 28063 amud	בבא קמא קי״ב ע״ב
+day 28160 amud	בבא מציעא מ״ג ע״א
+day 28257 amud	בבא מציעא צ״א ע״ב
+day 28354 amud	בבא בתרא כ״ב ע״ב
+day 28451 amud	בבא בתרא ע״א ע״א
+day 28548 amud	בבא בתרא קי״ט ע״ב
+day 28645 amud	בבא בתרא קס״ח ע״א
+day 28742 amud	סנהדרין מ״א ע״ב
+day 28839 amud	סנהדרין צ׳ ע״א
+day 28936 amud	שבועות ג׳ ע״ב
+day 29033 amud	עבודה זרה ד׳ ע״א
+day 29130 amud	עבודה זרה נ״ב ע״ב
+day 29227 amud	זבחים י״ג ע״ב
+day 29324 amud	זבחים ס״ב ע״א
+day 29421 amud	זבחים ק״י ע״ב
+day 29518 amud	מנחות מ׳ ע״א
+day 29615 amud	מנחות פ״ח ע״ב
+day 29712 amud	חולין כ״ח ע״ב
+day 29809 amud	חולין ע״ז ע״א
+day 29906 amud	חולין קכ״ה ע״ב
+day 30003 amud	בכורות ל״ג ע״ב
+day 30100 amud	ערכין כ״ב ע״ב
+day 30197 amud	כריתות ו׳ ע״א
+day 30294 amud	תמיד ד׳ ע״א
+day 30391 amud	נדה מ׳ ע״א
+day 30488 amud	ברכות י״ז ע״א
+day 30585 amud	שבת ג׳ ע״א
+day 30682 amud	שבת נ״א ע״ב
+day 30779 amud	שבת ק׳ ע״א
+day 30876 amud	שבת קמ״ח ע״ב
+day 30973 amud	עירובין מ״א ע״א
+day 31070 amud	עירובין פ״ט ע״ב
+day 31167 amud	פסחים ל״ד ע״ב
+day 31264 amud	פסחים פ״ג ע״א
+day 31361 amud	שקלים י״א ע״ב
+day 31458 amud	יומא ל״ט ע״א
+day 31555 amud	יומא פ״ז ע״ב
+day 31652 amud	סוכה מ״ט ע״ב
+day 31749 amud	ראש השנה ד׳ ע״א
+day 31846 amud	תענית י״ט ע״א
+day 31943 amud	מועד קטן ז׳ ע״ב
+day 32040 amud	יבמות ג׳ ע״א
+day 32137 amud	יבמות נ״א ע״ב
+day 32234 amud	יבמות ק׳ ע״א
+day 32331 amud	כתובות כ״ז ע״ב
+day 32428 amud	כתובות ע״ו ע״א
+day 32525 amud	נדרים י״ג ע״ב
+day 32622 amud	נדרים ס״ב ע״א
+day 32719 amud	נזיר כ׳ ע״ב
+day 32816 amud	סוטה ד׳ ע״א
+day 32913 amud	גיטין ד׳ ע״ב
+day 33010 amud	גיטין נ״ג ע״א
+day 33107 amud	קידושין י״ב ע״ב
+day 33204 amud	קידושין ס״א ע״א
+day 33301 amud	בבא קמא כ״ח ע״ב
+day 33398 amud	בבא קמא ע״ז ע״א
+day 33495 amud	בבא מציעא ז׳ ע״ב
+day 33592 amud	בבא מציעא נ״ו ע״א
+day 33689 amud	בבא מציעא ק״ד ע״ב
+day 33786 amud	בבא בתרא ל״ה ע״ב
+day 33883 amud	בבא בתרא פ״ד ע״א
+day 33980 amud	בבא בתרא קל״ב ע״ב
+day 34077 amud	סנהדרין ו׳ ע״א
+day 34174 amud	סנהדרין נ״ד ע״ב
+day 34271 amud	סנהדרין ק״ג ע״א
+day 34368 amud	שבועות ט״ז ע״ב
+day 34465 amud	עבודה זרה י״ז ע״א
+day 34562 amud	עבודה זרה ס״ה ע״ב
+day 34659 amud	זבחים כ״ו ע״ב
+day 34756 amud	זבחים ע״ה ע״א
+day 34853 amud	מנחות ד׳ ע״ב
+day 34950 amud	מנחות נ״ג ע״א
+day 35047 amud	מנחות ק״א ע״ב
+day 35144 amud	חולין מ״א ע״ב
+day 35241 amud	חולין צ׳ ע״א
+day 35338 amud	חולין קל״ח ע״ב
+day 35435 amud	בכורות מ״ו ע״ב
+day 35532 amud	תמורה ג׳ ע״א
+day 35629 amud	כריתות י״ט ע״א
+day 35726 amud	נדה ד׳ ע״ב
+day 35823 amud	נדה נ״ג ע״א
+day 35920 amud	ברכות ל׳ ע״א
+day 36017 amud	שבת ט״ז ע״א
+day 36114 amud	שבת ס״ד ע״ב
+day 36211 amud	שבת קי״ג ע״א
+day 36308 amud	עירובין ה׳ ע״ב
+day 36405 amud	עירובין נ״ד ע״א
+day 36502 amud	עירובין ק״ב ע״ב
+day 36599 amud	פסחים מ״ז ע״ב
+day 36696 amud	פסחים צ״ו ע״א
+day 36793 amud	יומא ג׳ ע״ב
+day 36890 amud	יומא נ״ב ע״א
+day 36987 amud	סוכה י״ד ע״א
+day 37084 amud	ביצה ז׳ ע״ב
+day 37181 amud	ראש השנה י״ז ע״א
+day 37278 amud	מגילה ב׳ ע״ב
+day 37375 amud	מועד קטן כ׳ ע״ב
+day 37472 amud	יבמות ט״ז ע״א
+day 37569 amud	יבמות ס״ד ע״ב
+day 37666 amud	יבמות קי״ג ע״א
+day 37763 amud	כתובות מ׳ ע״ב
+day 37860 amud	כתובות פ״ט ע״א
+day 37957 amud	נדרים כ״ו ע״ב
+day 38054 amud	נדרים ע״ה ע״א
+day 38151 amud	נזיר ל״ג ע״ב
+day 38248 amud	סוטה י״ז ע״א
+day 38345 amud	גיטין י״ז ע״ב
+day 38442 amud	גיטין ס״ו ע״א
+day 38539 amud	קידושין כ״ה ע״ב
+day 38636 amud	קידושין ע״ד ע״א
+day 38733 amud	בבא קמא מ״א ע״ב
+day 38830 amud	בבא קמא צ׳ ע״א
+day 38927 amud	בבא מציעא כ׳ ע״ב
+day 39024 amud	בבא מציעא ס״ט ע״א
+day 39121 amud	בבא מציעא קי״ז ע״ב
+day 39218 amud	בבא בתרא מ״ח ע״ב
+day 39315 amud	בבא בתרא צ״ז ע״א
+day 39412 amud	בבא בתרא קמ״ה ע״ב
+day 39509 amud	סנהדרין י״ט ע״א
+day 39606 amud	סנהדרין ס״ז ע״ב
+day 39703 amud	מכות ד׳ ע״א
+day 39800 amud	שבועות כ״ט ע״ב
+day 39897 amud	עבודה זרה ל׳ ע״א
+day 39994 amud	הוריות ג׳ ע״ב
+day 40091 amud	זבחים ל״ט ע״ב
+day 40188 amud	זבחים פ״ח ע״א
+day 40285 amud	מנחות י״ז ע״ב
+day 40382 amud	מנחות ס״ו ע״א
+day 40479 amud	חולין ו׳ ע״א
+day 40576 amud	חולין נ״ד ע״ב
+day 40673 amud	חולין ק״ג ע״א
+day 40770 amud	בכורות י״א ע״א
+day 40867 amud	בכורות נ״ט ע״ב
+day 40964 amud	תמורה ט״ז ע״א
+day 41061 amud	מעילה ה׳ ע״א
+day 41158 amud	נדה י״ז ע״ב
+day 41255 amud	נדה ס״ו ע״א
+day 41352 amud	ברכות מ״ג ע״א
+day 41449 amud	שבת כ״ט ע״א
+day 41546 amud	שבת ע״ז ע״ב
+day 41643 amud	שבת קכ״ו ע״א
+day 41740 amud	עירובין י״ח ע״ב
+day 41837 amud	עירובין ס״ז ע״א
+day 41934 amud	פסחים י״ב ע״א
+day 42031 amud	פסחים ס׳ ע״ב
+day 42128 amud	פסחים ק״ט ע״א
+day 42225 amud	יומא ט״ז ע״ב
+day 42322 amud	יומא ס״ה ע״א
+day 42419 amud	סוכה כ״ז ע״א
+day 42516 amud	ביצה כ׳ ע״ב
+day 42613 amud	ראש השנה ל׳ ע״א
+day 42710 amud	מגילה ט״ו ע״ב
+day 42807 amud	חגיגה ו׳ ע״א
+day 42904 amud	יבמות כ״ט ע״א
+day 43001 amud	יבמות ע״ז ע״ב
+day 43098 amud	כתובות ה׳ ע״א
+day 43195 amud	כתובות נ״ג ע״ב
+day 43292 amud	כתובות ק״ב ע״א
+day 43389 amud	נדרים ל״ט ע״ב
+day 43486 amud	נדרים פ״ח ע״א
+day 43583 amud	נזיר מ״ו ע״ב
+day 43680 amud	סוטה ל׳ ע״א
+day 43777 amud	גיטין ל׳ ע״ב
+day 43874 amud	גיטין ע״ט ע״א
+day 43971 amud	קידושין ל״ח ע״ב
+day 44068 amud	בבא קמא ו׳ ע״א
+day 44165 amud	בבא קמא נ״ד ע״ב
+day 44262 amud	בבא קמא ק״ג ע״א
+day 44359 amud	בבא מציעא ל״ג ע״ב
+day 44456 amud	בבא מציעא פ״ב ע״א
+day 44553 amud	בבא בתרא י״ג ע״א
+day 44650 amud	בבא בתרא ס״א ע״ב
+day 44747 amud	בבא בתרא ק״י ע״א
+day 44844 amud	בבא בתרא קנ״ח ע״ב
+day 44941 amud	סנהדרין ל״ב ע״א
+day 45038 amud	סנהדרין פ׳ ע״ב
+day 45135 amud	מכות י״ז ע״א
+day 45232 amud	שבועות מ״ב ע״ב
+day 45329 amud	עבודה זרה מ״ג ע״א
+day 45426 amud	זבחים ד׳ ע״א
+day 45523 amud	זבחים נ״ב ע״ב
+day 45620 amud	זבחים ק״א ע״א
+day 45717 amud	מנחות ל׳ ע״ב
+day 45814 amud	מנחות ע״ט ע״א
+day 45911 amud	חולין י״ט ע״א
+day 46008 amud	חולין ס״ז ע״ב
+day 46105 amud	חולין קט״ז ע״א
+day 46202 amud	בכורות כ״ד ע״א
+day 46299 amud	ערכין י״ג ע״א
+day 46396 amud	תמורה כ״ט ע״א
+day 46493 amud	מעילה י״ח ע״א
+day 46590 amud	נדה ל׳ ע״ב
+day 46687 amud	ברכות ז׳ ע״ב
+day 46784 amud	ברכות נ״ו ע״א
+day 46881 amud	שבת מ״ב ע״א
+day 46978 amud	שבת צ׳ ע״ב
+day 47075 amud	שבת קל״ט ע״א
+day 47172 amud	עירובין ל״א ע״ב
+day 47269 amud	עירובין פ׳ ע״א
+day 47366 amud	פסחים כ״ה ע״א
+day 47463 amud	פסחים ע״ג ע״ב
+day 47560 amud	שקלים ב׳ ע״א
+day 47657 amud	יומא כ״ט ע״ב
+day 47754 amud	יומא ע״ח ע״א
+day 47851 amud	סוכה מ׳ ע״א
+day 47948 amud	ביצה ל״ג ע״ב
+day 48045 amud	תענית ט׳ ע״ב
+day 48142 amud	מגילה כ״ח ע״ב
+day 48239 amud	חגיגה י״ט ע״א
+day 48336 amud	יבמות מ״ב ע״א
+day 48433 amud	יבמות צ׳ ע״ב
+day 48530 amud	כתובות י״ח ע״א
+day 48627 amud	כתובות ס״ו ע״ב
+day 48724 amud	נדרים ד׳ ע״א
+day 48821 amud	נדרים נ״ב ע״ב
+day 48918 amud	נזיר י״א ע״א
+day 49015 amud	נזיר נ״ט ע״ב
+day 49112 amud	סוטה מ״ג ע״א
+day 49209 amud	גיטין מ״ג ע״ב
+day 49306 amud	קידושין ג׳ ע״א
+day 49403 amud	קידושין נ״א ע״ב
+day 49500 amud	בבא קמא י״ט ע״א
+day 49597 amud	בבא קמא ס״ז ע״ב
+day 49694 amud	בבא קמא קט״ז ע״א
+day 49791 amud	בבא מציעא מ״ו ע״ב
+day 49888 amud	בבא מציעא צ״ה ע״א
+day 49985 amud	בבא בתרא כ״ו ע״א
+day 50082 amud	בבא בתרא ע״ד ע״ב
+day 50179 amud	בבא בתרא קכ״ג ע״א
+day 50276 amud	בבא בתרא קע״א ע״ב
+day 50373 amud	סנהדרין מ״ה ע״א
+day 50470 amud	סנהדרין צ״ג ע״ב
+day 50567 amud	שבועות ז׳ ע״א
+day 50664 amud	עבודה זרה ז׳ ע״ב
+day 50761 amud	עבודה זרה נ״ו ע״א
+day 50858 amud	זבחים י״ז ע״א
+day 50955 amud	זבחים ס״ה ע״ב
+day 51052 amud	זבחים קי״ד ע״א
+day 51149 amud	מנחות מ״ג ע״ב
+day 51246 amud	מנחות צ״ב ע״א
+day 51343 amud	חולין ל״ב ע״א
+day 51440 amud	חולין פ׳ ע״ב
+day 51537 amud	חולין קכ״ט ע״א
+day 51634 amud	בכורות ל״ז ע״א
+day 51731 amud	ערכין כ״ו ע״א
+day 51828 amud	כריתות ט׳ ע״ב
+day 51925 amud	תמיד ז׳ ע״ב
+day 52022 amud	נדה מ״ג ע״ב
+day 52119 amud	ברכות כ׳ ע״ב
+day 52216 amud	שבת ו׳ ע״ב
+day 52313 amud	שבת נ״ה ע״א
+day 52410 amud	שבת ק״ג ע״ב
+day 52507 amud	שבת קנ״ב ע״א
+day 52604 amud	עירובין מ״ד ע״ב
+day 52701 amud	עירובין צ״ג ע״א
+day 52798 amud	פסחים ל״ח ע״א
+day 52895 amud	פסחים פ״ו ע״ב
+day 52992 amud	שקלים ט״ו ע״א
+day 53089 amud	יומא מ״ב ע״ב
+day 53186 amud	סוכה ד׳ ע״ב
+day 53283 amud	סוכה נ״ג ע״א
+day 53380 amud	ראש השנה ז׳ ע״ב
+day 53477 amud	תענית כ״ב ע״ב
+day 53574 amud	מועד קטן י״א ע״א
+day 53671 amud	יבמות ו׳ ע״ב
+day 53768 amud	יבמות נ״ה ע״א
+day 53865 amud	יבמות ק״ג ע״ב
+day 53962 amud	כתובות ל״א ע״א
+day 54059 amud	כתובות ע״ט ע״ב
+day 54156 amud	נדרים י״ז ע״א
+day 54253 amud	נדרים ס״ה ע״ב
+day 54350 amud	נזיר כ״ד ע״א
+day 54447 amud	סוטה ז׳ ע״ב
+day 54544 amud	גיטין ח׳ ע״א
+day 54641 amud	גיטין נ״ו ע״ב
+day 54738 amud	קידושין ט״ז ע״א
+day 54835 amud	קידושין ס״ד ע״ב
+day 54932 amud	בבא קמא ל״ב ע״א
+day 55029 amud	בבא קמא פ׳ ע״ב
+day 55126 amud	בבא מציעא י״א ע״א
+day 55223 amud	בבא מציעא נ״ט ע״ב
+day 55320 amud	בבא מציעא ק״ח ע״א
+day 55417 amud	בבא בתרא ל״ט ע״א
+day 55514 amud	בבא בתרא פ״ז ע״ב
+day 55611 amud	בבא בתרא קל״ו ע״א
+day 55708 amud	סנהדרין ט׳ ע״ב
+day 55805 amud	סנהדרין נ״ח ע״א
+day 55902 amud	סנהדרין ק״ו ע״ב
+day 55999 amud	שבועות כ׳ ע״א
+day 56096 amud	עבודה זרה כ׳ ע״ב
+day 56193 amud	עבודה זרה ס״ט ע״א
+day 56290 amud	זבחים ל׳ ע״א
+day 56387 amud	זבחים ע״ח ע״ב
+day 56484 amud	מנחות ח׳ ע״א
+day 56581 amud	מנחות נ״ו ע״ב
+day 56678 amud	מנחות ק״ה ע״א
+day 56775 amud	חולין מ״ה ע״א
+day 56872 amud	חולין צ״ג ע״ב
+day 56969 amud	חולין קמ״ב ע״א
+day 57066 amud	בכורות נ׳ ע״א
+day 57163 amud	תמורה ו׳ ע״ב
+day 57260 amud	כריתות כ״ב ע״ב
+day 57357 amud	נדה ח׳ ע״א
+day 57454 amud	נדה נ״ו ע״ב
+day 57551 amud	ברכות ל״ג ע״ב
+day 57648 amud	שבת י״ט ע״ב
+day 57745 amud	שבת ס״ח ע״א
+day 57842 amud	שבת קט״ז ע״ב
+day 57939 amud	עירובין ט׳ ע״א
+day 58036 amud	עירובין נ״ז ע״ב
+day 58133 amud	פסחים ב׳ ע״ב
+day 58230 amud	פסחים נ״א ע״א
+day 58327 amud	פסחים צ״ט ע״ב
+day 58424 amud	יומא ז׳ ע״א
+day 58521 amud	יומא נ״ה ע״ב
+day 58618 amud	סוכה י״ז ע״ב
+day 58715 amud	ביצה י״א ע״א
+day 58812 amud	ראש השנה כ׳ ע״ב
+day 58909 amud	מגילה ו׳ ע״א
+day 59006 amud	מועד קטן כ״ד ע״א
+day 59103 amud	יבמות י״ט ע״ב
+day 59200 amud	יבמות ס״ח ע״א
+day 59297 amud	יבמות קט״ז ע״ב
+day 59394 amud	כתובות מ״ד ע״א
+day 59491 amud	כתובות צ״ב ע״ב
+day 59588 amud	נדרים ל׳ ע״א
+day 59685 amud	נדרים ע״ח ע״ב
+day 59782 amud	נזיר ל״ז ע״א
+day 59879 amud	סוטה כ׳ ע״ב
+day 59976 amud	גיטין כ״א ע״א
+day 60073 amud	גיטין ס״ט ע״ב
+day 60170 amud	קידושין כ״ט ע״א
+day 60267 amud	קידושין ע״ז ע״ב
+day 60364 amud	בבא קמא מ״ה ע״א
+day 60461 amud	בבא קמא צ״ג ע״ב
+day 60558 amud	בבא מציעא כ״ד ע״א
+day 60655 amud	בבא מציעא ע״ב ע״ב
+day 60752 amud	בבא בתרא ג׳ ע״ב
+day 60849 amud	בבא בתרא נ״ב ע״א
+day 60946 amud	בבא בתרא ק׳ ע״ב
+day 61043 amud	בבא בתרא קמ״ט ע״א
+day 61140 amud	סנהדרין כ״ב ע״ב
+day 61237 amud	סנהדרין ע״א ע״א
+day 61334 amud	מכות ז׳ ע״ב
+day 61431 amud	שבועות ל״ג ע״א
+day 61528 amud	עבודה זרה ל״ג ע״ב
+day 61625 amud	הוריות ז׳ ע״א
+day 61722 amud	זבחים מ״ג ע״א
+day 61819 amud	זבחים צ״א ע״ב
+day 61916 amud	מנחות כ״א ע״א
+day 62013 amud	מנחות ס״ט ע״ב
+day 62110 amud	חולין ט׳ ע״ב
+day 62207 amud	חולין נ״ח ע״א
+day 62304 amud	חולין ק״ו ע״ב
+day 62401 amud	בכורות י״ד ע״ב
+day 62498 amud	ערכין ג׳ ע״ב
+day 62595 amud	תמורה י״ט ע״ב
+day 62692 amud	מעילה ח׳ ע״ב
+day 62789 amud	נדה כ״א ע״א
+day 62886 amud	נדה ס״ט ע״ב
+day 62983 amud	ברכות מ״ו ע״ב
+day 63080 amud	שבת ל״ב ע״ב
+day 63177 amud	שבת פ״א ע״א
+day 63274 amud	שבת קכ״ט ע״ב
+day 63371 amud	עירובין כ״ב ע״א
+day 63468 amud	עירובין ע׳ ע״ב
+day 63565 amud	פסחים ט״ו ע״ב
+day 63662 amud	פסחים ס״ד ע״א
+day 63759 amud	פסחים קי״ב ע״ב
+day 63856 amud	יומא כ׳ ע״א
+day 63953 amud	יומא ס״ח ע״ב
+day 64050 amud	סוכה ל׳ ע״ב
+day 64147 amud	ביצה כ״ד ע״א
+day 64244 amud	ראש השנה ל״ג ע״ב
+day 64341 amud	מגילה י״ט ע״א
+day 64438 amud	חגיגה ט׳ ע״ב
+day 64535 amud	יבמות ל״ב ע״ב
+day 64632 amud	יבמות פ״א ע״א
+day 64729 amud	כתובות ח׳ ע״ב
+day 64826 amud	כתובות נ״ז ע״א
+day 64923 amud	כתובות ק״ה ע״ב
+day 65020 amud	נדרים מ״ג ע״א
+day 65117 amud	נדרים צ״א ע״ב
+day 65214 amud	נזיר נ׳ ע״א
+day 65311 amud	סוטה ל״ג ע״ב
+day 65408 amud	גיטין ל״ד ע״א
+day 65505 amud	גיטין פ״ב ע״ב
+day 65602 amud	קידושין מ״ב ע״א
+day 65699 amud	בבא קמא ט׳ ע״ב
+day 65796 amud	בבא קמא נ״ח ע״א
+day 65893 amud	בבא קמא ק״ו ע״ב
+day 65990 amud	בבא מציעא ל״ז ע״א
+day 66087 amud	בבא מציעא פ״ה ע״ב
+day 66184 amud	בבא בתרא ט״ז ע״ב
+day 66281 amud	בבא בתרא ס״ה ע״א
+day 66378 amud	בבא בתרא קי״ג ע״ב
+day 66475 amud	בבא בתרא קס״ב ע״א
+day 66572 amud	סנהדרין ל״ה ע״ב
+day 66669 amud	סנהדרין פ״ד ע״א
+day 66766 amud	מכות כ׳ ע״ב
+day 66863 amud	שבועות מ״ו ע״א
+day 66960 amud	עבודה זרה מ״ו ע״ב
+day 67057 amud	זבחים ז׳ ע״ב
+day 67154 amud	זבחים נ״ו ע״א
+day 67251 amud	זבחים ק״ד ע״ב
+day 67348 amud	מנחות ל״ד ע״א
+day 67445 amud	מנחות פ״ב ע״ב
+day 67542 amud	חולין כ״ב ע״ב
+day 67639 amud	חולין ע״א ע״א
+day 67736 amud	חולין קי״ט ע״ב
+day 67833 amud	בכורות כ״ז ע״ב
+day 67930 amud	ערכין ט״ז ע״ב
+day 68027 amud	תמורה ל״ב ע״ב
+day 68124 amud	מעילה כ״א ע״ב
+day 68221 amud	נדה ל״ד ע״א
+day 68318 amud	ברכות י״א ע״א
+day 68415 amud	ברכות נ״ט ע״ב
+day 68512 amud	שבת מ״ה ע״ב
+day 68609 amud	שבת צ״ד ע״א
+day 68706 amud	שבת קמ״ב ע״ב
+day 68803 amud	עירובין ל״ה ע״א
+day 68900 amud	עירובין פ״ג ע״ב
+day 68997 amud	פסחים כ״ח ע״ב
+day 69094 amud	פסחים ע״ז ע״א
+day 69191 amud	שקלים ה׳ ע״ב
+day 69288 amud	יומא ל״ג ע״א
+day 69385 amud	יומא פ״א ע״ב
+day 69482 amud	סוכה מ״ג ע״ב
+day 69579 amud	ביצה ל״ז ע״א
+day 69676 amud	תענית י״ג ע״א
+day 69773 amud	מגילה ל״ב ע״א
+day 69870 amud	חגיגה כ״ב ע״ב
+day 69967 amud	יבמות מ״ה ע״ב
+day 70064 amud	יבמות צ״ד ע״א
+day 70161 amud	כתובות כ״א ע״ב
+day 70258 amud	כתובות ע׳ ע״א
+day 70355 amud	נדרים ז׳ ע״ב
+day 70452 amud	נדרים נ״ו ע״א
+day 70549 amud	נזיר י״ד ע״ב
+day 70646 amud	נזיר ס״ג ע״א
+day 70743 amud	סוטה מ״ו ע״ב
+day 70840 amud	גיטין מ״ז ע״א
+day 70937 amud	קידושין ו׳ ע״ב
+day 71034 amud	קידושין נ״ה ע״א
+day 71131 amud	בבא קמא כ״ב ע״ב
+day 71228 amud	בבא קמא ע״א ע״א
+day 71325 amud	בבא קמא קי״ט ע״ב
+day 71422 amud	בבא מציעא נ׳ ע״א
+day 71519 amud	בבא מציעא צ״ח ע״ב
+day 71616 amud	בבא בתרא כ״ט ע״ב
+day 71713 amud	בבא בתרא ע״ח ע״א
+day 71810 amud	בבא בתרא קכ״ו ע״ב
+day 71907 amud	בבא בתרא קע״ה ע״א
+day 72004 amud	סנהדרין מ״ח ע״ב
+day 72101 amud	סנהדרין צ״ז ע״א
+day 72198 amud	שבועות י׳ ע״ב
+day 72295 amud	עבודה זרה י״א ע״א
+day 72392 amud	עבודה זרה נ״ט ע״ב
+day 72489 amud	זבחים כ׳ ע״ב
+day 72586 amud	זבחים ס״ט ע״א
+day 72683 amud	זבחים קי״ז ע״ב
+day 72780 amud	מנחות מ״ז ע״א
+day 72877 amud	מנחות צ״ה ע״ב
+day 72974 amud	חולין ל״ה ע״ב
+day 73071 amud	חולין פ״ד ע״א
+day 73168 amud	חולין קל״ב ע״ב
+day 73265 amud	בכורות מ׳ ע״ב
+day 73362 amud	ערכין כ״ט ע״ב
+day 73459 amud	כריתות י״ג ע״א
+day 73556 amud	מדות ב׳ ע״ב
+day 73653 amud	נדה מ״ז ע״א
+day 73750 amud	ברכות כ״ד ע״א
+day 73847 amud	שבת י׳ ע״א
+day 73944 amud	שבת נ״ח ע״ב
+day 74041 amud	שבת ק״ז ע״א
+day 74138 amud	שבת קנ״ה ע״ב
+day 74235 amud	עירובין מ״ח ע״א
+day 74332 amud	עירובין צ״ו ע״ב
+day 74429 amud	פסחים מ״א ע״ב
+day 74526 amud	פסחים צ׳ ע״א
+day 74623 amud	שקלים י״ח ע״ב
+day 74720 amud	יומא מ״ו ע״א
+day 74817 amud	סוכה ח׳ ע״א
+day 74914 amud	סוכה נ״ו ע״ב
+day 75011 amud	ראש השנה י״א ע״א
+day 75108 amud	תענית כ״ו ע״א
+day 75205 amud	מועד קטן י״ד ע״ב
+day 75302 amud	יבמות י׳ ע״א
+day 75399 amud	יבמות נ״ח ע״ב
+day 75496 amud	יבמות ק״ז ע״א
+day 75593 amud	כתובות ל״ד ע״ב
+day 75690 amud	כתובות פ״ג ע״א
+day 75787 amud	נדרים כ׳ ע״ב
+day 75884 amud	נדרים ס״ט ע״א
+day 75981 amud	נזיר כ״ז ע״ב
+day 76078 amud	סוטה י״א ע״א
+day 76175 amud	גיטין י״א ע״ב
+day 76272 amud	גיטין ס׳ ע״א
+day 76369 amud	קידושין י״ט ע״ב
+day 76466 amud	קידושין ס״ח ע״א
+day 76563 amud	בבא קמא ל״ה ע״ב
+day 76660 amud	בבא קמא פ״ד ע״א
+day 76757 amud	בבא מציעא י״ד ע״ב
+day 76854 amud	בבא מציעא ס״ג ע״א
+day 76951 amud	בבא מציעא קי״א ע״ב
+day 77048 amud	בבא בתרא מ״ב ע״ב
+day 77145 amud	בבא בתרא צ״א ע״א
+day 77242 amud	בבא בתרא קל״ט ע״ב
+day 77339 amud	סנהדרין י״ג ע״א
+day 77436 amud	סנהדרין ס״א ע״ב
+day 77533 amud	סנהדרין ק״י ע״א
+day 77630 amud	שבועות כ״ג ע״ב
+day 77727 amud	עבודה זרה כ״ד ע״א
+day 77824 amud	עבודה זרה ע״ב ע״ב
+day 77921 amud	זבחים ל״ג ע״ב
+day 78018 amud	זבחים פ״ב ע״א
+day 78115 amud	מנחות י״א ע״ב
+day 78212 amud	מנחות ס׳ ע״א
+day 78309 amud	מנחות ק״ח ע״ב
+day 78406 amud	חולין מ״ח ע״ב
+day 78503 amud	חולין צ״ז ע״א
+day 78600 amud	בכורות ה׳ ע״א
+day 78697 amud	בכורות נ״ג ע״ב
+day 78794 amud	תמורה י׳ ע״א
+day 78891 amud	כריתות כ״ו ע״א
+day 78988 amud	נדה י״א ע״ב
+day 79085 amud	נדה ס׳ ע״א
+day 79182 amud	ברכות ל״ז ע״א
+day 79279 amud	שבת כ״ג ע״א
+day 79376 amud	שבת ע״א ע״ב
+day 79473 amud	שבת ק״כ ע״א
+day 79570 amud	עירובין י״ב ע״ב
+day 79667 amud	עירובין ס״א ע״א
+day 79764 amud	פסחים ו׳ ע״א
+day 79861 amud	פסחים נ״ד ע״ב
+day 79958 amud	פסחים ק״ג ע״א
+day 80055 amud	יומא י׳ ע״ב
+day 80152 amud	יומא נ״ט ע״א
+day 80249 amud	סוכה כ״א ע״א
+day 80346 amud	ביצה י״ד ע״ב
+day 80443 amud	ראש השנה כ״ד ע״א
+day 80540 amud	מגילה ט׳ ע״ב
+day 80637 amud	מועד קטן כ״ז ע״ב
+day 80734 amud	יבמות כ״ג ע״א
+day 80831 amud	יבמות ע״א ע״ב
+day 80928 amud	יבמות ק״כ ע״א
+day 81025 amud	כתובות מ״ז ע״ב
+day 81122 amud	כתובות צ״ו ע״א
+day 81219 amud	נדרים ל״ג ע״ב
+day 81316 amud	נדרים פ״ב ע״א
+day 81413 amud	נזיר מ׳ ע״ב
+day 81510 amud	סוטה כ״ד ע״א
+day 81607 amud	גיטין כ״ד ע״ב
+day 81704 amud	גיטין ע״ג ע״א
+day 81801 amud	קידושין ל״ב ע״ב
+day 81898 amud	קידושין פ״א ע״א
+day 81995 amud	בבא קמא מ״ח ע״ב
+day 82092 amud	בבא קמא צ״ז ע״א
+day 82189 amud	בבא מציעא כ״ז ע״ב
+day 82286 amud	בבא מציעא ע״ו ע״א
+day 82383 amud	בבא בתרא ז׳ ע״א
+day 82480 amud	בבא בתרא נ״ה ע״ב
+day 82577 amud	בבא בתרא ק״ד ע״א
+day 82674 amud	בבא בתרא קנ״ב ע״ב
+day 82771 amud	סנהדרין כ״ו ע״א
+day 82868 amud	סנהדרין ע״ד ע״ב
+day 82965 amud	מכות י״א ע״א
+day 83062 amud	שבועות ל״ו ע״ב
+day 83159 amud	עבודה זרה ל״ז ע״א
+day 83256 amud	הוריות י׳ ע״ב
+day 83353 amud	זבחים מ״ו ע״ב
+day 83450 amud	זבחים צ״ה ע״א
+day 83547 amud	מנחות כ״ד ע״ב
+day 83644 amud	מנחות ע״ג ע״א
+day 83741 amud	חולין י״ג ע״א
+day 83838 amud	חולין ס״א ע״ב
+day 83935 amud	חולין ק״י ע״א
+day 84032 amud	בכורות י״ח ע״א
+day 84129 amud	ערכין ז׳ ע״א
+day 84226 amud	תמורה כ״ג ע״א
+day 84323 amud	מעילה י״ב ע״א
+day 84420 amud	נדה כ״ד ע״ב
+day 84517 amud	נדה ע״ג ע״א
+day 84614 amud	ברכות נ׳ ע״א
+day 84711 amud	שבת ל״ו ע״א
+day 84808 amud	שבת פ״ד ע״ב
+day 84905 amud	שבת קל״ג ע״א
+day 85002 amud	עירובין כ״ה ע״ב
+day 85099 amud	עירובין ע״ד ע״א
+day 85196 amud	פסחים י״ט ע״א
+day 85293 amud	פסחים ס״ז ע״ב
+day 85390 amud	פסחים קט״ז ע״א
+day 85487 amud	יומא כ״ג ע״ב
+day 85584 amud	יומא ע״ב ע״א
+day 85681 amud	סוכה ל״ד ע״א
+day 85778 amud	ביצה כ״ז ע״ב
+day 85875 amud	תענית ג׳ ע״ב
+day 85972 amud	מגילה כ״ב ע״ב
+day 86069 amud	חגיגה י״ג ע״א
+day 86166 amud	יבמות ל״ו ע״א
+day 86263 amud	יבמות פ״ד ע״ב
+day 86360 amud	כתובות י״ב ע״א
+day 86457 amud	כתובות ס׳ ע״ב
+day 86554 amud	כתובות ק״ט ע״א
+day 86651 amud	נדרים מ״ו ע״ב
+day 86748 amud	נזיר ה׳ ע״א
+day 86845 amud	נזיר נ״ג ע״ב
+day 86942 amud	סוטה ל״ז ע״א
+day 87039 amud	גיטין ל״ז ע״ב
+day 87136 amud	גיטין פ״ו ע״א
+day 87233 amud	קידושין מ״ה ע״ב
+day 87330 amud	בבא קמא י״ג ע״א
+day 87427 amud	בבא קמא ס״א ע״ב
+day 87524 amud	בבא קמא ק״י ע״א
+day 87621 amud	בבא מציעא מ׳ ע״ב
+day 87718 amud	בבא מציעא פ״ט ע״א
+day 87815 amud	בבא בתרא כ׳ ע״א
+day 87912 amud	בבא בתרא ס״ח ע״ב
+day 88009 amud	בבא בתרא קי״ז ע״א
+day 88106 amud	בבא בתרא קס״ה ע״ב
+day 88203 amud	סנהדרין ל״ט ע״א
+day 88300 amud	סנהדרין פ״ז ע״ב
+day 88397 amud	מכות כ״ד ע״א
+day 88494 amud	שבועות מ״ט ע״ב
+day 88591 amud	עבודה זרה נ׳ ע״א
+day 88688 amud	זבחים י״א ע״א
+day 88785 amud	זבחים נ״ט ע״ב
+day 88882 amud	זבחים ק״ח ע״א
+day 88979 amud	מנחות ל״ז ע״ב
+day 89076 amud	מנחות פ״ו ע״א
+day 89173 amud	חולין כ״ו ע״א
+day 89270 amud	חולין ע״ד ע״ב
+day 89367 amud	חולין קכ״ג ע״א
+day 89464 amud	בכורות ל״א ע״א
+day 89561 amud	ערכין כ׳ ע״א
+day 89658 amud	כריתות ג׳ ע״ב
+day 89755 amud	קינים ד׳ ע״ב
+day 89852 amud	נדה ל״ז ע״ב
+day 89949 amud	ברכות י״ד ע״ב
+day 90046 amud	ברכות ס״ג ע״א
+day 90143 amud	שבת מ״ט ע״א
+day 90240 amud	שבת צ״ז ע״ב
+day 90337 amud	שבת קמ״ו ע״א
+day 90434 amud	עירובין ל״ח ע״ב
+day 90531 amud	עירובין פ״ז ע״א
+day 90628 amud	פסחים ל״ב ע״א
+day 90725 amud	פסחים פ׳ ע״ב
+day 90822 amud	שקלים ט׳ ע״א
+day 90919 amud	יומא ל״ו ע״ב
+day 91016 amud	יומא פ״ה ע״א
+day 91113 amud	סוכה מ״ז ע״א
+day 91210 amud	ביצה מ׳ ע״ב
+day 91307 amud	תענית ט״ז ע״ב
+day 91404 amud	מועד קטן ה׳ ע״א
+day 91501 amud	חגיגה כ״ו ע״א
+day 91598 amud	יבמות מ״ט ע״א
+day 91695 amud	יבמות צ״ז ע״ב
+day 91792 amud	כתובות כ״ה ע״א
+day 91889 amud	כתובות ע״ג ע״ב
+day 91986 amud	נדרים י״א ע״א
+day 92083 amud	נדרים נ״ט ע״ב
+day 92180 amud	נזיר י״ח ע״א
+day 92277 amud	נזיר ס״ו ע״ב
+day 92374 amud	גיטין ב׳ ע״א
+day 92471 amud	גיטין נ׳ ע״ב
+day 92568 amud	קידושין י׳ ע״א
+day 92665 amud	קידושין נ״ח ע״ב
+day 92762 amud	בבא קמא כ״ו ע״א
+day 92859 amud	בבא קמא ע״ד ע״ב
+day 92956 amud	בבא מציעא ה׳ ע״א
+day 93053 amud	בבא מציעא נ״ג ע״ב
+day 93150 amud	בבא מציעא ק״ב ע״א
+day 93247 amud	בבא בתרא ל״ג ע״א
+day 93344 amud	בבא בתרא פ״א ע״ב
+day 93441 amud	בבא בתרא ק״ל ע״א
+day 93538 amud	סנהדרין ג׳ ע״ב
+day 93635 amud	סנהדרין נ״ב ע״א
+day 93732 amud	סנהדרין ק׳ ע״ב
+day 93829 amud	שבועות י״ד ע״א
+day 93926 amud	עבודה זרה י״ד ע״ב
+day 94023 amud	עבודה זרה ס״ג ע״א
+day 94120 amud	זבחים כ״ד ע״א
+day 94217 amud	זבחים ע״ב ע״ב
+day 94314 amud	מנחות ב׳ ע״א
+day 94411 amud	מנחות נ׳ ע״ב
+day 94508 amud	מנחות צ״ט ע״א
+day 94605 amud	חולין ל״ט ע״א
+day 94702 amud	חולין פ״ז ע״ב
+day 94799 amud	חולין קל״ו ע״א
+day 94896 amud	בכורות מ״ד ע״א
+day 94993 amud	ערכין ל״ג ע״א
+day 95090 amud	כריתות ט״ז ע״ב
+day 95187 amud	נדה ב׳ ע״א
+day 95284 amud	נדה נ׳ ע״ב
+day 95381 amud	ברכות כ״ז ע״ב
+day 95478 amud	שבת י״ג ע״ב
+day 95575 amud	שבת ס״ב ע״א
+day 95672 amud	שבת ק״י ע״ב
+day 95769 amud	עירובין ג׳ ע״א
+day 95866 amud	עירובין נ״א ע״ב
+day 95963 amud	עירובין ק׳ ע״א
+day 96060 amud	פסחים מ״ה ע״א
+day 96157 amud	פסחים צ״ג ע״ב
+day 96254 amud	שקלים כ״ב ע״א
+day 96351 amud	יומא מ״ט ע״ב
+day 96448 amud	סוכה י״א ע״ב
+day 96545 amud	ביצה ה׳ ע״א
+day 96642 amud	ראש השנה י״ד ע״ב
+day 96739 amud	תענית כ״ט ע״ב
+day 96836 amud	מועד קטן י״ח ע״א
+day 96933 amud	יבמות י״ג ע״ב
+day 97030 amud	יבמות ס״ב ע״א
+day 97127 amud	יבמות ק״י ע״ב
+day 97224 amud	כתובות ל״ח ע״א
+day 97321 amud	כתובות פ״ו ע״ב
+day 97418 amud	נדרים כ״ד ע״א
+day 97515 amud	נדרים ע״ב ע״ב
+day 97612 amud	נזיר ל״א ע״א
+day 97709 amud	סוטה י״ד ע״ב
+day 97806 amud	גיטין ט״ו ע״א
+day 97903 amud	גיטין ס״ג ע״ב
+day 98000 amud	קידושין כ״ג ע״א
+day 98097 amud	קידושין ע״א ע״ב
+day 98194 amud	בבא קמא ל״ט ע״א
+day 98291 amud	בבא קמא פ״ז ע״ב
+day 98388 amud	בבא מציעא י״ח ע״א
+day 98485 amud	בבא מציעא ס״ו ע״ב
+day 98582 amud	בבא מציעא קט״ו ע״א
+day 98679 amud	בבא בתרא מ״ו ע״א
+day 98776 amud	בבא בתרא צ״ד ע״ב
+day 98873 amud	בבא בתרא קמ״ג ע״א
+day 98970 amud	סנהדרין ט״ז ע״ב

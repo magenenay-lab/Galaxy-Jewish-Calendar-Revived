@@ -30,7 +30,8 @@ public final class DailyLearning {
     public enum Cycle {
         BAVLI("bavli", "דף יומי בבלי"),
         YERUSHALMI("yerushalmi", "ירושלמי יומי (וילנא)"),
-        YERUSHALMI_OZ("yerushalmi_oz", "ירושלמי יומי (עוז והדר)");
+        YERUSHALMI_OZ("yerushalmi_oz", "ירושלמי יומי (עוז והדר)"),
+        AMUD("amud", "עמוד יומי (דרשו)");
 
         public final String id, label;
 
