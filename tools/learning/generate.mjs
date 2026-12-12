@@ -136,6 +136,14 @@ function tanya(r) {
     return `${book} ${unit} ${g(r.chap ?? r.verse)}`;
 }
 
+function psalms([a, b]) {
+    if (typeof a === 'number') return a === b ? `תהילים פרק ${g(a)}` : `תהילים ${range(a, b)}`;
+    const [ca, va] = a.split(':');
+    const [cb, vb] = b.split(':');
+    if (ca !== cb) throw new Error(`unexpected psalms ${a}-${b}`);
+    return `תהילים ${g(ca)}, פסוקים ${range(va, vb)}`;
+}
+
 const SHM_TEXT = {
     'Maimonides’ Introduction to Sefer Hamitzvot': 'הקדמת הרמב״ם לספר המצוות',
     'Principle 1-3': 'שורשים א׳–ג׳',
@@ -217,6 +225,7 @@ const SCHEDULES = [
     { id: 'chofetz_chaim', kind: 'hebrew', fn: h => chofetzChaim(L.chofetzChaim(h)) },
     { id: 'shemirat_halashon', kind: 'hebrew', fn: h => shemiratHaLashon(L.shemiratHaLashon(h)) },
     { id: 'tanya', kind: 'tanya', fn: h => tanya(L.tanyaYomi(h)) },
+    { id: 'tehillim', kind: 'hebrew', fn: h => psalms(L.dailyPsalms(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it
