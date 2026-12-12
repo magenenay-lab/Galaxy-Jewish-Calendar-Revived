@@ -10,6 +10,7 @@ import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.EnumMap;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -23,6 +24,7 @@ import java.util.Map;
  *       (day − start) mod length is the day's portion. Nothing before the start.</li>
  *   <li>{@code vilna}: Yerushalmi Yomi in the Vilna edition, one daf a day except Yom Kippur and Tisha B'Av (no daf
  *       those days); line n is the n-th daf of the cycle.</li>
+ *   <li>{@code hebrew}: the portion depends only on the Hebrew date; the key is the year's length, the month and the day.</li>
  * </ul>
  */
 public final class DailyLearning {
@@ -37,7 +39,9 @@ public final class DailyLearning {
         NACH("nach", "נ״ך יומי"),
         RAMBAM1("rambam1", "רמב״ם, פרק אחד ליום"),
         RAMBAM3("rambam3", "רמב״ם, שלושה פרקים ליום"),
-        SEFER_HAMITZVOT("sefer_hamitzvot", "ספר המצוות");
+        SEFER_HAMITZVOT("sefer_hamitzvot", "ספר המצוות"),
+        CHOFETZ_CHAIM("chofetz_chaim", "חפץ חיים"),
+        SHEMIRAT_HALASHON("shemirat_halashon", "שמירת הלשון");
 
         public final String id, label;
 
@@ -101,18 +105,26 @@ public final class DailyLearning {
             String kind = null;
             long start = 0;
             List<String> lines = new ArrayList<>();
+            Map<Integer, String> keyed = new HashMap<>();
             for (String s; (s = r.readLine()) != null; ) {
                 if (s.isEmpty() || s.startsWith("#")) continue;
                 if (kind == null) { kind = after(s, "kind "); continue; }
                 if (s.startsWith("start ")) { start = Long.parseLong(after(s, "start ")); continue; }
                 if (s.startsWith("length ")) continue; // the number of lines says it
-                lines.add(s);
+                if (kind.equals("hebrew")) {
+                    int tab = s.indexOf('\t');
+                    String[] k = s.substring(0, tab).split(" ");
+                    keyed.put(key(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2])), s.substring(tab + 1));
+                } else {
+                    lines.add(s);
+                }
             }
             if (kind == null) throw new IOException("no kind");
             String[] all = lines.toArray(new String[0]);
             switch (kind) {
                 case "cycle": return new CycleTable(start, all);
                 case "vilna": return new VilnaTable(start, all);
+                case "hebrew": return new HebrewTable(keyed);
                 default: throw new IOException("unknown kind " + kind);
             }
         }
@@ -122,6 +134,8 @@ public final class DailyLearning {
             return s.substring(prefix.length()).trim();
         }
     }
+
+    static int key(int a, int month, int day) { return a * 10000 + month * 100 + day; }
 
     private static final class CycleTable extends Table {
         final long start;
@@ -168,6 +182,20 @@ public final class DailyLearning {
             if (av9.getDayOfWeek() == DayOfWeek.SATURDAY) av9 = av9.plusDays(1);
             if (av9.toEpochDay() < epochDay) n++;
             return n;
+        }
+    }
+
+    /** A portion fixed to the Hebrew date. */
+    private static final class HebrewTable extends Table {
+        final Map<Integer, String> byKey;
+
+        HebrewTable(Map<Integer, String> byKey) { this.byKey = byKey; }
+
+        @Override String of(LocalDate day) {
+            JewishDate h = new JewishDate(day);
+            int m = h.getJewishMonth(), dd = h.getJewishDayOfMonth(), y = h.getJewishYear();
+            String s = byKey.get(key(JewishDate.getDaysInJewishYear(y), m, dd));
+            return s == null || s.isEmpty() ? null : s;
         }
     }
 }

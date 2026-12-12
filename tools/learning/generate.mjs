@@ -10,6 +10,7 @@
 // Kinds of table:
 //   cycle    the schedule repeats every N days from a start date: line i is the reading of day start + i (mod N)
 //   vilna    Yerushalmi Yomi (Vilna): one daf a day, no daf on Yom Kippur and Tisha B'Av; line i is the i-th daf
+//   hebrew   the reading depends only on the Hebrew date: the key is year length, month and day ("355 7 1")
 import { HDate, Locale, gematriya } from '@hebcal/core';
 import { greg2abs } from '@hebcal/hdate';
 import * as L from '@hebcal/learning';
@@ -32,6 +33,8 @@ const g = n => {
 };
 const same = (a, b) => b === undefined || String(a) === String(b);
 const range = (a, b) => (same(a, b) ? g(a) : `${g(a)}–${g(b)}`);
+/** "סעיף ה׳" or "סעיפים ה׳–ז׳": the word follows the number of items. */
+const items = (one, many, a, b) => `${same(a, b) ? one : many} ${range(a, b)}`;
 
 // ---------- the Hebrew wording of each schedule ----------
 const daf = r => `${he(r.name)} ${g(r.blatt)}`;
@@ -80,6 +83,39 @@ function rambam3(list) {
     return groups.map(rambamText).join('; ');
 }
 
+/** "1.4" (or 1.4) is kelal 1 seif 4; the source keeps "2.10" as a string so the 10 survives. */
+function kelalSeif(v) {
+    const [k, s] = String(v).split('.');
+    return { k: Number(k), s: s === undefined ? undefined : Number(s) };
+}
+
+const CC_PART = { HilchosLH: 'הלכות לשון הרע', HilchosRechilus: 'הלכות רכילות' };
+function chofetzChaim(r) {
+    switch (r.k) {
+        case 'Hakdamah': return `הקדמה, ${Array.isArray(r.e) ? `קטעים ${ccRange(r.b, r.e)}` : items('קטע', 'קטעים', r.b, r.e)}`;
+        case 'Psichah': return `פתיחה, ${items('קטע', 'קטעים', r.b, r.e)}`;
+        case 'Lavin': return `פתיחה, לאוין ${ccRange(r.b, r.e)}`;
+        case 'Asin': return `פתיחה, עשין ${ccRange(r.b, r.e)}`;
+        case 'Arurin': return 'פתיחה, ארורין';
+        case 'Tziyurim': return `הלכות רכילות, ציורים ${ccRange(r.b, r.e)}`;
+        case 'HilchosLH':
+        case 'HilchosRechilus': {
+            const a = kelalSeif(r.b);
+            const name = CC_PART[r.k];
+            if (r.e === undefined) return `${name} כלל ${g(a.k)} סעיף ${g(a.s)}`;
+            const b = kelalSeif(r.e);
+            if (b.s === undefined) throw new Error(`unexpected end ${JSON.stringify(r)}`);
+            if (a.k === b.k) return `${name} כלל ${g(a.k)} ${items('סעיף', 'סעיפים', a.s, b.s)}`;
+            return `${name} כלל ${g(a.k)} סעיף ${g(a.s)} עד כלל ${g(b.k)} סעיף ${g(b.s)}`;
+        }
+        default: throw new Error(`unknown Chofetz Chaim part ${JSON.stringify(r)}`);
+    }
+}
+function ccRange(b, e) {
+    if (Array.isArray(e)) return `${g(b)}, ${range(e[0], e[1])}`;
+    return range(b, e);
+}
+
 const SHM_TEXT = {
     'Maimonides’ Introduction to Sefer Hamitzvot': 'הקדמת הרמב״ם לספר המצוות',
     'Principle 1-3': 'שורשים א׳–ג׳',
@@ -105,6 +141,36 @@ function seferHaMitzvot(r) {
     return parts.map(p => (p.text ? p.text : `${p.kind} ${p.items.join(', ')}`)).join('; ');
 }
 
+const SHL_GATE = {
+    Hakdamah: 'הקדמה',
+    'Shar Hazechira': 'שער הזכירה',
+    'Shar Hatorah': 'שער התורה',
+    'Shar Hatvuna': 'שער התבונה',
+    'Chasimas Hasefer': 'חתימת הספר',
+};
+function shemiratHaLashon(r) {
+    const book = `חלק ${g(r.bk)}`;
+    if (r.k === 'x' || r.k === undefined) return `${book}, ${chapRange(r.b, r.e)}`;
+    const gate = SHL_GATE[r.k];
+    if (!gate) throw new Error(`unknown Shemirat HaLashon gate ${JSON.stringify(r)}`);
+    if (r.k === 'Hakdamah') {
+        return r.b === undefined ? `${book}, ${gate}` : `${book}, ${gate}, ${items('קטע', 'קטעים', r.b, r.e)}`;
+    }
+    return `${book}, ${gate}, ${chapRange(r.b, r.e)}`;
+}
+/** "3.1"-"3.2": chapter 3, passages 1-2; across chapters: "פרק ג׳ קטע ה׳ עד פרק ד׳ קטע ב׳". */
+function chapRange(b, e) {
+    const note = /^(\d+)\.Footnote_in_(\d+)$/.exec(String(b)); // one day reads a long footnote on its own
+    if (note && String(e ?? b) === String(b)) return `פרק ${g(note[1])}, ההערה שבקטע ${g(note[2])}`;
+    const a = kelalSeif(b);
+    if (a.s === undefined) return items('פרק', 'פרקים', a.k, e === undefined ? undefined : kelalSeif(e).k);
+    if (e === undefined) return `פרק ${g(a.k)}, קטע ${g(a.s)}`;
+    const z = kelalSeif(e);
+    if (z.s === undefined) throw new Error(`unexpected end ${b}-${e}`);
+    if (a.k === z.k) return `פרק ${g(a.k)}, ${items('קטע', 'קטעים', a.s, z.s)}`;
+    return `פרק ${g(a.k)} קטע ${g(a.s)} עד פרק ${g(z.k)} קטע ${g(z.s)}`;
+}
+
 // ---------- the schedules ----------
 const mishnaIndex = new L.MishnaYomiIndex();
 const nachIndex = new L.NachYomiIndex();
@@ -128,6 +194,8 @@ const SCHEDULES = [
     { id: 'rambam1', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.dailyRambam1), fn: h => rambam1(L.dailyRambam1(h)) },
     { id: 'rambam3', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.dailyRambam3), fn: h => rambam3(L.dailyRambam3(h)) },
     { id: 'sefer_hamitzvot', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.seferHaMitzvot), fn: h => seferHaMitzvot(L.seferHaMitzvot(h)) },
+    { id: 'chofetz_chaim', kind: 'hebrew', fn: h => chofetzChaim(L.chofetzChaim(h)) },
+    { id: 'shemirat_halashon', kind: 'hebrew', fn: h => shemiratHaLashon(L.shemiratHaLashon(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it
@@ -170,10 +238,33 @@ function writeVilna(s) {
     return [...header(s, [`kind vilna`, `start ${cfg.startAbs - EPOCH}`, `length ${dapim.length}`]), ...dapim];
 }
 
+/** Hebrew-date tables: every year from 5637 (1876) to 6001 is read, and a key may never get two different readings. */
+function writeHebrew(s, keyOf) {
+    const map = new Map();
+    for (let y = 5637; y <= 6001; y++) {
+        const from = new HDate(1, 7, y).abs(), to = new HDate(1, 7, y + 1).abs();
+        for (let a = from; a < to; a++) {
+            const h = new HDate(a);
+            const k = keyOf(h);
+            const t = reading(s, a) ?? '';
+            if (map.has(k) && map.get(k) !== t) throw new Error(`${s.id}: key ${k} has two readings (${map.get(k)} / ${t})`);
+            map.set(k, t);
+        }
+    }
+    const keys = [...map.keys()].sort((p, q) => {
+        const a = p.split(' ').map(Number), b = q.split(' ').map(Number);
+        return a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+    });
+    return [...header(s, [`kind ${s.kind}`]), ...keys.map(k => `${k}\t${map.get(k)}`)];
+}
+
+const yearKey = h => `${HDate.daysInYear(h.getFullYear())} ${h.getMonth()} ${h.getDate()}`;
+
 /** How each kind of table is written. */
 const WRITE = {
     cycle: writeCycle,
     vilna: writeVilna,
+    hebrew: s => writeHebrew(s, yearKey),
 };
 
 fs.mkdirSync(OUT, { recursive: true });

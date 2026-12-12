@@ -9470,3 +9470,1897 @@ day 98679 sefer_hamitzvot	מצוות עשה ק״ה
 day 98776 sefer_hamitzvot	מצוות לא תעשה שט״ו, רפ״א, שט״ז
 day 98873 sefer_hamitzvot	מצוות עשה רכ״ב
 day 98970 sefer_hamitzvot	מצוות עשה מ״ט
+sha256 chofetz_chaim 45b9ae5c4a030e8c42f6e1bceecab413eb2ecce5107b48a9e62638da76ce6c40
+day 7305 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 7402 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 7499 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 7596 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים א׳–ב׳
+day 7693 chofetz_chaim	פתיחה, לאוין א׳–ב׳
+day 7790 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 7887 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 7984 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיף י׳
+day 8081 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 8178 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 8275 chofetz_chaim	הלכות רכילות כלל ד׳ סעיפים א׳–ג׳
+day 8372 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 8469 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 8566 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 8663 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 8760 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 8857 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 8954 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 9051 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 9148 chofetz_chaim	פתיחה, קטעים א׳–ד׳
+day 9245 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ג׳–ד׳
+day 9342 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 9439 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 9536 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 9633 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 9730 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 9827 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ג׳–ד׳
+day 9924 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 10021 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 10118 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 10215 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 10312 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 10409 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ה׳–ו׳
+day 10506 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 10603 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 10700 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 10797 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ג׳–ד׳
+day 10894 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ג׳–ד׳
+day 10991 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 11088 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 11185 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ג
+day 11282 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ה׳–ו׳
+day 11379 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 11476 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 11573 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 11670 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 11767 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 11864 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״ב עד כלל ה׳ סעיף א׳
+day 11961 chofetz_chaim	פתיחה, ארורין
+day 12058 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 12155 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ד׳–ה׳
+day 12252 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 12349 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ה׳–ו׳
+day 12446 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 12543 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 12640 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 12737 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 12834 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ה׳–ו׳
+day 12931 chofetz_chaim	הלכות רכילות, ציורים י׳–י״א
+day 13028 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 13125 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ח׳–ט׳
+day 13222 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 13319 chofetz_chaim	פתיחה, ארורין
+day 13416 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 13513 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–י׳
+day 13610 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 13707 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 13804 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 13901 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 13998 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 14095 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 14192 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 14289 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 14386 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 14483 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 14580 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ג׳–ד׳
+day 14677 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 14774 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 14871 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 14968 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–ט׳
+day 15065 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 15162 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 15259 chofetz_chaim	פתיחה, לאוין י׳–י״א
+day 15356 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 15453 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 15550 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 15647 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 15744 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 15841 chofetz_chaim	פתיחה, קטעים א׳–ד׳
+day 15938 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 16035 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 16132 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 16229 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 16326 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 16423 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים י׳–י״א
+day 16520 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ה׳–ז׳
+day 16617 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ט׳–י׳
+day 16714 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 16811 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 16908 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ב׳
+day 17005 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 17102 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים א׳–ב׳
+day 17199 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 17296 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 17393 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 17490 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 17587 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 17684 chofetz_chaim	פתיחה, עשין ה׳–ו׳
+day 17781 chofetz_chaim	הלכות רכילות, ציורים ו׳–ז׳
+day 17878 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים א׳–ב׳
+day 17975 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיף י׳
+day 18072 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 18169 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 18266 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ג׳–ד׳
+day 18363 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 18460 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 18557 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 18654 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 18751 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 18848 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 18945 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ו׳–ז׳
+day 19042 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ה׳–ו׳
+day 19139 chofetz_chaim	פתיחה, קטעים א׳–ד׳
+day 19236 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ג׳–ד׳
+day 19333 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 19430 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 19527 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 19624 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 19721 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–ט׳
+day 19818 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 19915 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 20012 chofetz_chaim	פתיחה, לאוין י׳–י״א
+day 20109 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 20206 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 20303 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 20400 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״ב עד כלל ה׳ סעיף א׳
+day 20497 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 20594 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 20691 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 20788 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 20885 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ג׳–ד׳
+day 20982 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 21079 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 21176 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ד׳–ה׳
+day 21273 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 21370 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 21467 chofetz_chaim	פתיחה, עשין ה׳–ו׳
+day 21564 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 21661 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 21758 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 21855 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 21952 chofetz_chaim	פתיחה, ארורין
+day 22049 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 22146 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ד׳–ה׳
+day 22243 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ה׳–ו׳
+day 22340 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 22437 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 22534 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 22631 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 22728 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ג׳–ד׳
+day 22825 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים א׳–ב׳
+day 22922 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 23019 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 23116 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 23213 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 23310 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 23407 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 23504 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 23601 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 23698 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 23795 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 23892 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 23989 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 24086 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 24183 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 24280 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 24377 chofetz_chaim	הקדמה, קטעים כ״ט–ל״ב
+day 24474 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים ד׳–ה׳
+day 24571 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 24668 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 24765 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 24862 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 24959 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–ט׳
+day 25056 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 25153 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ט׳–י׳
+day 25250 chofetz_chaim	פתיחה, ארורין
+day 25347 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 25444 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 25541 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 25638 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 25735 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים א׳–ב׳
+day 25832 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 25929 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 26026 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 26123 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 26220 chofetz_chaim	פתיחה, עשין ה׳–ו׳
+day 26317 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 26414 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 26511 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 26608 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 26705 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 26802 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 26899 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ב׳
+day 26996 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים א׳–ב׳
+day 27093 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 27190 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 27287 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 27384 chofetz_chaim	הלכות רכילות כלל ד׳ סעיפים א׳–ג׳
+day 27481 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 27578 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 27675 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ה׳–ו׳
+day 27772 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 27869 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים א׳–ב׳
+day 27966 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיף י׳
+day 28063 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ה׳–ו׳
+day 28160 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 28257 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ג׳–ד׳
+day 28354 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים י׳–י״א
+day 28451 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ה׳–ז׳
+day 28548 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 28645 chofetz_chaim	פתיחה, ארורין
+day 28742 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 28839 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 28936 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ו׳–ז׳
+day 29033 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ה׳–ו׳
+day 29130 chofetz_chaim	הקדמה, קטעים כ״ט–ל״ב
+day 29227 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 29324 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 29421 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 29518 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 29615 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 29712 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 29809 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 29906 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 30003 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 30100 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 30197 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 30294 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 30391 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 30488 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים א׳–ב׳
+day 30585 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 30682 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 30779 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 30876 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ג׳–ד׳
+day 30973 chofetz_chaim	פתיחה, עשין א׳–ב׳
+day 31070 chofetz_chaim	הלכות רכילות, ציורים א׳–ג׳
+day 31167 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 31264 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 31361 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים א׳–ב׳
+day 31458 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 31555 chofetz_chaim	פתיחה, לאוין א׳–ב׳
+day 31652 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 31749 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ד
+day 31846 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 31943 chofetz_chaim	פתיחה, ארורין
+day 32040 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 32137 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 32234 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 32331 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 32428 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים א׳–ב׳
+day 32525 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 32622 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 32719 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ז
+day 32816 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ה׳–ו׳
+day 32913 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 33010 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 33107 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 33204 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ג׳–ד׳
+day 33301 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 33398 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 33495 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 33592 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 33689 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 33786 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 33883 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 33980 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 34077 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 34174 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 34271 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 34368 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 34465 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 34562 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 34659 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 34756 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 34853 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 34950 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–ט׳
+day 35047 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 35144 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 35241 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיף י״א
+day 35338 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 35435 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 35532 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 35629 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 35726 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 35823 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 35920 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 36017 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 36114 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים א׳–ב׳
+day 36211 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 36308 chofetz_chaim	פתיחה, לאוין א׳–ב׳
+day 36405 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 36502 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 36599 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 36696 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ה׳–ו׳
+day 36793 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 36890 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 36987 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ב׳
+day 37084 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 37181 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים א׳–ב׳
+day 37278 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 37375 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 37472 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 37569 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים א׳–ד׳
+day 37666 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 37763 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 37860 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים א׳–ב׳
+day 37957 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 38054 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 38151 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 38248 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 38345 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ג׳–ד׳
+day 38442 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 38539 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 38636 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 38733 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 38830 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 38927 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ו׳–ז׳
+day 39024 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 39121 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 39218 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 39315 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 39412 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 39509 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 39606 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 39703 chofetz_chaim	הקדמה, קטעים כ״ט–ל״ב
+day 39800 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ו׳
+day 39897 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 39994 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 40091 chofetz_chaim	פתיחה, לאוין ה׳–ו׳
+day 40188 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 40285 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 40382 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 40479 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 40576 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 40673 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 40770 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 40867 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ה׳–ו׳
+day 40964 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ה׳–ו׳
+day 41061 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 41158 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 41255 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 41352 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 41449 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 41546 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 41643 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 41740 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 41837 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 41934 chofetz_chaim	פתיחה, עשין י״ג–י״ד
+day 42031 chofetz_chaim	הקדמה, קטעים ה׳–י׳
+day 42128 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–י׳
+day 42225 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 42322 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים א׳–ב׳
+day 42419 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים א׳–ב׳
+day 42516 chofetz_chaim	פתיחה, לאוין י״ד–ט״ו
+day 42613 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 42710 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 42807 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 42904 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 43001 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 43098 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ו׳–ז׳
+day 43195 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ג׳–ד׳
+day 43292 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 43389 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ה׳–ו׳
+day 43486 chofetz_chaim	פתיחה, לאוין ה׳–ו׳
+day 43583 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 43680 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים א׳–ב׳
+day 43777 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 43874 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיף י״א
+day 43971 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 44068 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 44165 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 44262 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 44359 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 44456 chofetz_chaim	הקדמה, קטעים כ״ט–ל״ב
+day 44553 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 44650 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 44747 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 44844 chofetz_chaim	פתיחה, לאוין א׳–ב׳
+day 44941 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ג׳–ד׳
+day 45038 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים י׳–י״א
+day 45135 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ה׳–ז׳
+day 45232 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 45329 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 45426 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 45523 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ז׳
+day 45620 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים א׳–ב׳
+day 45717 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 45814 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 45911 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 46008 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 46105 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 46202 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 46299 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 46396 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 46493 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 46590 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים א׳–ב׳
+day 46687 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 46784 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 46881 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 46978 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 47075 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ט׳–י׳
+day 47172 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 47269 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 47366 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 47463 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ד׳–ה׳
+day 47560 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 47657 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 47754 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 47851 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 47948 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 48045 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 48142 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים א׳–ב׳
+day 48239 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 48336 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים ד׳–ה׳
+day 48433 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 48530 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיף י׳
+day 48627 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 48724 chofetz_chaim	הקדמה, קטעים ה׳–י׳
+day 48821 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 48918 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 49015 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 49112 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 49209 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 49306 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 49403 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 49500 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 49597 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 49694 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 49791 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 49888 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 49985 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 50082 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 50179 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 50276 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 50373 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 50470 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 50567 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיף י״א
+day 50664 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 50761 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 50858 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף ג׳
+day 50955 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 51052 chofetz_chaim	פתיחה, לאוין י״ד–ט״ו
+day 51149 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 51246 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 51343 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ג׳–ד׳
+day 51440 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ג׳–ד׳
+day 51537 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 51634 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 51731 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 51828 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ט׳–י׳
+day 51925 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 52022 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 52119 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 52216 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 52313 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 52410 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״ב עד כלל ה׳ סעיף א׳
+day 52507 chofetz_chaim	פתיחה, ארורין
+day 52604 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 52701 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ד׳–ה׳
+day 52798 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 52895 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ה׳–ו׳
+day 52992 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 53089 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים ד׳–ה׳
+day 53186 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 53283 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 53380 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ה׳–ו׳
+day 53477 chofetz_chaim	פתיחה, עשין ט׳–י׳
+day 53574 chofetz_chaim	הלכות רכילות, ציורים י׳–י״א
+day 53671 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 53768 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 53865 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיף י״א
+day 53962 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 54059 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–י׳
+day 54156 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 54253 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 54350 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 54447 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 54544 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 54641 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 54738 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 54835 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 54932 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 55029 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 55126 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ג׳–ד׳
+day 55223 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 55320 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 55417 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 55514 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 55611 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף ג׳
+day 55708 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 55805 chofetz_chaim	פתיחה, לאוין י״ד–ט״ו
+day 55902 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 55999 chofetz_chaim	הלכות רכילות כלל ד׳ סעיפים א׳–ג׳
+day 56096 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 56193 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ה׳–ו׳
+day 56290 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 56387 chofetz_chaim	פתיחה, קטעים א׳–ד׳
+day 56484 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 56581 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 56678 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 56775 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 56872 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 56969 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 57066 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ג׳–ד׳
+day 57163 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 57260 chofetz_chaim	פתיחה, עשין ט׳–י׳
+day 57357 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 57454 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ז׳
+day 57551 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 57648 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 57745 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 57842 chofetz_chaim	הלכות רכילות, ציורים א׳–ב׳
+day 57939 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 58036 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיף ט׳
+day 58133 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 58230 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 58327 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 58424 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 58521 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״א–י״ב
+day 58618 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 58715 chofetz_chaim	הקדמה, קטעים ה׳–י׳
+day 58812 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–י׳
+day 58909 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 59006 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 59103 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 59200 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 59297 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 59394 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 59491 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף ה׳
+day 59588 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 59685 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 59782 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 59879 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 59976 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 60073 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 60170 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 60267 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ג׳–ד׳
+day 60364 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים י׳–י״א
+day 60461 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ה׳–ז׳
+day 60558 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 60655 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 60752 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 60849 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף ג׳
+day 60946 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״ב עד כלל ה׳ סעיף א׳
+day 61043 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 61140 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 61237 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 61334 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 61431 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 61528 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 61625 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 61722 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 61819 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ג׳–ד׳
+day 61916 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 62013 chofetz_chaim	פתיחה, עשין ט׳–י׳
+day 62110 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 62207 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ז׳
+day 62304 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 62401 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 62498 chofetz_chaim	פתיחה, ארורין
+day 62595 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 62692 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ד׳–ה׳
+day 62789 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ה׳–ח׳
+day 62886 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 62983 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 63080 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 63177 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 63274 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 63371 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 63468 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים א׳–ב׳
+day 63565 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 63662 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 63759 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 63856 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 63953 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 64050 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 64147 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 64244 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 64341 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 64438 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 64535 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 64632 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ו׳–ז׳
+day 64729 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 64826 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים א׳–ב׳
+day 64923 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 65020 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים ד׳–ה׳
+day 65117 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 65214 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 65311 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 65408 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 65505 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 65602 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף ג׳
+day 65699 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״ב עד כלל ה׳ סעיף א׳
+day 65796 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים א׳–ב׳
+day 65893 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 65990 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 66087 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 66184 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 66281 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ה׳–ו׳
+day 66378 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 66475 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 66572 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 66669 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 66766 chofetz_chaim	פתיחה, עשין ה׳–ו׳
+day 66863 chofetz_chaim	הלכות רכילות, ציורים ו׳–ז׳
+day 66960 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ו׳–ז׳
+day 67057 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ג׳–ד׳
+day 67154 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ה׳–ו׳
+day 67251 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 67348 chofetz_chaim	פתיחה, לאוין ה׳–ו׳
+day 67445 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 67542 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ז
+day 67639 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 67736 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 67833 chofetz_chaim	הלכות רכילות, ציורים א׳–ב׳
+day 67930 chofetz_chaim	הלכות רכילות כלל ד׳ סעיפים א׳–ג׳
+day 68027 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 68124 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 68221 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ה׳–ו׳
+day 68318 chofetz_chaim	הלכות רכילות, ציורים ו׳–ז׳
+day 68415 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 68512 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״א–י״ב
+day 68609 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 68706 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 68803 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 68900 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 68997 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ח׳–ט׳
+day 69094 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 69191 chofetz_chaim	פתיחה, ארורין
+day 69288 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 69385 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 69482 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף ה׳
+day 69579 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 69676 chofetz_chaim	הקדמה, קטעים כ״ח, ל״ג–ל״ד
+day 69773 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 69870 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 69967 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 70064 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 70161 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 70258 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 70355 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים א׳–ב׳
+day 70452 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 70549 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 70646 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 70743 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 70840 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 70937 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 71034 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים א׳–ב׳
+day 71131 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 71228 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 71325 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 71422 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 71519 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 71616 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 71713 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 71810 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ג
+day 71907 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ה׳–ו׳
+day 72004 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 72101 chofetz_chaim	פתיחה, לאוין ה׳–ו׳
+day 72198 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 72295 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 72392 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 72489 chofetz_chaim	פתיחה, ארורין
+day 72586 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 72683 chofetz_chaim	הלכות רכילות כלל ד׳ סעיפים א׳–ג׳
+day 72780 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 72877 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 72974 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ה׳–ו׳
+day 73071 chofetz_chaim	הקדמה, קטעים כ״ח–ל״ד
+day 73168 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 73265 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 73362 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 73459 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 73556 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 73653 chofetz_chaim	הלכות רכילות כלל ג׳ סעיף א׳
+day 73750 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ג׳–ד׳
+day 73847 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 73944 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 74041 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 74138 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–י׳
+day 74235 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 74332 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ג׳–ד׳
+day 74429 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 74526 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 74623 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ו׳–ז׳
+day 74720 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 74817 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 74914 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 75011 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 75108 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 75205 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 75302 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 75399 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 75496 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–ט׳
+day 75593 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 75690 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים א׳–ב׳
+day 75787 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 75884 chofetz_chaim	פתיחה, לאוין י׳–י״א
+day 75981 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 76078 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 76175 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 76272 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 76369 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 76466 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 76563 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט׳–י׳
+day 76660 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים א׳–ב׳
+day 76757 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים א׳–ב׳
+day 76854 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 76951 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים ד׳–ה׳
+day 77048 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 77145 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 77242 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ה׳–ו׳
+day 77339 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 77436 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 77533 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ב׳
+day 77630 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 77727 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים א׳–ב׳
+day 77824 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 77921 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 78018 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 78115 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ה׳–ח׳
+day 78212 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ה׳–ו׳
+day 78309 chofetz_chaim	פתיחה, עשין א׳–ב׳
+day 78406 chofetz_chaim	הלכות רכילות, ציורים א׳–ג׳
+day 78503 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 78600 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 78697 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 78794 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 78891 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ג׳–ד׳
+day 78988 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 79085 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 79182 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 79279 chofetz_chaim	הקדמה, קטעים ה׳–י׳
+day 79376 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 79473 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף ה׳
+day 79570 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים א׳–ב׳
+day 79667 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 79764 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 79861 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 79958 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 80055 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 80152 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 80249 chofetz_chaim	הקדמה, קטעים כ״ט–ל״ב
+day 80346 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ו׳
+day 80443 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 80540 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ז׳–ח׳
+day 80637 chofetz_chaim	פתיחה, לאוין ה׳–ו׳
+day 80734 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ז׳–ט׳
+day 80831 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים ג׳–ד׳
+day 80928 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י׳–י״א
+day 81025 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 81122 chofetz_chaim	פתיחה, ארורין
+day 81219 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 81316 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 81413 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף ד׳
+day 81510 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ג׳–ד׳
+day 81607 chofetz_chaim	פתיחה, עשין ג׳–ד׳
+day 81704 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 81801 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 81898 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 81995 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ה׳–ו׳
+day 82092 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 82189 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ה׳–ו׳
+day 82286 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 82383 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 82480 chofetz_chaim	פתיחה, עשין י״ג–י״ד
+day 82577 chofetz_chaim	הקדמה, קטעים ה׳–י׳
+day 82674 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ח׳–י׳
+day 82771 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 82868 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים א׳–ב׳
+day 82965 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 83062 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 83159 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 83256 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 83353 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 83450 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 83547 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 83644 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ו׳–ז׳
+day 83741 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ג׳–ד׳
+day 83838 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 83935 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ה׳–ו׳
+day 84032 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 84129 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ג׳–ד׳
+day 84226 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים י׳–י״א
+day 84323 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 84420 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 84517 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 84614 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 84711 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 84808 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 84905 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 85002 chofetz_chaim	הקדמה, קטעים כ״ט–ל״ב
+day 85099 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ה׳
+day 85196 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ג׳
+day 85293 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 85390 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 85487 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 85584 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ו׳
+day 85681 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 85778 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ה׳–ו׳
+day 85875 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 85972 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 86069 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ז׳
+day 86166 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים א׳–ב׳
+day 86263 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 86360 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 86457 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 86554 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ז
+day 86651 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיף ט׳
+day 86748 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 86845 chofetz_chaim	פתיחה, עשין א׳–ב׳
+day 86942 chofetz_chaim	הלכות רכילות, ציורים ד׳–ה׳
+day 87039 chofetz_chaim	הלכות רכילות כלל ה׳ סעיף ה׳
+day 87136 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים א׳–ב׳
+day 87233 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ז׳–ח׳
+day 87330 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 87427 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 87524 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים א׳–ב׳
+day 87621 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים א׳–ב׳
+day 87718 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 87815 chofetz_chaim	פתיחה, לאוין י״ב–י״ג
+day 87912 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״א–י״ב
+day 88009 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 88106 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים י״ג–י״ד
+day 88203 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ה׳–ו׳
+day 88300 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 88397 chofetz_chaim	הלכות רכילות, ציורים א׳–ב׳
+day 88494 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 88591 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 88688 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים א׳–ב׳
+day 88785 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 88882 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים ג׳–ד׳
+day 88979 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים י׳–י״א
+day 89076 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״א–י״ב
+day 89173 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ט׳–י׳
+day 89270 chofetz_chaim	הקדמה, קטעים ה׳–י׳
+day 89367 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 89464 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 89561 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 89658 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 89755 chofetz_chaim	הקדמה, קטעים כ״ג–כ״ז
+day 89852 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 89949 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 90046 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 90143 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 90240 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 90337 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ו׳
+day 90434 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 90531 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ה׳–ו׳
+day 90628 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 90725 chofetz_chaim	הקדמה, קטעים א׳–ד׳
+day 90822 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ז׳
+day 90919 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ז׳–ח׳
+day 91016 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 91113 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיף י״א
+day 91210 chofetz_chaim	פתיחה, לאוין ז׳–ט׳
+day 91307 chofetz_chaim	הלכות רכילות כלל ז׳ סעיפים ג׳–ד׳
+day 91404 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ה׳–ו׳
+day 91501 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ג׳–ד׳
+day 91598 chofetz_chaim	פתיחה, עשין א׳–ב׳
+day 91695 chofetz_chaim	הלכות רכילות, ציורים א׳–ג׳
+day 91792 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ג׳–ד׳
+day 91889 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים ה׳–ו׳
+day 91986 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים א׳–ב׳
+day 92083 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ג׳–ד׳
+day 92180 chofetz_chaim	פתיחה, לאוין א׳–ב׳
+day 92277 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים א׳–ב׳
+day 92374 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף י״ג
+day 92471 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 92568 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 92665 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 92762 chofetz_chaim	הלכות רכילות כלל ב׳ סעיף ג׳
+day 92859 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיף י״ב
+day 92956 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ב׳–ד׳
+day 93053 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים א׳–ב׳
+day 93150 chofetz_chaim	הלכות רכילות, ציורים א׳–ב׳
+day 93247 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 93344 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 93441 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים א׳–ב׳
+day 93538 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 93635 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים ד׳–ה׳
+day 93732 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ו׳–ז׳
+day 93829 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י״ג–י״ד
+day 93926 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 94023 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 94120 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 94217 chofetz_chaim	הלכות רכילות כלל ג׳ סעיפים ב׳–ד׳
+day 94314 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים א׳–ב׳
+day 94411 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים י״ב–י״ג
+day 94508 chofetz_chaim	הקדמה, קטעים י״ז–כ״ב
+day 94605 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף ב׳
+day 94702 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ט״ו–ט״ז
+day 94799 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים ז׳–ח׳
+day 94896 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ג׳–ד׳
+day 94993 chofetz_chaim	פתיחה, לאוין ט״ז–י״ז
+day 95090 chofetz_chaim	הלכות רכילות כלל ט׳ סעיפים י״ד–ט״ו
+day 95187 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים א׳–ב׳
+day 95284 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ח׳–ט׳
+day 95381 chofetz_chaim	הלכות לשון הרע כלל ג׳ סעיפים ז׳–ח׳
+day 95478 chofetz_chaim	פתיחה, קטעים ה׳–י״א
+day 95575 chofetz_chaim	הלכות רכילות כלל ו׳ סעיפים ה׳–ו׳
+day 95672 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים ג׳–ד׳
+day 95769 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ז׳–ח׳
+day 95866 chofetz_chaim	הלכות לשון הרע כלל ב׳ סעיפים ז׳–ח׳
+day 95963 chofetz_chaim	פתיחה, לאוין ג׳–ד׳
+day 96060 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 96157 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיף ג׳
+day 96254 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיף א׳
+day 96351 chofetz_chaim	פתיחה, לאוין י״ד–ט״ו
+day 96448 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י״ג
+day 96545 chofetz_chaim	הלכות רכילות כלל ד׳ סעיפים א׳–ג׳
+day 96642 chofetz_chaim	הלכות לשון הרע כלל ט׳ סעיפים א׳–ב׳
+day 96739 chofetz_chaim	הלכות לשון הרע כלל ה׳ סעיפים ה׳–ו׳
+day 96836 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ז׳–ט׳
+day 96933 chofetz_chaim	פתיחה, קטעים א׳–ד׳
+day 97030 chofetz_chaim	הלכות רכילות כלל ח׳ סעיפים א׳–ג׳
+day 97127 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״א–י״ב
+day 97224 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים ג׳–ד׳
+day 97321 chofetz_chaim	פתיחה, עשין י״א–י״ב
+day 97418 chofetz_chaim	הלכות רכילות כלל ט׳ סעיף י׳
+day 97515 chofetz_chaim	הלכות רכילות כלל ב׳ סעיפים א׳–ב׳
+day 97612 chofetz_chaim	הלכות לשון הרע כלל ח׳ סעיפים ח׳–ט׳
+day 97709 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיף י״א
+day 97806 chofetz_chaim	פתיחה, עשין י״ג–י״ד
+day 97903 chofetz_chaim	הקדמה, קטעים י״א–ט״ז
+day 98000 chofetz_chaim	הלכות רכילות כלל ז׳ סעיף א׳
+day 98097 chofetz_chaim	הלכות לשון הרע כלל י׳ סעיפים י״ג–י״ד
+day 98194 chofetz_chaim	הלכות לשון הרע כלל ו׳ סעיפים י״א–י״ב
+day 98291 chofetz_chaim	הלכות לשון הרע כלל א׳ סעיפים ג׳–ד׳
+day 98388 chofetz_chaim	הלכות רכילות, ציורים א׳–ב׳
+day 98485 chofetz_chaim	הלכות רכילות כלל א׳ סעיפים ח׳–ט׳
+day 98582 chofetz_chaim	הלכות לשון הרע כלל ז׳ סעיפים י׳–י״ב
+day 98679 chofetz_chaim	הלכות לשון הרע כלל ד׳ סעיפים ג׳–ד׳
+day 98776 chofetz_chaim	פתיחה, עשין ז׳–ח׳
+day 98873 chofetz_chaim	הלכות רכילות, ציורים ח׳–ט׳
+day 98970 chofetz_chaim	הלכות רכילות כלל ה׳ סעיפים ו׳–ז׳
+sha256 shemirat_halashon 9c0f4aae829122bcf435a385bd1f7c10d3842b9742b8b6d63ded5a7ff52c2872
+day 7305 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים ז׳–ח׳
+day 7402 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ג׳–ד׳
+day 7499 shemirat_halashon	חלק ב׳, פרק י״ג, קטעים ה׳–ז׳
+day 7596 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 7693 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים י״א–י״ג
+day 7790 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים ד׳–ה׳
+day 7887 shemirat_halashon	חלק ב׳, פרק כ״ג, קטעים א׳–ב׳
+day 7984 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטע ה׳
+day 8081 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים ח׳–ט׳
+day 8178 shemirat_halashon	חלק ב׳, פרק א׳, קטע ח׳
+day 8275 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ג׳
+day 8372 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ו׳
+day 8469 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטע ט״ו
+day 8566 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים ז׳–ט׳
+day 8663 shemirat_halashon	חלק א׳, הקדמה, קטעים י״ד–ט״ו
+day 8760 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 8857 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע י״ט
+day 8954 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים ה׳–י׳
+day 9051 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ח׳–י״א
+day 9148 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ז׳–ח׳
+day 9245 shemirat_halashon	חלק א׳, חתימת הספר, פרק ב׳, קטעים א׳–ד׳
+day 9342 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ז׳–ח׳
+day 9439 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטעים ו׳–ז׳
+day 9536 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ב
+day 9633 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ט׳
+day 9730 shemirat_halashon	חלק ב׳, פרק כ״ח, קטעים א׳–ב׳
+day 9827 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ה׳
+day 9924 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים כ״ו–כ״ז
+day 10021 shemirat_halashon	חלק ב׳, פרק ד׳, קטעים ו׳–ז׳
+day 10118 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י׳–י״ב
+day 10215 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים א׳–ב׳
+day 10312 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ג׳–ד׳
+day 10409 shemirat_halashon	חלק ב׳, פרק י״א, קטעים י״א–י״ב
+day 10506 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים י״ג–י״ד
+day 10603 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ו׳
+day 10700 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ט״ו–י״ז
+day 10797 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ט׳–י׳
+day 10894 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים א׳–ב׳
+day 10991 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים א׳–ג׳
+day 11088 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים ג׳–ד׳
+day 11185 shemirat_halashon	חלק ב׳, פרק כ״א, קטע י״ד
+day 11282 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים ה׳–ו׳
+day 11379 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע י״ג
+day 11476 shemirat_halashon	חלק ב׳, פרק ב׳, קטע י״א
+day 11573 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים א׳–ב׳
+day 11670 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים א׳–ב׳
+day 11767 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ד׳–ה׳
+day 11864 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ה׳
+day 11961 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים ה׳–ו׳
+day 12058 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ד׳
+day 12155 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ח׳
+day 12252 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע ה׳
+day 12349 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטעים א׳–ד׳
+day 12446 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ז׳–ח׳
+day 12543 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטע ה׳
+day 12640 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים א׳–ג׳
+day 12737 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים א׳–ג׳
+day 12834 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים ה׳–ז׳
+day 12931 shemirat_halashon	חלק ב׳, פרק א׳, קטעים ו׳–ז׳
+day 13028 shemirat_halashon	חלק ב׳, פרק כ״ז, קטעים א׳–ב׳
+day 13125 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ה׳
+day 13222 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ט׳–י״ב
+day 13319 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים א׳–ג׳
+day 13416 shemirat_halashon	חלק א׳, הקדמה, קטעים ה׳–ו׳
+day 13513 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 13610 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ט״ו–י״ז
+day 13707 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 13804 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 13901 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע ו׳
+day 13998 shemirat_halashon	חלק א׳, חתימת הספר, פרק א׳, קטע ה׳
+day 14095 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ה׳–ו׳
+day 14192 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטע ה׳
+day 14289 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ב
+day 14386 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ט׳
+day 14483 shemirat_halashon	חלק ב׳, פרק כ״ח, קטעים א׳–ב׳
+day 14580 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטע ד׳
+day 14677 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים י״ב–ט״ז
+day 14774 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים ו׳–ז׳
+day 14871 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטעים א׳–ד׳
+day 14968 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים ו׳–ט׳
+day 15065 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים א׳–ב׳
+day 15162 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ו׳
+day 15259 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים א׳–ה׳
+day 15356 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ד׳
+day 15453 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטע י״ב
+day 15550 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ה׳–ו׳
+day 15647 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטע י׳
+day 15744 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע ד׳
+day 15841 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים א׳–ד׳
+day 15938 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים ו׳–ט׳
+day 16035 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטעים א׳–ב׳
+day 16132 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים י״ג–י״ד
+day 16229 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים א׳–ג׳
+day 16326 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע ג׳
+day 16423 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטע ד׳
+day 16520 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ט״ז–י״ז
+day 16617 shemirat_halashon	חלק ב׳, פרק י״ב, קטעים א׳–ג׳
+day 16714 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים א׳–ב׳
+day 16811 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטעים ה׳–ו׳
+day 16908 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים ה׳–ו׳
+day 17005 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 17102 shemirat_halashon	חלק א׳, שער הזכירה, פרק ה׳, קטעים ה׳–ו׳
+day 17199 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ז׳–ח׳
+day 17296 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטע ה׳
+day 17393 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים א׳–ג׳
+day 17490 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים ד׳–ז׳
+day 17587 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים י״ז–כ״ג
+day 17684 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים א׳–ג׳
+day 17781 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ב׳, קטעים א׳–ב׳
+day 17878 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ז׳–ח׳
+day 17975 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים א׳–ב׳
+day 18072 shemirat_halashon	חלק ב׳, פרק י״א, קטעים א׳–ג׳
+day 18169 shemirat_halashon	חלק א׳, הקדמה, קטעים א׳–ב׳
+day 18266 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים ו׳–ט׳
+day 18363 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים י׳–י״א
+day 18460 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים א׳–ג׳
+day 18557 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ט״ז–י״ז
+day 18654 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטעים א׳–ג׳
+day 18751 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים ה׳–ו׳
+day 18848 shemirat_halashon	חלק ב׳, פרק כ״ו, קטע ה׳
+day 18945 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים ד׳–ז׳
+day 19042 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים ד׳–ט׳
+day 19139 shemirat_halashon	חלק ב׳, פרק ב׳, קטע י׳
+day 19236 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים א׳–ח׳
+day 19333 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטעים א׳–ב׳
+day 19430 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים ו׳–ז׳
+day 19527 shemirat_halashon	חלק ב׳, פרק ח׳, קטע ח׳
+day 19624 shemirat_halashon	חלק א׳, הקדמה, קטעים כ״א–כ״ב
+day 19721 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים ו׳–ט׳
+day 19818 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים א׳–ב׳
+day 19915 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ו׳
+day 20012 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים א׳–ה׳
+day 20109 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטעים א׳–ג׳
+day 20206 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ח׳–י״א
+day 20303 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ג׳–ד׳
+day 20400 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים ז׳–ט׳
+day 20497 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים י״א–י״ב
+day 20594 shemirat_halashon	חלק ב׳, פרק א׳, קטעים ו׳–ז׳
+day 20691 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים י״ח–כ׳
+day 20788 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטעים ד׳–ו׳
+day 20885 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטע ח׳
+day 20982 shemirat_halashon	חלק ב׳, פרק ו׳, קטעים א׳–ג׳
+day 21079 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ח–כ׳
+day 21176 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטע ו׳
+day 21273 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ט׳–י״א
+day 21370 shemirat_halashon	חלק ב׳, פרק י״א, קטעים י״ח–י״ט
+day 21467 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים א׳–ד׳
+day 21564 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים א׳–ב׳
+day 21661 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים י׳–י״א
+day 21758 shemirat_halashon	חלק ב׳, פרק כ׳, קטעים א׳–ד׳
+day 21855 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים ג׳–ו׳
+day 21952 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים א׳–ד׳
+day 22049 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטעים ז׳–ח׳
+day 22146 shemirat_halashon	חלק ב׳, פרק כ״ג, קטע ג׳
+day 22243 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ד, קטעים ג׳–ד׳
+day 22340 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטע י׳
+day 22437 shemirat_halashon	חלק ב׳, פרק ג׳, קטע ז׳
+day 22534 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ט׳–י״ב
+day 22631 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטע ו׳
+day 22728 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים א׳–ב׳
+day 22825 shemirat_halashon	חלק ב׳, פרק י״ג, קטעים א׳–ד׳
+day 22922 shemirat_halashon	חלק א׳, שער הזכירה, פרק ה׳, קטעים א׳–ד׳
+day 23019 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים א׳–ב׳
+day 23116 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים י״ג–י״ד
+day 23213 shemirat_halashon	חלק ב׳, פרק י״ז, קטעים א׳–ב׳
+day 23310 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ט״ז–י״ז
+day 23407 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים ה׳–ו׳
+day 23504 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים א׳–ב׳
+day 23601 shemirat_halashon	חלק ב׳, פרק כ״ה, קטעים א׳–ג׳
+day 23698 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ד, קטעים ג׳–ד׳
+day 23795 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע י״ג
+day 23892 shemirat_halashon	חלק ב׳, פרק ב׳, קטע ז׳
+day 23989 shemirat_halashon	חלק ב׳, פרק כ״ז, קטעים ו׳–ז׳
+day 24086 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטעים ד׳–ו׳
+day 24183 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים א׳–ג׳
+day 24280 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים ד׳–ה׳
+day 24377 shemirat_halashon	חלק א׳, הקדמה, קטע י״ז
+day 24474 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטע י״ג
+day 24571 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ז׳
+day 24668 shemirat_halashon	חלק ב׳, פרק י״ז, קטעים א׳–ב׳
+day 24765 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים א׳–ד׳
+day 24862 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים י״א–י״ג
+day 24959 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטעים ג׳–ד׳
+day 25056 shemirat_halashon	חלק ב׳, פרק י״ט, ההערה שבקטע י״א
+day 25153 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים ד׳–ו׳
+day 25250 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים ז׳–ט׳
+day 25347 shemirat_halashon	חלק ב׳, פרק א׳, קטעים א׳–ב׳
+day 25444 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים י״ד–ט״ז
+day 25541 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ה׳
+day 25638 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים כ״ז–כ״ט
+day 25735 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ז׳–ח׳
+day 25832 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים ו׳–ח׳
+day 25929 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ח׳–ט׳
+day 26026 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים י״ב–י״ד
+day 26123 shemirat_halashon	חלק ב׳, פרק י״ג, קטעים ה׳–ז׳
+day 26220 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים א׳–ד׳
+day 26317 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים א׳–ב׳
+day 26414 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים י׳–י״א
+day 26511 shemirat_halashon	חלק ב׳, פרק כ׳, קטעים א׳–ד׳
+day 26608 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים ג׳–ו׳
+day 26705 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ג
+day 26802 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטעים א׳–ה׳
+day 26899 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים ה׳–ו׳
+day 26996 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים ו׳–ז׳
+day 27093 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטע י׳
+day 27190 shemirat_halashon	חלק ב׳, פרק ג׳, קטע ז׳
+day 27287 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ט׳–י״ב
+day 27384 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים א׳–ה׳
+day 27481 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ט״ו–ט״ז
+day 27578 shemirat_halashon	חלק ב׳, פרק י״ב, קטעים ט׳–י״א
+day 27675 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים י״ז–י״ט
+day 27772 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים ג׳–ד׳
+day 27869 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ח׳–י״א
+day 27966 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע י״ד
+day 28063 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ח׳–י״א
+day 28160 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים א׳–ג׳
+day 28257 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים ו׳–ח׳
+day 28354 shemirat_halashon	חלק ב׳, פרק כ״ג, קטעים ג׳–ה׳
+day 28451 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטעים ג׳–ד׳
+day 28548 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ט׳–י״ב
+day 28645 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים א׳–ג׳
+day 28742 shemirat_halashon	חלק א׳, הקדמה, קטעים ה׳–ו׳
+day 28839 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים ה׳–ו׳
+day 28936 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ד–ט״ו
+day 29033 shemirat_halashon	חלק ב׳, פרק י״א, קטעים י״ד–י״ז
+day 29130 shemirat_halashon	חלק א׳, הקדמה, קטע י״ז
+day 29227 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ח׳–ט׳
+day 29324 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ד׳
+day 29421 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע י״ג
+day 29518 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטעים א׳–ד׳
+day 29615 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים ד׳–ח׳
+day 29712 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ו׳
+day 29809 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ה׳
+day 29906 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטעים א׳–ב׳
+day 30003 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים כ׳–כ״ג
+day 30100 shemirat_halashon	חלק ב׳, פרק ג׳, קטע ז׳
+day 30197 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים א׳–ה׳
+day 30294 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ה׳
+day 30391 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים כ״ז–כ״ט
+day 30488 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ז׳–ח׳
+day 30585 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים ו׳–ח׳
+day 30682 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 30779 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע ט׳
+day 30876 shemirat_halashon	חלק ב׳, פרק י״ב, קטע י״א
+day 30973 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטעים א׳–ו׳
+day 31070 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים א׳–ב׳
+day 31167 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים א׳–ד׳
+day 31264 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים י״א–י״ב
+day 31361 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים א׳–ג׳
+day 31458 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים ח׳–ט׳
+day 31555 shemirat_halashon	חלק ב׳, פרק ב׳, קטע ז׳
+day 31652 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ג–י״ד
+day 31749 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטעים א׳–ב׳
+day 31846 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים ד׳–ה׳
+day 31943 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים א׳–ג׳
+day 32040 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ט׳–י״ב
+day 32137 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים ג׳–ד׳
+day 32234 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ו׳–ט׳
+day 32331 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ו׳
+day 32428 shemirat_halashon	חלק א׳, שער הזכירה, פרק ה׳, קטעים ה׳–ו׳
+day 32525 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ה׳–ו׳
+day 32622 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטעים ג׳–ד׳
+day 32719 shemirat_halashon	חלק ב׳, פרק כ״א, קטע ט״ו
+day 32816 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים ה׳–ו׳
+day 32913 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע ד׳
+day 33010 shemirat_halashon	חלק ב׳, פרק א׳, קטעים ג׳–ה׳
+day 33107 shemirat_halashon	חלק ב׳, פרק כ״ו, קטעים ו׳–י״א
+day 33204 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטעים א׳–ב׳
+day 33301 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ד׳–ז׳
+day 33398 shemirat_halashon	חלק ב׳, פרק ו׳, קטעים א׳–ג׳
+day 33495 shemirat_halashon	חלק א׳, הקדמה, קטעים א׳–ב׳
+day 33592 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטעים ה׳–ו׳
+day 33689 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ו׳–ח׳
+day 33786 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ט׳–י׳
+day 33883 shemirat_halashon	חלק א׳, הקדמה, קטעים ז׳–י״ג
+day 33980 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 34077 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע י״ט
+day 34174 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים ה׳–י׳
+day 34271 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים ז׳–ט׳
+day 34368 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים ד׳–ח׳
+day 34465 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ו׳
+day 34562 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ה׳
+day 34659 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים י״ב–ט״ו
+day 34756 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים י״ב–ט״ז
+day 34853 shemirat_halashon	חלק ב׳, פרק ג׳, קטעים ג׳–ד׳
+day 34950 shemirat_halashon	חלק ב׳, פרק כ״ט, קטע י״ז
+day 35047 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ג׳
+day 35144 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים כ׳–כ״ה
+day 35241 shemirat_halashon	חלק ב׳, פרק י׳, קטעים א׳–ד׳
+day 35338 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטע ז׳
+day 35435 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטעים ה׳–ו׳
+day 35532 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ו׳–ז׳
+day 35629 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים א׳–ב׳
+day 35726 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים י׳–י״ג
+day 35823 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטעים ד׳–ה׳
+day 35920 shemirat_halashon	חלק א׳, חתימת הספר, פרק ה׳, קטעים א׳–ג׳
+day 36017 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים ה׳–י׳
+day 36114 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים א׳–ג׳
+day 36211 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים ח׳–ט׳
+day 36308 shemirat_halashon	חלק ב׳, פרק ב׳, קטע ז׳
+day 36405 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ג–י״ד
+day 36502 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ז׳–ח׳
+day 36599 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ב–י״ג
+day 36696 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ׳–כ״א
+day 36793 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטע ו׳
+day 36890 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטעים ה׳–ו׳
+day 36987 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים ה׳–ו׳
+day 37084 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 37181 shemirat_halashon	חלק א׳, שער הזכירה, פרק ה׳, קטעים ה׳–ו׳
+day 37278 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ג׳–ד׳
+day 37375 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטעים א׳–ב׳
+day 37472 shemirat_halashon	חלק ב׳, פרק כ״א, קטע י״ד
+day 37569 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים א׳–ד׳
+day 37666 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים י״א–י״ב
+day 37763 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטעים י״ב–י״ג
+day 37860 shemirat_halashon	חלק ב׳, פרק כ״ו, קטעים א׳–ד׳
+day 37957 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים ח׳–י״א
+day 38054 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים כ״ד–כ״ז
+day 38151 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים ד׳–ה׳
+day 38248 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ג׳, קטעים א׳–ד׳
+day 38345 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים ו׳–ט׳
+day 38442 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים י׳–י״א
+day 38539 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים א׳–ג׳
+day 38636 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטעים ה׳–ו׳
+day 38733 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים א׳–ב׳
+day 38830 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים ח׳–ט׳
+day 38927 shemirat_halashon	חלק ב׳, פרק י״ח, קטעים א׳–ז׳
+day 39024 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים ז׳–ט׳
+day 39121 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטע ו׳
+day 39218 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים י׳–י״א
+day 39315 shemirat_halashon	חלק ב׳, פרק כ״ז, קטעים א׳–ב׳
+day 39412 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטעים ד׳–ו׳
+day 39509 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים א׳–ג׳
+day 39606 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים ד׳–ה׳
+day 39703 shemirat_halashon	חלק א׳, הקדמה, קטע י״ז
+day 39800 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים א׳–ב׳
+day 39897 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים י׳–י״ד
+day 39994 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ד׳
+day 40091 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטעים ה׳–ו׳
+day 40188 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטעים ה׳–ו׳
+day 40285 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ו׳–ז׳
+day 40382 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים א׳–ב׳
+day 40479 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים י׳–י״ג
+day 40576 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים ז׳–ח׳
+day 40673 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים ד׳–ה׳
+day 40770 shemirat_halashon	חלק ב׳, פרק כ׳, קטעים ה׳–ו׳
+day 40867 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטע י״א
+day 40964 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים א׳–ג׳
+day 41061 shemirat_halashon	חלק ב׳, פרק א׳, קטע ח׳
+day 41158 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים א׳–ה׳
+day 41255 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ד׳–ה׳
+day 41352 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ו׳–ח׳
+day 41449 shemirat_halashon	חלק ב׳, פרק י״א, קטעים י״ד–י״ז
+day 41546 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים י״ג–י״ד
+day 41643 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטע ג׳
+day 41740 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים א׳–ג׳
+day 41837 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים א׳–ג׳
+day 41934 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים י״ז–י״ט
+day 42031 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים ה׳–ו׳
+day 42128 shemirat_halashon	חלק א׳, חתימת הספר, פרק ב׳, קטעים א׳–ד׳
+day 42225 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים ה׳–י׳
+day 42322 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים ו׳–ז׳
+day 42419 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים ד׳–ט׳
+day 42516 shemirat_halashon	חלק ב׳, פרק ג׳, קטעים ה׳–ו׳
+day 42613 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ז׳–ח׳
+day 42710 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ד׳–ה׳
+day 42807 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטע כ״ו
+day 42904 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים ח׳–י׳
+day 43001 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ג׳, קטעים א׳–ד׳
+day 43098 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים א׳–ב׳
+day 43195 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ז׳–ח׳
+day 43292 shemirat_halashon	חלק ב׳, פרק י״ד, קטעים א׳–ד׳
+day 43389 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ח׳–י״א
+day 43486 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטע ד׳
+day 43583 shemirat_halashon	חלק א׳, חתימת הספר, פרק ה׳, קטעים א׳–ג׳
+day 43680 shemirat_halashon	חלק ב׳, פרק כ״ד, קטעים א׳–ג׳
+day 43777 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ד, קטעים א׳–ב׳
+day 43874 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים י״א–י״ב
+day 43971 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים ה׳–ו׳
+day 44068 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ה׳
+day 44165 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטעים א׳–ג׳
+day 44262 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים א׳–ג׳
+day 44359 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים ד׳–ה׳
+day 44456 shemirat_halashon	חלק א׳, הקדמה, קטע י״ז
+day 44553 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים ז׳–ח׳
+day 44650 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ד׳–ה׳
+day 44747 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ״ב–כ״ה
+day 44844 shemirat_halashon	חלק א׳, הקדמה, קטעים כ״ג–כ״ד
+day 44941 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטע ג׳
+day 45038 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים ט׳–י׳
+day 45135 shemirat_halashon	חלק ב׳, פרק י״ז, קטעים ד׳–ה׳
+day 45232 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטע ג׳
+day 45329 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים י״ד–ט״ו
+day 45426 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע י״א
+day 45523 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים א׳–ח׳
+day 45620 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ז׳
+day 45717 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ד׳–ו׳
+day 45814 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים ד׳–ה׳
+day 45911 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים ט״ו–ט״ז
+day 46008 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ד׳–ה׳
+day 46105 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ו׳–ח׳
+day 46202 shemirat_halashon	חלק ב׳, פרק י״א, קטעים י״ד–י״ז
+day 46299 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטעים ז׳–ח׳
+day 46396 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים ג׳–ד׳
+day 46493 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים ה׳–ז׳
+day 46590 shemirat_halashon	חלק ב׳, פרק י״ט, ההערה שבקטע י״א
+day 46687 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים ד׳–ו׳
+day 46784 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים ט׳–י״א
+day 46881 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים ז׳–ט׳
+day 46978 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים א׳–ג׳
+day 47075 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטע ד׳
+day 47172 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים א׳–ג׳
+day 47269 shemirat_halashon	חלק ב׳, פרק ג׳, קטעים ג׳–ד׳
+day 47366 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ד׳–ו׳
+day 47463 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים א׳–ב׳
+day 47560 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים י״ז–י״ט
+day 47657 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים א׳–ה׳
+day 47754 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע י״ט
+day 47851 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים ז׳–ח׳
+day 47948 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ג׳–ד׳
+day 48045 shemirat_halashon	חלק ב׳, פרק י״ג, קטעים ה׳–ז׳
+day 48142 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 48239 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע י׳
+day 48336 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים א׳–ג׳
+day 48433 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים ה׳–ו׳
+day 48530 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטע ה׳
+day 48627 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע י׳
+day 48724 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים א׳–ד׳
+day 48821 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ד׳
+day 48918 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ז׳
+day 49015 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטע ט״ו
+day 49112 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים ז׳–ט׳
+day 49209 shemirat_halashon	חלק א׳, הקדמה, קטעים י״ד–ט״ו
+day 49306 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 49403 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע י״ט
+day 49500 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים ה׳–י׳
+day 49597 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ח׳–י״א
+day 49694 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע ו׳
+day 49791 shemirat_halashon	חלק א׳, חתימת הספר, פרק א׳, קטע ה׳
+day 49888 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ה׳–ו׳
+day 49985 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטע ה׳
+day 50082 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ב
+day 50179 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ט׳
+day 50276 shemirat_halashon	חלק ב׳, פרק כ״ח, קטעים א׳–ב׳
+day 50373 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטעים א׳–ב׳
+day 50470 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים כ׳–כ״ה
+day 50567 shemirat_halashon	חלק ב׳, פרק י׳, קטעים א׳–ד׳
+day 50664 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטע ז׳
+day 50761 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 50858 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ה׳–ו׳
+day 50955 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ח׳
+day 51052 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים י׳–י״ב
+day 51149 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ו׳
+day 51246 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ט״ו–י״ז
+day 51343 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ט׳–י׳
+day 51440 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים א׳–ב׳
+day 51537 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים ט׳–י״א
+day 51634 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים ז׳–ט׳
+day 51731 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים א׳–ג׳
+day 51828 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטע ד׳
+day 51925 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע י״ג
+day 52022 shemirat_halashon	חלק ב׳, פרק ב׳, קטע י״א
+day 52119 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים א׳–ב׳
+day 52216 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים א׳–ב׳
+day 52313 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ד׳–ה׳
+day 52410 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ה׳
+day 52507 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים ה׳–ו׳
+day 52604 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ד׳
+day 52701 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ח׳
+day 52798 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע ה׳
+day 52895 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטעים א׳–ד׳
+day 52992 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע י׳
+day 53089 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים א׳–ג׳
+day 53186 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים ה׳–ו׳
+day 53283 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים י״ב–ט״ו
+day 53380 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים א׳–ג׳
+day 53477 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים ו׳–ז׳
+day 53574 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ד׳, קטעים א׳–ב׳
+day 53671 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטע ד׳
+day 53768 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטע ה׳
+day 53865 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ז׳–ח׳
+day 53962 shemirat_halashon	חלק א׳, הקדמה, קטעים ה׳–ו׳
+day 54059 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 54156 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ט״ו–י״ז
+day 54253 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 54350 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 54447 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע ו׳
+day 54544 shemirat_halashon	חלק א׳, חתימת הספר, פרק א׳, קטע ה׳
+day 54641 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ה׳–ו׳
+day 54738 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטע ה׳
+day 54835 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ב
+day 54932 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ט׳
+day 55029 shemirat_halashon	חלק ב׳, פרק כ״ח, קטעים א׳–ב׳
+day 55126 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטע ד׳
+day 55223 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים י״ב–ט״ז
+day 55320 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים ו׳–ז׳
+day 55417 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטעים א׳–ד׳
+day 55514 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 55611 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ה׳–ו׳
+day 55708 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ח׳
+day 55805 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים י׳–י״ב
+day 55902 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ה׳
+day 55999 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים י״ג–י״ד
+day 56096 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ז׳–ח׳
+day 56193 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטע י״א
+day 56290 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע ד׳
+day 56387 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים א׳–ד׳
+day 56484 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים ו׳–ט׳
+day 56581 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטעים א׳–ב׳
+day 56678 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים י״ג–י״ד
+day 56775 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים א׳–ג׳
+day 56872 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע ג׳
+day 56969 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטעים א׳–ג׳
+day 57066 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ד–ט״ו
+day 57163 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ״ב–כ״ה
+day 57260 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים ז׳–ט׳
+day 57357 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטע ד׳
+day 57454 shemirat_halashon	חלק א׳, חתימת הספר, פרק א׳, קטע ה׳
+day 57551 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים א׳–ד׳
+day 57648 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטע י׳
+day 57745 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים ז׳–ט׳
+day 57842 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע י׳
+day 57939 shemirat_halashon	חלק ב׳, פרק כ״ד, קטעים א׳–ג׳
+day 58036 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים א׳–ג׳
+day 58133 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים י״ב–ט״ז
+day 58230 shemirat_halashon	חלק ב׳, פרק ד׳, קטעים ו׳–ז׳
+day 58327 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים י״ז–י״ט
+day 58424 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטעים א׳–ג׳
+day 58521 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ג׳–ד׳
+day 58618 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ד׳–ו׳
+day 58715 shemirat_halashon	חלק א׳, הקדמה, קטעים ג׳–ד׳
+day 58812 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 58909 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ט״ו–י״ז
+day 59006 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 59103 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים א׳–ד׳
+day 59200 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטעים א׳–ג׳
+day 59297 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים ה׳–ו׳
+day 59394 shemirat_halashon	חלק ב׳, פרק כ״ו, קטע ה׳
+day 59491 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים א׳–ג׳
+day 59588 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים א׳–ג׳
+day 59685 shemirat_halashon	חלק ב׳, פרק ב׳, קטע ט׳
+day 59782 shemirat_halashon	חלק ב׳, פרק כ״ח, קטע ג׳
+day 59879 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטעים א׳–ב׳
+day 59976 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים ו׳–ז׳
+day 60073 shemirat_halashon	חלק ב׳, פרק ח׳, קטע ח׳
+day 60170 shemirat_halashon	חלק א׳, הקדמה, קטעים כ״א–כ״ב
+day 60267 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטע ג׳
+day 60364 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים ט׳–י׳
+day 60461 shemirat_halashon	חלק ב׳, פרק י״ז, קטעים ד׳–ה׳
+day 60558 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטע ו׳
+day 60655 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטע ד׳
+day 60752 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטע ו׳
+day 60849 shemirat_halashon	חלק ב׳, פרק י״ט, קטע ט״ו
+day 60946 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים ז׳–ט׳
+day 61043 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים י״א–י״ב
+day 61140 shemirat_halashon	חלק ב׳, פרק א׳, קטעים ו׳–ז׳
+day 61237 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים י״ח–כ׳
+day 61334 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטע ז׳
+day 61431 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים י״ג–י״ד
+day 61528 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים א׳–ג׳
+day 61625 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע ג׳
+day 61722 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטעים א׳–ג׳
+day 61819 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ד–ט״ו
+day 61916 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ״ב–כ״ה
+day 62013 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים ז׳–ט׳
+day 62110 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטע ד׳
+day 62207 shemirat_halashon	חלק א׳, חתימת הספר, פרק א׳, קטע ה׳
+day 62304 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים א׳–ד׳
+day 62401 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטע י׳
+day 62498 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים א׳–ד׳
+day 62595 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטעים ז׳–ח׳
+day 62692 shemirat_halashon	חלק ב׳, פרק כ״ג, קטע ג׳
+day 62789 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ד, קטעים ג׳–ה׳
+day 62886 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים י״ב–ט״ז
+day 62983 shemirat_halashon	חלק ב׳, פרק ד׳, קטעים ו׳–ז׳
+day 63080 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים י״ז–י״ט
+day 63177 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים ז׳–ח׳
+day 63274 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ג׳–ד׳
+day 63371 shemirat_halashon	חלק ב׳, פרק י״ג, קטעים ה׳–ז׳
+day 63468 shemirat_halashon	חלק א׳, שער הזכירה, פרק ה׳, קטעים ה׳–ו׳
+day 63565 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים א׳–ב׳
+day 63662 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים י״ג–י״ד
+day 63759 shemirat_halashon	חלק ב׳, פרק י״ז, קטעים א׳–ב׳
+day 63856 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ט״ז–י״ז
+day 63953 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים ה׳–ו׳
+day 64050 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים א׳–ב׳
+day 64147 shemirat_halashon	חלק ב׳, פרק כ״ה, קטעים א׳–ג׳
+day 64244 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ו׳
+day 64341 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטע ט״ו
+day 64438 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים ז׳–ט׳
+day 64535 shemirat_halashon	חלק א׳, הקדמה, קטעים י״ד–ט״ו
+day 64632 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטע ו׳
+day 64729 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים א׳–ג׳
+day 64826 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ׳–כ״א
+day 64923 shemirat_halashon	חלק א׳, הקדמה, קטעים כ״א–כ״ב
+day 65020 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטע י״ג
+day 65117 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ז׳
+day 65214 shemirat_halashon	חלק ב׳, פרק י״ז, קטעים א׳–ב׳
+day 65311 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים א׳–ד׳
+day 65408 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטע ד׳
+day 65505 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטע ו׳
+day 65602 shemirat_halashon	חלק ב׳, פרק י״ט, קטע ט״ו
+day 65699 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים ז׳–ט׳
+day 65796 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטע י׳
+day 65893 shemirat_halashon	חלק ב׳, פרק א׳, קטעים ג׳–ה׳
+day 65990 shemirat_halashon	חלק ב׳, פרק כ״ט, קטע י״ז
+day 66087 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים א׳–ב׳
+day 66184 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ג׳–ד׳
+day 66281 shemirat_halashon	חלק ב׳, פרק י״א, קטעים י״א–י״ב
+day 66378 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים י׳–י״א
+day 66475 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ח׳–ט׳
+day 66572 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים י״ב–י״ד
+day 66669 shemirat_halashon	חלק ב׳, פרק י״ג, קטעים ה׳–ז׳
+day 66766 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים א׳–ד׳
+day 66863 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים ה׳–ז׳
+day 66960 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים ח׳–ט׳
+day 67057 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים י״ב–ט״ו
+day 67154 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים ה׳–ו׳
+day 67251 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים י״א–י״ב
+day 67348 shemirat_halashon	חלק ב׳, פרק ב׳, קטע י׳
+day 67445 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ז–כ׳
+day 67542 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ד׳
+day 67639 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים ח׳–י״א
+day 67736 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים ו׳–ז׳
+day 67833 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע י״ז
+day 67930 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים א׳–ה׳
+day 68027 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ט״ו–ט״ז
+day 68124 shemirat_halashon	חלק ב׳, פרק י״ב, קטעים ט׳–י״א
+day 68221 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים י״ז–י״ט
+day 68318 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים ה׳–ז׳
+day 68415 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטע י״ב
+day 68512 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע ט״ו
+day 68609 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים י״ב–ט״ו
+day 68706 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים ה׳–ו׳
+day 68803 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים א׳–ב׳
+day 68900 shemirat_halashon	חלק ב׳, פרק כ״ה, קטעים א׳–ג׳
+day 68997 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ה׳
+day 69094 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ט׳–י״ב
+day 69191 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים א׳–ג׳
+day 69288 shemirat_halashon	חלק א׳, הקדמה, קטעים ה׳–ו׳
+day 69385 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים ג׳–ד׳
+day 69482 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ב–י״ג
+day 69579 shemirat_halashon	חלק ב׳, פרק י״א, קטע י״ג
+day 69676 shemirat_halashon	חלק א׳, הקדמה, קטע ט״ז
+day 69773 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ח׳–ט׳
+day 69870 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ד׳
+day 69967 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע י״ג
+day 70064 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטעים א׳–ד׳
+day 70161 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ב
+day 70258 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ט׳
+day 70355 shemirat_halashon	חלק ב׳, פרק כ״ח, קטעים א׳–ב׳
+day 70452 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטעים ג׳–ד׳
+day 70549 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים כ׳–כ״ג
+day 70646 shemirat_halashon	חלק ב׳, פרק ג׳, קטע ז׳
+day 70743 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים א׳–ה׳
+day 70840 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ה׳
+day 70937 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים כ״ז–כ״ט
+day 71034 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ז׳–ח׳
+day 71131 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים ו׳–ט׳
+day 71228 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ד׳
+day 71325 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטע י״ב
+day 71422 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ה׳–ו׳
+day 71519 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטע ה׳
+day 71616 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים א׳–ג׳
+day 71713 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים ג׳–ד׳
+day 71810 shemirat_halashon	חלק ב׳, פרק כ״א, קטע י״ד
+day 71907 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים ה׳–ו׳
+day 72004 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים י״א–י״ב
+day 72101 shemirat_halashon	חלק ב׳, פרק ב׳, קטע י׳
+day 72198 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ז–כ׳
+day 72295 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ג׳
+day 72392 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים ד׳–ה׳
+day 72489 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים א׳–ג׳
+day 72586 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ט׳–י״ב
+day 72683 shemirat_halashon	חלק א׳, שער התבונה, פרק ו׳, קטעים א׳–ה׳
+day 72780 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ט״ו–ט״ז
+day 72877 shemirat_halashon	חלק ב׳, פרק י״ב, קטעים ט׳–י״א
+day 72974 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטעים א׳–ד׳
+day 73071 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ז׳–ח׳
+day 73168 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטע ה׳
+day 73265 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים א׳–ג׳
+day 73362 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים א׳–ג׳
+day 73459 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע ד׳
+day 73556 shemirat_halashon	חלק ב׳, פרק א׳, קטעים ג׳–ה׳
+day 73653 shemirat_halashon	חלק ב׳, פרק כ״ו, קטעים ו׳–י״א
+day 73750 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטעים א׳–ב׳
+day 73847 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ד׳–ז׳
+day 73944 shemirat_halashon	חלק ב׳, פרק ו׳, קטעים א׳–ג׳
+day 74041 shemirat_halashon	חלק א׳, הקדמה, קטעים א׳–ב׳
+day 74138 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 74235 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ט״ו–י״ז
+day 74332 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 74429 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 74526 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע ה׳
+day 74623 shemirat_halashon	חלק א׳, חתימת הספר, פרק א׳, קטעים א׳–ד׳
+day 74720 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ג׳–ד׳
+day 74817 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטעים א׳–ד׳
+day 74914 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים ד׳–ח׳
+day 75011 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע ו׳
+day 75108 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ה׳
+day 75205 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים י״ב–ט״ו
+day 75302 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים י״ב–ט״ז
+day 75399 shemirat_halashon	חלק ב׳, פרק ג׳, קטעים ג׳–ד׳
+day 75496 shemirat_halashon	חלק ב׳, פרק כ״ט, קטע י״ז
+day 75593 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ג׳
+day 75690 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטע כ״ו
+day 75787 shemirat_halashon	חלק ב׳, פרק י״א, קטעים א׳–ו׳
+day 75884 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים א׳–ה׳
+day 75981 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ד׳
+day 76078 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטע י״ב
+day 76175 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ה׳–ו׳
+day 76272 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט׳, קטע ה׳
+day 76369 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטעים ד׳–ה׳
+day 76466 shemirat_halashon	חלק א׳, חתימת הספר, פרק ה׳, קטעים א׳–ג׳
+day 76563 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים ה׳–י׳
+day 76660 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים א׳–ג׳
+day 76757 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים ה׳–ז׳
+day 76854 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים ה׳–ו׳
+day 76951 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י׳–י״ב
+day 77048 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ז׳–ח׳
+day 77145 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ב–י״ג
+day 77242 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ׳–כ״א
+day 77339 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטע ו׳
+day 77436 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטעים ה׳–ו׳
+day 77533 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים ה׳–ו׳
+day 77630 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים ז׳–ח׳
+day 77727 shemirat_halashon	חלק א׳, שער הזכירה, פרק ה׳, קטעים ה׳–ו׳
+day 77824 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים ג׳–ד׳
+day 77921 shemirat_halashon	חלק א׳, חתימת הספר, פרק ג׳, קטעים א׳–ב׳
+day 78018 shemirat_halashon	חלק ב׳, פרק כ״א, קטע י״ד
+day 78115 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ד, קטעים ג׳–ה׳
+day 78212 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטע י״א
+day 78309 shemirat_halashon	חלק ב׳, פרק ד׳, קטעים א׳–ה׳
+day 78406 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים י״ג–ט״ז
+day 78503 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ד׳–ה׳
+day 78600 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטע כ״ו
+day 78697 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים ח׳–י׳
+day 78794 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ג׳, קטעים א׳–ד׳
+day 78891 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים ו׳–ט׳
+day 78988 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים י׳–י״א
+day 79085 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים א׳–ג׳
+day 79182 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטעים ה׳–ו׳
+day 79279 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים ה׳–ו׳
+day 79376 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים ה׳–ז׳
+day 79473 shemirat_halashon	חלק ב׳, פרק י״ז, קטע ה׳
+day 79570 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים ה׳–ו׳
+day 79667 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטע ו׳
+day 79764 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים י׳–י״א
+day 79861 shemirat_halashon	חלק ב׳, פרק כ״ז, קטעים א׳–ב׳
+day 79958 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטעים ד׳–ו׳
+day 80055 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים א׳–ג׳
+day 80152 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים ד׳–ה׳
+day 80249 shemirat_halashon	חלק א׳, הקדמה, קטע י״ז
+day 80346 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים א׳–ב׳
+day 80443 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים י׳–י״ד
+day 80540 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ד׳
+day 80637 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטעים ה׳–ו׳
+day 80734 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטעים ה׳–ו׳
+day 80831 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים ו׳–ז׳
+day 80928 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים א׳–ב׳
+day 81025 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים א׳–ו׳
+day 81122 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים ז׳–ט׳
+day 81219 shemirat_halashon	חלק ב׳, פרק א׳, קטעים א׳–ב׳
+day 81316 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים י״ד–ט״ז
+day 81413 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטע ג׳
+day 81510 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטע ח׳
+day 81607 shemirat_halashon	חלק ב׳, פרק ו׳, קטעים א׳–ג׳
+day 81704 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ח–כ׳
+day 81801 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ז׳–ח׳
+day 81898 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים י״ב–י״ג
+day 81995 shemirat_halashon	חלק ב׳, פרק י״א, קטעים כ׳–כ״א
+day 82092 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטע ו׳
+day 82189 shemirat_halashon	חלק א׳, שער התבונה, פרק ט׳, קטע ג׳
+day 82286 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטעים א׳–ג׳
+day 82383 shemirat_halashon	חלק ב׳, פרק ט״ו, קטעים א׳–ג׳
+day 82480 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים י״ז–י״ט
+day 82577 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ב, קטעים ה׳–ו׳
+day 82674 shemirat_halashon	חלק א׳, חתימת הספר, פרק ב׳, קטעים א׳–ד׳
+day 82771 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים ה׳–י׳
+day 82868 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים ו׳–ז׳
+day 82965 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטע י׳
+day 83062 shemirat_halashon	חלק ב׳, פרק ג׳, קטע ז׳
+day 83159 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ט׳–י״ב
+day 83256 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטעים ד׳–ה׳
+day 83353 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטע כ״ו
+day 83450 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים ח׳–י׳
+day 83547 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ג׳, קטעים א׳–ד׳
+day 83644 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים א׳–ב׳
+day 83741 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ז׳–ח׳
+day 83838 shemirat_halashon	חלק ב׳, פרק י״ד, קטעים א׳–ד׳
+day 83935 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ח׳–י״א
+day 84032 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים א׳–ג׳
+day 84129 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים ו׳–ח׳
+day 84226 shemirat_halashon	חלק ב׳, פרק כ״ג, קטעים ג׳–ה׳
+day 84323 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ד, קטעים א׳–ב׳
+day 84420 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע י״ג
+day 84517 shemirat_halashon	חלק ב׳, פרק ב׳, קטע ז׳
+day 84614 shemirat_halashon	חלק ב׳, פרק כ״ז, קטעים ו׳–ז׳
+day 84711 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ז, קטעים ד׳–ו׳
+day 84808 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים א׳–ג׳
+day 84905 shemirat_halashon	חלק ב׳, פרק ח׳, קטעים ד׳–ה׳
+day 85002 shemirat_halashon	חלק א׳, הקדמה, קטע י״ז
+day 85099 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ח׳–ט׳
+day 85196 shemirat_halashon	חלק א׳, שער התורה, פרק ח׳, קטע ד׳
+day 85293 shemirat_halashon	חלק ב׳, פרק ט״ז, קטע י״ג
+day 85390 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ט״ז–י״ז
+day 85487 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע ט׳
+day 85584 shemirat_halashon	חלק א׳, חתימת הספר, פרק ב׳, קטע ה׳
+day 85681 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ט׳–י׳
+day 85778 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים א׳–ב׳
+day 85875 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים י״ד–ט״ו
+day 85972 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע י״א
+day 86069 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים א׳–ח׳
+day 86166 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ז׳
+day 86263 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ד׳–ו׳
+day 86360 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים ד׳–ה׳
+day 86457 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים ט״ו–ט״ז
+day 86554 shemirat_halashon	חלק א׳, שער התבונה, פרק ג׳, קטע ג׳
+day 86651 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטע ה׳
+day 86748 shemirat_halashon	חלק ב׳, פרק י״א, קטע י״ג
+day 86845 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטעים א׳–ו׳
+day 86942 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים ג׳–ד׳
+day 87039 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים ה׳–ז׳
+day 87136 shemirat_halashon	חלק ב׳, פרק י״ט, ההערה שבקטע י״א
+day 87233 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים ד׳–ו׳
+day 87330 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטע י״ג
+day 87427 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטעים א׳–ה׳
+day 87524 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים ה׳–ו׳
+day 87621 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים ו׳–ז׳
+day 87718 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים א׳–ג׳
+day 87815 shemirat_halashon	חלק ב׳, פרק ג׳, קטעים ג׳–ד׳
+day 87912 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטעים ד׳–ו׳
+day 88009 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים ה׳–ו׳
+day 88106 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים י׳–י״ד
+day 88203 shemirat_halashon	חלק ב׳, פרק י״ב, קטעים ז׳–ח׳
+day 88300 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים י׳–ט״ז
+day 88397 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ו׳
+day 88494 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים א׳–ה׳
+day 88591 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים י״א–י״ב
+day 88688 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 88785 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ד, קטעים א׳–ג׳
+day 88882 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים ו׳–ח׳
+day 88979 shemirat_halashon	חלק ב׳, פרק כ״ג, קטעים ג׳–ה׳
+day 89076 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ג, קטעים ו׳–ז׳
+day 89173 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע י׳
+day 89270 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים א׳–ד׳
+day 89367 shemirat_halashon	חלק ב׳, פרק כ״ז, קטע ד׳
+day 89464 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ז, קטע ז׳
+day 89561 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטע ט״ו
+day 89658 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים ז׳–ט׳
+day 89755 shemirat_halashon	חלק א׳, הקדמה, קטעים י״ד–ט״ו
+day 89852 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 89949 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע י״ט
+day 90046 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים ה׳–י׳
+day 90143 shemirat_halashon	חלק א׳, שער הזכירה, פרק ז׳, קטעים ח׳–י״א
+day 90240 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע ט׳
+day 90337 shemirat_halashon	חלק א׳, חתימת הספר, פרק ב׳, קטע ה׳
+day 90434 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ט׳–י׳
+day 90531 shemirat_halashon	חלק א׳, שער הזכירה, פרק י׳, קטעים א׳–ב׳
+day 90628 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ז, קטעים י״ד–ט״ו
+day 90725 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע י״א
+day 90822 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים א׳–ח׳
+day 90919 shemirat_halashon	חלק א׳, שער התבונה, פרק ב׳, קטע ג׳
+day 91016 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים כ׳–כ״ה
+day 91113 shemirat_halashon	חלק ב׳, פרק י׳, קטעים א׳–ד׳
+day 91210 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטע ז׳
+day 91307 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 91404 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע ט׳
+day 91501 shemirat_halashon	חלק ב׳, פרק י״ב, קטע י״א
+day 91598 shemirat_halashon	חלק א׳, שער הזכירה, פרק ג׳, קטעים א׳–ו׳
+day 91695 shemirat_halashon	חלק א׳, שער התבונה, פרק י״א, קטעים א׳–ב׳
+day 91792 shemirat_halashon	חלק א׳, שער התורה, פרק י׳, קטעים א׳–ד׳
+day 91889 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים י״א–י״ב
+day 91986 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״ב, קטעים א׳–ג׳
+day 92083 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטעים ח׳–ט׳
+day 92180 shemirat_halashon	חלק ב׳, פרק ב׳, קטע ז׳
+day 92277 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים י״ג–י״ד
+day 92374 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטע ד׳
+day 92471 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ט״ז–י״ט
+day 92568 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים ה׳–ו׳
+day 92665 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע ז׳
+day 92762 shemirat_halashon	חלק א׳, שער התבונה, פרק ה׳, קטעים א׳–ד׳
+day 92859 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים ו׳–ט׳
+day 92956 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ו׳
+day 93053 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים ז׳–ט׳
+day 93150 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ו׳
+day 93247 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים א׳–ה׳
+day 93344 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים י״א–י״ב
+day 93441 shemirat_halashon	חלק א׳, שער הזכירה, פרק ו׳, קטע י׳
+day 93538 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטע י׳
+day 93635 shemirat_halashon	חלק א׳, חתימת הספר, פרק ד׳, קטעים א׳–ג׳
+day 93732 shemirat_halashon	חלק ב׳, פרק כ״ב, קטעים ה׳–ו׳
+day 93829 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים ח׳–י״א
+day 93926 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים כ״ד–כ״ז
+day 94023 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים ד׳–ה׳
+day 94120 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ג׳, קטעים א׳–ד׳
+day 94217 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטעים ה׳–ו׳
+day 94314 shemirat_halashon	חלק א׳, שער התורה, פרק ה׳, קטעים ו׳–ח׳
+day 94411 shemirat_halashon	חלק ב׳, פרק י״א, קטעים ט׳–י׳
+day 94508 shemirat_halashon	חלק א׳, הקדמה, קטעים ז׳–י״ג
+day 94605 shemirat_halashon	חלק א׳, שער התבונה, פרק ח׳, קטעים ד׳–ה׳
+day 94702 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטע י״ט
+day 94799 shemirat_halashon	חלק ב׳, פרק ט״ז, קטעים ה׳–י׳
+day 94896 shemirat_halashon	חלק א׳, שער הזכירה, פרק ח׳, קטעים ז׳–ט׳
+day 94993 shemirat_halashon	חלק א׳, שער התבונה, פרק ט״ו, קטע ו׳
+day 95090 shemirat_halashon	חלק א׳, חתימת הספר, פרק ו׳, קטעים י׳–י״א
+day 95187 shemirat_halashon	חלק ב׳, פרק כ״ז, קטעים א׳–ב׳
+day 95284 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים ח׳–י׳
+day 95381 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטע י׳
+day 95478 shemirat_halashon	חלק ב׳, פרק ב׳, קטע י״א
+day 95575 shemirat_halashon	חלק ב׳, פרק כ״ט, קטעים ט׳–י״ג
+day 95672 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטע ד׳
+day 95769 shemirat_halashon	חלק א׳, שער התורה, פרק ד׳, קטעים י״ב–ט״ז
+day 95866 shemirat_halashon	חלק ב׳, פרק ט׳, קטעים ו׳–ז׳
+day 95963 shemirat_halashon	חלק א׳, שער הזכירה, פרק א׳, קטעים א׳–ד׳
+day 96060 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטע י״ב
+day 96157 shemirat_halashon	חלק א׳, שער התורה, פרק ז׳, קטעים ה׳–ו׳
+day 96254 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ח׳
+day 96351 shemirat_halashon	חלק א׳, שער הזכירה, פרק ב׳, קטעים י׳–י״ב
+day 96448 shemirat_halashon	חלק א׳, שער התבונה, פרק י׳, קטע ה׳
+day 96545 shemirat_halashon	חלק א׳, שער התורה, פרק ט׳, קטעים י״ג–י״ד
+day 96642 shemirat_halashon	חלק ב׳, פרק י״ט, קטעים ז׳–ח׳
+day 96739 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטע י״א
+day 96836 shemirat_halashon	חלק א׳, שער התורה, פרק א׳, קטע ד׳
+day 96933 shemirat_halashon	חלק ב׳, פרק ב׳, קטעים א׳–ד׳
+day 97030 shemirat_halashon	חלק ב׳, פרק ל׳, קטעים ו׳–ט׳
+day 97127 shemirat_halashon	חלק א׳, שער התבונה, פרק א׳, קטע ג׳
+day 97224 shemirat_halashon	חלק א׳, שער התורה, פרק ג׳, קטעים ט״ז–י״ט
+day 97321 shemirat_halashon	חלק ב׳, פרק ז׳, קטעים ה׳–ו׳
+day 97418 shemirat_halashon	חלק ב׳, חתימת הספר, פרק א׳, קטע ז׳
+day 97515 shemirat_halashon	חלק א׳, שער התבונה, פרק ד׳, קטעים ה׳–ו׳
+day 97612 shemirat_halashon	חלק א׳, שער התורה, פרק ו׳, קטעים א׳–ג׳
+day 97709 shemirat_halashon	חלק ב׳, פרק י״ב, קטע ד׳
+day 97806 shemirat_halashon	חלק א׳, שער הזכירה, פרק ד׳, קטעים י״ז–י״ט
+day 97903 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ג, קטעים א׳–ב׳
+day 98000 shemirat_halashon	חלק א׳, חתימת הספר, פרק ב׳, קטע ה׳
+day 98097 shemirat_halashon	חלק ב׳, פרק כ״א, קטעים י״א–י״ג
+day 98194 shemirat_halashon	חלק א׳, שער הזכירה, פרק י״א, קטעים י״ב–ט״ו
+day 98291 shemirat_halashon	חלק א׳, שער התבונה, פרק י״ז, קטעים ז׳–ט׳
+day 98388 shemirat_halashon	חלק א׳, חתימת הספר, פרק ז׳, קטע י׳
+day 98485 shemirat_halashon	חלק ב׳, פרק כ״ד, קטעים א׳–ג׳
+day 98582 shemirat_halashon	חלק א׳, שער הזכירה, פרק ט״ו, קטעים ד׳–ז׳
+day 98679 shemirat_halashon	חלק א׳, שער התורה, פרק ב׳, קטעים כ״ד–כ״ז
+day 98776 shemirat_halashon	חלק ב׳, פרק ה׳, קטעים ד׳–ה׳
+day 98873 shemirat_halashon	חלק ב׳, חתימת הספר, פרק ג׳, קטעים א׳–ד׳
+day 98970 shemirat_halashon	חלק א׳, שער התבונה, פרק ז׳, קטעים א׳–ב׳

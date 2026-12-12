@@ -23,6 +23,7 @@ public class LearningSheetTest extends AppDriver {
         launch(); // the test clock stands on 15 December 2026, 5 Tevet 5787
         openCard();
         assertTrue(dump(), hasExact("דף יומי בבלי: ערכין כ״ח"));
+        assertTrue(dump(), hasExact("חפץ חיים: הלכות רכילות כלל ב׳ סעיפים א׳–ב׳"));
         assertTrue(dump(), has("טבת"));
         for (DailyLearning.Cycle c : DailyLearning.Cycle.values()) assertTrue("every cycle is on to start with: " + c.label, has(c.label + ": "));
     }
