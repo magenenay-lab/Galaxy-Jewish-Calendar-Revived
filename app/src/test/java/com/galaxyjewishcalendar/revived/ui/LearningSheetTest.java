@@ -59,7 +59,7 @@ public class LearningSheetTest extends AppDriver {
         back();
         openCard();
         assertFalse(dump(), has("דף יומי בבלי: "));
-        assertTrue("the only cycle is off", has("לא נבחרו מסלולי לימוד"));
+        assertTrue(dump(), has("ירושלמי יומי (וילנא): "));
     }
 
     @Test public void withNothingChosenTheCardSaysSoAndLeadsToTheSettings() {

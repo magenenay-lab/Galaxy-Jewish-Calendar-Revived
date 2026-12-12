@@ -1,10 +1,12 @@
 package com.galaxyjewishcalendar.revived.calendar;
 
+import com.kosherjava.zmanim.hebrewcalendar.JewishDate;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
+import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.EnumMap;
@@ -19,12 +21,16 @@ import java.util.Map;
  * <ul>
  *   <li>{@code cycle}: the schedule repeats every {@code length} days from {@code start} (an epoch day), so line
  *       (day − start) mod length is the day's portion. Nothing before the start.</li>
+ *   <li>{@code vilna}: Yerushalmi Yomi in the Vilna edition, one daf a day except Yom Kippur and Tisha B'Av (no daf
+ *       those days); line n is the n-th daf of the cycle.</li>
  * </ul>
  */
 public final class DailyLearning {
     /** The study cycles, in the order the card lists them. The id names the table file and the saved setting. */
     public enum Cycle {
-        BAVLI("bavli", "דף יומי בבלי");
+        BAVLI("bavli", "דף יומי בבלי"),
+        YERUSHALMI("yerushalmi", "ירושלמי יומי (וילנא)"),
+        YERUSHALMI_OZ("yerushalmi_oz", "ירושלמי יומי (עוז והדר)");
 
         public final String id, label;
 
@@ -49,7 +55,7 @@ public final class DailyLearning {
 
     public DailyLearning(Source source) { this.source = source; }
 
-    /** The day's portion in that cycle, or null when the cycle has none that day (a date before it began). */
+    /** The day's portion in that cycle, or null when the cycle has none that day (Yom Kippur, or before it began). */
     public String of(Cycle c, LocalDate day) {
         Table t = table(c);
         return t == null ? null : t.of(day);
@@ -99,6 +105,7 @@ public final class DailyLearning {
             String[] all = lines.toArray(new String[0]);
             switch (kind) {
                 case "cycle": return new CycleTable(start, all);
+                case "vilna": return new VilnaTable(start, all);
                 default: throw new IOException("unknown kind " + kind);
             }
         }
@@ -119,6 +126,41 @@ public final class DailyLearning {
             long d = day.toEpochDay();
             if (d < start || lines.length == 0) return null;
             return lines[(int) ((d - start) % lines.length)];
+        }
+    }
+
+    /** Yerushalmi Yomi (Vilna): every day but Yom Kippur and Tisha B'Av (the fast's day, Sunday when the 9th is Shabbat). */
+    private static final class VilnaTable extends Table {
+        final long start;
+        final String[] dapim;
+
+        VilnaTable(long start, String[] dapim) { this.start = start; this.dapim = dapim; }
+
+        @Override String of(LocalDate day) {
+            long d = day.toEpochDay();
+            if (d < start || dapim.length == 0) return null;
+            JewishDate h = new JewishDate(day);
+            if (skipped(h, day)) return null;
+            long read = (d - start) - (skippedBefore(d) - skippedBefore(start)); // dapim learned before this day
+            return dapim[(int) (read % dapim.length)];
+        }
+
+        static boolean skipped(JewishDate h, LocalDate day) {
+            int m = h.getJewishMonth(), dd = h.getJewishDayOfMonth();
+            DayOfWeek w = day.getDayOfWeek();
+            if (m == JewishDate.TISHREI && dd == 10) return true;
+            return m == JewishDate.AV && ((dd == 9 && w != DayOfWeek.SATURDAY) || (dd == 10 && w == DayOfWeek.SUNDAY));
+        }
+
+        /** How many days without a daf came before this day, counted from a fixed point long ago (two in each Hebrew year). */
+        static long skippedBefore(long epochDay) {
+            int y = new JewishDate(LocalDate.ofEpochDay(epochDay)).getJewishYear();
+            long n = 2L * y;
+            if (new JewishDate(y, JewishDate.TISHREI, 10).getLocalDate().toEpochDay() < epochDay) n++;
+            LocalDate av9 = new JewishDate(y, JewishDate.AV, 9).getLocalDate();
+            if (av9.getDayOfWeek() == DayOfWeek.SATURDAY) av9 = av9.plusDays(1);
+            if (av9.toEpochDay() < epochDay) n++;
+            return n;
         }
     }
 }

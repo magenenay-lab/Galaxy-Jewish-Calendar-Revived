@@ -82,6 +82,20 @@ public class DailyLearningTest {
     @Test public void oneDayInWords() {
         LocalDate d = LocalDate.of(2026, 12, 11);
         assertEquals("ערכין כ״ד", LEARNING.of(Cycle.BAVLI, d));
+        assertEquals("סנהדרין נ״ג", LEARNING.of(Cycle.YERUSHALMI, d));
+        assertEquals("כתובות ל״ז", LEARNING.of(Cycle.YERUSHALMI_OZ, d));
+    }
+
+    @Test public void noYerushalmiOnYomKippurAndTishaBav() {
+        assertNull(LEARNING.of(Cycle.YERUSHALMI, LocalDate.of(2027, 10, 11))); // 10 Tishrei 5788
+        assertNull(LEARNING.of(Cycle.YERUSHALMI, LocalDate.of(2027, 8, 12)));  // 9 Av 5787, a Thursday
+        assertNull(LEARNING.of(Cycle.YERUSHALMI, LocalDate.of(2029, 7, 22)));  // 10 Av 5789: the 9th is Shabbat, the fast moves to Sunday
+        assertNotNull(LEARNING.of(Cycle.YERUSHALMI, LocalDate.of(2029, 7, 21))); // that Shabbat itself has a daf
+        assertNotNull(LEARNING.of(Cycle.BAVLI, LocalDate.of(2027, 10, 11)));   // the Bavli has no such gap
+    }
+
+    @Test public void nothingBeforeACycleBegan() {
+        assertNull(LEARNING.of(Cycle.YERUSHALMI_OZ, LocalDate.of(2022, 1, 1)));
     }
 
     @Test public void aCycleKeepsGoingAsFarAsTheCalendarDoes() {

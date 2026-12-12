@@ -9,6 +9,7 @@
 //
 // Kinds of table:
 //   cycle    the schedule repeats every N days from a start date: line i is the reading of day start + i (mod N)
+//   vilna    Yerushalmi Yomi (Vilna): one daf a day, no daf on Yom Kippur and Tisha B'Av; line i is the i-th daf
 import { HDate, Locale, gematriya } from '@hebcal/core';
 import { greg2abs } from '@hebcal/hdate';
 import * as L from '@hebcal/learning';
@@ -38,6 +39,8 @@ const daf = r => `${he(r.name)} ${g(r.blatt)}`;
 /** id: file name and the key the app stores; label: what the app shows; fn: hebcal reading to Hebrew, or null for "none today". */
 const SCHEDULES = [
     { id: 'bavli', kind: 'cycle', start: greg2abs(new Date(1975, 5, 24)), fn: h => daf(new L.DafYomi(h)) },
+    { id: 'yerushalmi', kind: 'vilna', start: L.vilna.startAbs, fn: h => { const r = L.yerushalmiYomi(h, L.vilna); return r ? daf(r) : null; } },
+    { id: 'yerushalmi_oz', kind: 'cycle', start: L.schottenstein.startAbs, fn: h => daf(L.yerushalmiYomi(h, L.schottenstein)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it
@@ -73,9 +76,17 @@ function writeCycle(s) {
     return [...header(s, [`kind cycle`, `start ${s.start - EPOCH}`, `length ${n}`]), ...lines];
 }
 
+function writeVilna(s) {
+    const cfg = L.vilna;
+    const dapim = [];
+    for (const [name, count] of cfg.shas) for (let i = 1; i <= count; i++) dapim.push(daf({ name, blatt: i }));
+    return [...header(s, [`kind vilna`, `start ${cfg.startAbs - EPOCH}`, `length ${dapim.length}`]), ...dapim];
+}
+
 /** How each kind of table is written. */
 const WRITE = {
     cycle: writeCycle,
+    vilna: writeVilna,
 };
 
 fs.mkdirSync(OUT, { recursive: true });

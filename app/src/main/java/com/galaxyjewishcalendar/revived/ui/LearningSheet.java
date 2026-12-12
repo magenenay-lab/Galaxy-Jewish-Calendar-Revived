@@ -116,9 +116,10 @@ public final class LearningSheet {
         if (before != null) Motion.crossSlide(b, before, dir);
     }
 
-    /** A day without a portion: a date before the cycle began. */
+    /** A day without a portion: Yom Kippur and Tisha B'Av in the Yerushalmi, or a date before the cycle began. */
     private String none(DailyLearning.Cycle c) {
-        return "אין לימוד בתאריך זה";
+        return c == DailyLearning.Cycle.YERUSHALMI && learning.of(c, day.plusDays(1)) != null && learning.of(c, day.minusDays(1)) != null
+                ? "אין דף היום" : "אין לימוד בתאריך זה";
     }
 
     private void step(int d) {
