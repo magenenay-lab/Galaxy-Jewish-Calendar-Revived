@@ -25,6 +25,7 @@ import java.util.Map;
  *   <li>{@code vilna}: Yerushalmi Yomi in the Vilna edition, one daf a day except Yom Kippur and Tisha B'Av (no daf
  *       those days); line n is the n-th daf of the cycle.</li>
  *   <li>{@code hebrew}: the portion depends only on the Hebrew date; the key is the year's length, the month and the day.</li>
+ *   <li>{@code tanya}: like hebrew, but the key is whether the cycle's year is a leap year (the cycle starts on 19 Kislev).</li>
  * </ul>
  */
 public final class DailyLearning {
@@ -41,7 +42,8 @@ public final class DailyLearning {
         RAMBAM3("rambam3", "רמב״ם, שלושה פרקים ליום"),
         SEFER_HAMITZVOT("sefer_hamitzvot", "ספר המצוות"),
         CHOFETZ_CHAIM("chofetz_chaim", "חפץ חיים"),
-        SHEMIRAT_HALASHON("shemirat_halashon", "שמירת הלשון");
+        SHEMIRAT_HALASHON("shemirat_halashon", "שמירת הלשון"),
+        TANYA("tanya", "תניא יומי");
 
         public final String id, label;
 
@@ -111,7 +113,7 @@ public final class DailyLearning {
                 if (kind == null) { kind = after(s, "kind "); continue; }
                 if (s.startsWith("start ")) { start = Long.parseLong(after(s, "start ")); continue; }
                 if (s.startsWith("length ")) continue; // the number of lines says it
-                if (kind.equals("hebrew")) {
+                if (kind.equals("hebrew") || kind.equals("tanya")) {
                     int tab = s.indexOf('\t');
                     String[] k = s.substring(0, tab).split(" ");
                     keyed.put(key(Integer.parseInt(k[0]), Integer.parseInt(k[1]), Integer.parseInt(k[2])), s.substring(tab + 1));
@@ -124,7 +126,8 @@ public final class DailyLearning {
             switch (kind) {
                 case "cycle": return new CycleTable(start, all);
                 case "vilna": return new VilnaTable(start, all);
-                case "hebrew": return new HebrewTable(keyed);
+                case "hebrew": return new HebrewTable(keyed, false);
+                case "tanya": return new HebrewTable(keyed, true);
                 default: throw new IOException("unknown kind " + kind);
             }
         }
@@ -188,13 +191,21 @@ public final class DailyLearning {
     /** A portion fixed to the Hebrew date. */
     private static final class HebrewTable extends Table {
         final Map<Integer, String> byKey;
+        final boolean tanya;
 
-        HebrewTable(Map<Integer, String> byKey) { this.byKey = byKey; }
+        HebrewTable(Map<Integer, String> byKey, boolean tanya) { this.byKey = byKey; this.tanya = tanya; }
 
         @Override String of(LocalDate day) {
             JewishDate h = new JewishDate(day);
             int m = h.getJewishMonth(), dd = h.getJewishDayOfMonth(), y = h.getJewishYear();
-            String s = byKey.get(key(JewishDate.getDaysInJewishYear(y), m, dd));
+            int first;
+            if (tanya) { // the cycle runs from 19 Kislev; its year decides the division
+                boolean before = m == JewishDate.TISHREI || m == JewishDate.CHESHVAN || (m == JewishDate.KISLEV && dd < 19);
+                first = JewishDate.isJewishLeapYear(before ? y - 1 : y) ? 1 : 0;
+            } else {
+                first = JewishDate.getDaysInJewishYear(y);
+            }
+            String s = byKey.get(key(first, m, dd));
             return s == null || s.isEmpty() ? null : s;
         }
     }

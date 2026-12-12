@@ -93,6 +93,7 @@ public class DailyLearningTest {
         assertEquals("מצוות עשה רמ״ח", LEARNING.of(Cycle.SEFER_HAMITZVOT, d));
         assertEquals("הלכות רכילות כלל א׳ סעיפים ד׳–ה׳", LEARNING.of(Cycle.CHOFETZ_CHAIM, d));
         assertEquals("חלק א׳, שער התבונה, פרק ג׳, קטעים א׳–ב׳", LEARNING.of(Cycle.SHEMIRAT_HALASHON, d));
+        assertEquals("לקוטי אמרים פרק ד׳", LEARNING.of(Cycle.TANYA, d));
     }
 
     @Test public void noYerushalmiOnYomKippurAndTishaBav() {

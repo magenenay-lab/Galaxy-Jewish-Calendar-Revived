@@ -11,6 +11,7 @@
 //   cycle    the schedule repeats every N days from a start date: line i is the reading of day start + i (mod N)
 //   vilna    Yerushalmi Yomi (Vilna): one daf a day, no daf on Yom Kippur and Tisha B'Av; line i is the i-th daf
 //   hebrew   the reading depends only on the Hebrew date: the key is year length, month and day ("355 7 1")
+//   tanya    like hebrew, keyed by whether the cycle's year (from 19 Kislev) is a leap year: "1 7 1"
 import { HDate, Locale, gematriya } from '@hebcal/core';
 import { greg2abs } from '@hebcal/hdate';
 import * as L from '@hebcal/learning';
@@ -116,6 +117,25 @@ function ccRange(b, e) {
     return range(b, e);
 }
 
+const TANYA_BOOK = {
+    'Likkutei Amarim': ['לקוטי אמרים', 'פרק'],
+    'Shaar HaYichud VehaEmunah': ['שער היחוד והאמונה', 'פרק'],
+    'Iggeret HaTeshuvah': ['אגרת התשובה', 'פרק'],
+    'Iggeret HaKodesh': ['אגרת הקודש', 'סימן'],
+    'Kuntres Acharon': ['קונטרס אחרון', 'סימן'],
+};
+const TANYA_SECTION = { 'Title Page': 'שער הספר', Approbation: 'הסכמות', "Compiler's Foreword": 'הקדמת המלקט', 'Chinukh Katan': 'חינוך קטן' };
+function tanya(r) {
+    const [book, unit] = TANYA_BOOK[r.book] ?? [];
+    if (!book) throw new Error(`unknown Tanya book ${JSON.stringify(r)}`);
+    if (r.section) {
+        const s = TANYA_SECTION[r.section];
+        if (!s) throw new Error(`unknown Tanya section ${JSON.stringify(r)}`);
+        return `${book}, ${s}`;
+    }
+    return `${book} ${unit} ${g(r.chap ?? r.verse)}`;
+}
+
 const SHM_TEXT = {
     'Maimonides’ Introduction to Sefer Hamitzvot': 'הקדמת הרמב״ם לספר המצוות',
     'Principle 1-3': 'שורשים א׳–ג׳',
@@ -196,6 +216,7 @@ const SCHEDULES = [
     { id: 'sefer_hamitzvot', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.seferHaMitzvot), fn: h => seferHaMitzvot(L.seferHaMitzvot(h)) },
     { id: 'chofetz_chaim', kind: 'hebrew', fn: h => chofetzChaim(L.chofetzChaim(h)) },
     { id: 'shemirat_halashon', kind: 'hebrew', fn: h => shemiratHaLashon(L.shemiratHaLashon(h)) },
+    { id: 'tanya', kind: 'tanya', fn: h => tanya(L.tanyaYomi(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it
@@ -259,12 +280,18 @@ function writeHebrew(s, keyOf) {
 }
 
 const yearKey = h => `${HDate.daysInYear(h.getFullYear())} ${h.getMonth()} ${h.getDate()}`;
+const tanyaKey = h => {
+    const m = h.getMonth(), y = h.getFullYear();
+    const cycleYear = m === 7 || m === 8 || (m === 9 && h.getDate() < 19) ? y - 1 : y;
+    return `${HDate.isLeapYear(cycleYear) ? 1 : 0} ${m} ${h.getDate()}`;
+};
 
 /** How each kind of table is written. */
 const WRITE = {
     cycle: writeCycle,
     vilna: writeVilna,
     hebrew: s => writeHebrew(s, yearKey),
+    tanya: s => writeHebrew(s, tanyaKey),
 };
 
 fs.mkdirSync(OUT, { recursive: true });
