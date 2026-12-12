@@ -27,7 +27,7 @@ Inspired by the Jewish calendar of the old Galaxy devices.
 - Times of day (Or HaChaim) for any day, calculated for your place and elevation; the card says which method it follows. Candle lighting is 18 minutes before sunset by default, or your own number.
 - Events: one-time, daily, weekly, monthly and yearly (Gregorian or Hebrew), with reminders and undo for delete. A Hebrew day 30 falls on the 29th in a 29-day month, and an Adar I or II yearly event falls in Adar in a plain year.
 - Time-of-day reminders: before, at or after any time of day, or candle lighting; once or on chosen days; silent on Shabbat and holidays by default.
-- Daily learning for any date, offline: Daf Yomi (Bavli), Yerushalmi Yomi (Vilna and Oz VeHadar), Dirshu Amud Yomi, Mishna Yomit, Perek Yomi, Nach Yomi, Rambam (one and three chapters), Sefer HaMitzvot, Chofetz Chaim, Shemirat HaLashon, Tanya Yomi and Tehillim by the day of the month. Opened from the ⋮ menu; the cycles to show are chosen in the settings.
+- Daily learning for any date, offline: Daf Yomi (Bavli), Yerushalmi Yomi (Vilna and Oz VeHadar), Dirshu Amud Yomi, Mishna Yomit, Perek Yomi, Nach Yomi, Rambam (one and three chapters), Sefer HaMitzvot, Chofetz Chaim, Shemirat HaLashon, Tanya Yomi, Tehillim by the day of the month and Arukh HaShulchan Yomi. Opened from the ⋮ menu; the cycles to show are chosen in the settings.
 - Go to any date; export and import events as `.ics` (Hebrew repeats are exported as dated events, because other calendars have no Hebrew repeat).
 - Dark theme, large high-contrast targets, TalkBack labels, follows the system font size and "remove animations".
 

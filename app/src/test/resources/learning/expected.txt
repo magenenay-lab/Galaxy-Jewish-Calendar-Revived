@@ -13258,3 +13258,950 @@ day 98679 tehillim	תהילים ס׳–ס״ה
 day 98776 tehillim	תהילים צ״ז–ק״ג
 day 98873 tehillim	תהילים קל״ה–קל״ט
 day 98970 tehillim	תהילים ל״ה–ל״ח
+sha256 arukh_hashulchan fa2f2bd1d651ebf543370dc0742a3af7551ca74e8229a8033f0de1a4893e17f2
+day 7305 arukh_hashulchan	
+day 7402 arukh_hashulchan	
+day 7499 arukh_hashulchan	
+day 7596 arukh_hashulchan	
+day 7693 arukh_hashulchan	
+day 7790 arukh_hashulchan	
+day 7887 arukh_hashulchan	
+day 7984 arukh_hashulchan	
+day 8081 arukh_hashulchan	
+day 8178 arukh_hashulchan	
+day 8275 arukh_hashulchan	
+day 8372 arukh_hashulchan	
+day 8469 arukh_hashulchan	
+day 8566 arukh_hashulchan	
+day 8663 arukh_hashulchan	
+day 8760 arukh_hashulchan	
+day 8857 arukh_hashulchan	
+day 8954 arukh_hashulchan	
+day 9051 arukh_hashulchan	
+day 9148 arukh_hashulchan	
+day 9245 arukh_hashulchan	
+day 9342 arukh_hashulchan	
+day 9439 arukh_hashulchan	
+day 9536 arukh_hashulchan	
+day 9633 arukh_hashulchan	
+day 9730 arukh_hashulchan	
+day 9827 arukh_hashulchan	
+day 9924 arukh_hashulchan	
+day 10021 arukh_hashulchan	
+day 10118 arukh_hashulchan	
+day 10215 arukh_hashulchan	
+day 10312 arukh_hashulchan	
+day 10409 arukh_hashulchan	
+day 10506 arukh_hashulchan	
+day 10603 arukh_hashulchan	
+day 10700 arukh_hashulchan	
+day 10797 arukh_hashulchan	
+day 10894 arukh_hashulchan	
+day 10991 arukh_hashulchan	
+day 11088 arukh_hashulchan	
+day 11185 arukh_hashulchan	
+day 11282 arukh_hashulchan	
+day 11379 arukh_hashulchan	
+day 11476 arukh_hashulchan	
+day 11573 arukh_hashulchan	
+day 11670 arukh_hashulchan	
+day 11767 arukh_hashulchan	
+day 11864 arukh_hashulchan	
+day 11961 arukh_hashulchan	
+day 12058 arukh_hashulchan	
+day 12155 arukh_hashulchan	
+day 12252 arukh_hashulchan	
+day 12349 arukh_hashulchan	
+day 12446 arukh_hashulchan	
+day 12543 arukh_hashulchan	
+day 12640 arukh_hashulchan	
+day 12737 arukh_hashulchan	
+day 12834 arukh_hashulchan	
+day 12931 arukh_hashulchan	
+day 13028 arukh_hashulchan	
+day 13125 arukh_hashulchan	
+day 13222 arukh_hashulchan	
+day 13319 arukh_hashulchan	
+day 13416 arukh_hashulchan	
+day 13513 arukh_hashulchan	
+day 13610 arukh_hashulchan	
+day 13707 arukh_hashulchan	
+day 13804 arukh_hashulchan	
+day 13901 arukh_hashulchan	
+day 13998 arukh_hashulchan	
+day 14095 arukh_hashulchan	
+day 14192 arukh_hashulchan	
+day 14289 arukh_hashulchan	
+day 14386 arukh_hashulchan	
+day 14483 arukh_hashulchan	
+day 14580 arukh_hashulchan	
+day 14677 arukh_hashulchan	
+day 14774 arukh_hashulchan	
+day 14871 arukh_hashulchan	
+day 14968 arukh_hashulchan	
+day 15065 arukh_hashulchan	
+day 15162 arukh_hashulchan	
+day 15259 arukh_hashulchan	
+day 15356 arukh_hashulchan	
+day 15453 arukh_hashulchan	
+day 15550 arukh_hashulchan	
+day 15647 arukh_hashulchan	
+day 15744 arukh_hashulchan	
+day 15841 arukh_hashulchan	
+day 15938 arukh_hashulchan	
+day 16035 arukh_hashulchan	
+day 16132 arukh_hashulchan	
+day 16229 arukh_hashulchan	
+day 16326 arukh_hashulchan	
+day 16423 arukh_hashulchan	
+day 16520 arukh_hashulchan	
+day 16617 arukh_hashulchan	
+day 16714 arukh_hashulchan	
+day 16811 arukh_hashulchan	
+day 16908 arukh_hashulchan	
+day 17005 arukh_hashulchan	
+day 17102 arukh_hashulchan	
+day 17199 arukh_hashulchan	
+day 17296 arukh_hashulchan	
+day 17393 arukh_hashulchan	
+day 17490 arukh_hashulchan	
+day 17587 arukh_hashulchan	
+day 17684 arukh_hashulchan	
+day 17781 arukh_hashulchan	
+day 17878 arukh_hashulchan	
+day 17975 arukh_hashulchan	
+day 18072 arukh_hashulchan	
+day 18169 arukh_hashulchan	
+day 18266 arukh_hashulchan	
+day 18363 arukh_hashulchan	
+day 18460 arukh_hashulchan	אורח חיים סימן ל״ב סעיפים י״ג–כ׳
+day 18557 arukh_hashulchan	אורח חיים סימן ק״ו סעיף י״ב עד סימן ק״ז סעיף ז׳
+day 18654 arukh_hashulchan	אורח חיים סימן קס״ח סעיפים כ״ו–ל״ד
+day 18751 arukh_hashulchan	אורח חיים סימן רמ״ב סעיפים ל״ה–מ״א
+day 18848 arukh_hashulchan	אורח חיים סימן רצ״ח סעיף ט״ז עד סימן רצ״ט סעיף ו׳
+day 18945 arukh_hashulchan	אורח חיים סימן שכ״א סעיפים כ״ג–ל״א
+day 19042 arukh_hashulchan	אורח חיים סימן שס״ז סעיף ז׳ עד סימן שס״ח סעיף ד׳
+day 19139 arukh_hashulchan	אורח חיים סימן תנ״א סעיפים ב׳–ט׳
+day 19236 arukh_hashulchan	אורח חיים סימן תקי״ח סעיף י״ז עד סימן תק״כ סעיף א׳
+day 19333 arukh_hashulchan	אורח חיים סימן תרכ״ג סעיף ה׳ עד סימן תרכ״ד סעיף ד׳
+day 19430 arukh_hashulchan	יורה דעה סימן פ״ג סעיפים ל״ז–מ״ד
+day 19527 arukh_hashulchan	יורה דעה סימן ק״ה סעיפים כ״א–כ״ז
+day 19624 arukh_hashulchan	יורה דעה סימן קפ״ג סעיפים ל״ו–מ״ג
+day 19721 arukh_hashulchan	יורה דעה סימן קצ״ח סעיפים ע״ט–פ״ו
+day 19818 arukh_hashulchan	יורה דעה סימן רס״א סעיף ו׳ עד סימן רס״ב סעיף ו׳
+day 19915 arukh_hashulchan	יורה דעה סימן רצ״ב סעיפים ג׳–י״א
+day 20012 arukh_hashulchan	יורה דעה סימן של״ד סעיפים ט״ו–כ״א
+day 20109 arukh_hashulchan	חושן משפט סימן רס״ד סעיף י״ז עד סימן רס״ה סעיף ב׳
+day 20206 arukh_hashulchan	אורח חיים סימן מ״ז סעיפים ד׳–י״א
+day 20303 arukh_hashulchan	אורח חיים סימן קכ״ח סעיפים ל״ג–מ׳
+day 20400 arukh_hashulchan	אורח חיים סימן קפ״ח סעיפים א׳–ו׳
+day 20497 arukh_hashulchan	אורח חיים סימן רנ״ד סעיפים א׳–ח׳
+day 20594 arukh_hashulchan	אורח חיים סימן ש״ד סעיף ו׳ עד סימן ש״ה סעיף ד׳
+day 20691 arukh_hashulchan	אורח חיים סימן של״ד סעיפים ד׳–י״ב
+day 20788 arukh_hashulchan	אורח חיים סימן שצ״א סעיף א׳ עד סימן שצ״ב סעיף ב׳
+day 20885 arukh_hashulchan	אורח חיים סימן תס״ז סעיפים ח׳–ט״ו
+day 20982 arukh_hashulchan	אורח חיים סימן תקמ״ח סעיף ט׳ עד סימן תקמ״ט סעיף ג׳
+day 21079 arukh_hashulchan	אורח חיים סימן תרל״ט סעיף כ״ו עד סימן תר״מ סעיף ד׳
+day 21176 arukh_hashulchan	יורה דעה סימן פ״ז סעיפים כ״ח–ל״ד
+day 21273 arukh_hashulchan	יורה דעה סימן ק״י סעיפים ע״א–ע״ו
+day 21370 arukh_hashulchan	יורה דעה סימן קפ״ז סעיפים ע״ו–פ״ב
+day 21467 arukh_hashulchan	יורה דעה סימן ר״א סעיפים קע״ב–קע״ט
+day 21564 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ס״ב–ע׳
+day 21661 arukh_hashulchan	יורה דעה סימן רצ״ז סעיפים כ״ה–ל״ג
+day 21758 arukh_hashulchan	יורה דעה סימן שס״ד סעיפים ג׳–ט׳
+day 21855 arukh_hashulchan	אורח חיים סימן ג׳ סעיפים ו׳–י״ג
+day 21952 arukh_hashulchan	אורח חיים סימן ס״ו סעיפים ד׳–ט׳
+day 22049 arukh_hashulchan	אורח חיים סימן קמ״ז סעיפים ז׳–י״ד
+day 22146 arukh_hashulchan	אורח חיים סימן ר״ו סעיף י״ב עד סימן ר״ז סעיף ד׳
+day 22243 arukh_hashulchan	אורח חיים סימן ר״ע סעיף ב׳ עד סימן רע״א סעיף ה׳
+day 22340 arukh_hashulchan	אורח חיים סימן שי״א סעיפים ט׳–י״ד
+day 22437 arukh_hashulchan	אורח חיים סימן שמ״ה סעיפים ל״ח–מ״ד
+day 22534 arukh_hashulchan	אורח חיים סימן תכ״ו סעיף י״ג עד סימן תכ״ח סעיף ו׳
+day 22631 arukh_hashulchan	אורח חיים סימן תצ״ד סעיף ז׳ עד סימן תצ״ה סעיף ט׳
+day 22728 arukh_hashulchan	אורח חיים סימן תקע״ה סעיף י״ד עד סימן תקע״ו סעיף ז׳
+day 22825 arukh_hashulchan	אורח חיים סימן תרנ״ט סעיף ב׳ עד סימן תרס״ג סעיף ב׳
+day 22922 arukh_hashulchan	יורה דעה סימן צ״ד סעיפים כ״ד–כ״ט
+day 23019 arukh_hashulchan	יורה דעה סימן קט״ו סעיפים י״ט–כ״ה
+day 23116 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים נ״ג–ס״ב
+day 23213 arukh_hashulchan	יורה דעה סימן רמ״ד סעיפים ו׳–י״א
+day 23310 arukh_hashulchan	יורה דעה סימן רע״א סעיף ל״ה עד סימן רע״ב סעיף ד׳
+day 23407 arukh_hashulchan	יורה דעה סימן ש״ו סעיפים ו׳–י״ג
+day 23504 arukh_hashulchan	יורה דעה סימן שפ״ה סעיף א׳ עד סימן שפ״ח סעיף א׳
+day 23601 arukh_hashulchan	אורח חיים סימן י״ח סעיפים ב׳–ז׳
+day 23698 arukh_hashulchan	אורח חיים סימן צ׳ סעיף ל׳ עד סימן צ״א סעיף ו׳
+day 23795 arukh_hashulchan	אורח חיים סימן ק״ס סעיפים י״ג–י״ט
+day 23892 arukh_hashulchan	אורח חיים סימן רל״ב סעיף ט״ז עד סימן רל״ג סעיף ג׳
+day 23989 arukh_hashulchan	אורח חיים סימן רפ״ה סעיף ז׳ עד סימן רפ״ו סעיף א׳
+day 24086 arukh_hashulchan	אורח חיים סימן שי״ח סעיפים ל״ב–מ׳
+day 24183 arukh_hashulchan	אורח חיים סימן שס״ג סעיפים ז׳–ט״ו
+day 24280 arukh_hashulchan	אורח חיים סימן תמ״ד סעיף י״ד עד סימן תמ״ה סעיף ה׳
+day 24377 arukh_hashulchan	אורח חיים סימן תק״ט סעיפים ב׳–ח׳
+day 24474 arukh_hashulchan	אורח חיים סימן תר״ב סעיף י״ח עד סימן תר״ד סעיף ו׳
+day 24571 arukh_hashulchan	אורח חיים סימן תר״צ סעיפים י״ד–כ״א
+day 24668 arukh_hashulchan	יורה דעה סימן ק׳ סעיף י״ד עד סימן ק״א סעיף ב׳
+day 24765 arukh_hashulchan	יורה דעה סימן ק״כ סעיפים ל״ה–מ״א
+day 24862 arukh_hashulchan	יורה דעה סימן קצ״ה סעיף כ״ז עד סימן קצ״ו סעיף ז׳
+day 24959 arukh_hashulchan	יורה דעה סימן רנ״ג סעיף י״ח עד סימן רנ״ו סעיף א׳
+day 25056 arukh_hashulchan	יורה דעה סימן רפ״ג סעיפים א׳–ז׳
+day 25153 arukh_hashulchan	יורה דעה סימן שכ״ד סעיפים י״א–י״ז
+day 25250 arukh_hashulchan	אבן העזר סימן ב׳ סעיף כ״ו
+day 25347 arukh_hashulchan	אורח חיים סימן ל״ג סעיף ג׳ עד סימן ל״ד סעיף ב׳
+day 25444 arukh_hashulchan	אורח חיים סימן קי״ד סעיפים ו׳–י״א
+day 25541 arukh_hashulchan	אורח חיים סימן קע״ה סעיף י״א עד סימן קע״ו סעיף ז׳
+day 25638 arukh_hashulchan	אורח חיים סימן רמ״ו סעיפים י״א–י״ז
+day 25735 arukh_hashulchan	אורח חיים סימן ש״א סעיפים נ״ה–נ״ט
+day 25832 arukh_hashulchan	אורח חיים סימן שכ״ה סעיף ל״ב עד סימן שכ״ו סעיף ז׳
+day 25929 arukh_hashulchan	אורח חיים סימן שע״ה סעיפים א׳–ח׳
+day 26026 arukh_hashulchan	אורח חיים סימן תנ״ג סעיפים כ״ב–כ״ט
+day 26123 arukh_hashulchan	אורח חיים סימן תק״ל סעיף ב׳ עד סימן תקל״א סעיף ח׳
+day 26220 arukh_hashulchan	אורח חיים סימן תר״ל סעיפים ג׳–ט׳
+day 26317 arukh_hashulchan	יורה דעה סימן פ״ד סעיפים ע״ח–פ״ד
+day 26414 arukh_hashulchan	יורה דעה סימן ק״ח סעיפים ג׳–י׳
+day 26511 arukh_hashulchan	יורה דעה סימן קפ״ה סעיפים א׳–ט׳
+day 26608 arukh_hashulchan	יורה דעה סימן ר״א סעיפים נ״א–נ״ט
+day 26705 arukh_hashulchan	יורה דעה סימן רס״ה סעיפים י״ט–כ״ד
+day 26802 arukh_hashulchan	יורה דעה סימן רצ״ד סעיף מ״א עד סימן רצ״ה סעיף ה׳
+day 26899 arukh_hashulchan	יורה דעה סימן ש״מ סעיף ל״ו עד סימן שמ״א סעיף ד׳
+day 26996 arukh_hashulchan	חושן משפט סימן שס״ז סעיפים י״א–י״ט
+day 27093 arukh_hashulchan	אורח חיים סימן נ״ה סעיפים ד׳–י״א
+day 27190 arukh_hashulchan	אורח חיים סימן קל״ד סעיף ג׳ עד סימן קל״ה סעיף ה׳
+day 27287 arukh_hashulchan	אורח חיים סימן קצ״ז סעיפים א׳–ז׳
+day 27384 arukh_hashulchan	אורח חיים סימן רס״א סעיף ט״ו עד סימן רס״ב סעיף ה׳
+day 27481 arukh_hashulchan	אורח חיים סימן ש״ז סעיפים כ״ו–ל״ב
+day 27578 arukh_hashulchan	אורח חיים סימן של״ז סעיף ח׳ עד סימן של״ח סעיף ז׳
+day 27675 arukh_hashulchan	אורח חיים סימן ת״א סעיף ג׳ עד סימן ת״ד סעיף ב׳
+day 27772 arukh_hashulchan	אורח חיים סימן תע״ג סעיפים ה׳–י״א
+day 27869 arukh_hashulchan	אורח חיים סימן תקנ״ד סעיף כ״ב עד סימן תקנ״ח סעיף א׳
+day 27966 arukh_hashulchan	אורח חיים סימן תרמ״ח סעיפים י״ג–כ׳
+day 28063 arukh_hashulchan	יורה דעה סימן צ״א סעיפים כ״ב–כ״ח
+day 28160 arukh_hashulchan	יורה דעה סימן קי״א סעיפים י״ח–כ״ה
+day 28257 arukh_hashulchan	יורה דעה סימן קפ״ט סעיפים ב׳–ט׳
+day 28354 arukh_hashulchan	יורה דעה סימן ר״מ סעיפים כ״ב–כ״ח
+day 28451 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים קל״ז–קמ״ג
+day 28548 arukh_hashulchan	יורה דעה סימן ש׳ סעיפים י״ז–כ״ד
+day 28645 arukh_hashulchan	יורה דעה סימן שע״ג סעיף ט׳ עד סימן שע״ד סעיף ה׳
+day 28742 arukh_hashulchan	אורח חיים סימן ט׳ סעיפים ט״ו–כ״ג
+day 28839 arukh_hashulchan	אורח חיים סימן ע״ו סעיפים ח׳–י״ח
+day 28936 arukh_hashulchan	אורח חיים סימן קנ״ג סעיפים ל״ו–מ״ב
+day 29033 arukh_hashulchan	אורח חיים סימן רי״ג סעיף ה׳ עד סימן רט״ו סעיף ג׳
+day 29130 arukh_hashulchan	אורח חיים סימן רע״ד סעיף ו׳ עד סימן רע״ה סעיף ו׳
+day 29227 arukh_hashulchan	אורח חיים סימן שט״ו סעיפים א׳–ז׳
+day 29324 arukh_hashulchan	אורח חיים סימן שנ״ה סעיפים ו׳–י״ב
+day 29421 arukh_hashulchan	אורח חיים סימן תל״ו סעיפים ב׳–ח׳
+day 29518 arukh_hashulchan	אורח חיים סימן תצ״ח סעיפים י״ח–כ״ב
+day 29615 arukh_hashulchan	אורח חיים סימן תקפ״ו סעיפים י״ב–י״ט
+day 29712 arukh_hashulchan	אורח חיים סימן תרע״ג סעיפים י׳–ט״ז
+day 29809 arukh_hashulchan	יורה דעה סימן צ״ח סעיפים י״ג–כ״א
+day 29906 arukh_hashulchan	יורה דעה סימן קי״ח סעיפים כ״א–כ״ח
+day 30003 arukh_hashulchan	יורה דעה סימן קצ״א סעיפים ז׳–ט״ו
+day 30100 arukh_hashulchan	יורה דעה סימן רמ״ו סעיפים ל״ט–מ״ה
+day 30197 arukh_hashulchan	יורה דעה סימן רע״ה סעיף כ״ג עד סימן רע״ו סעיף ה׳
+day 30294 arukh_hashulchan	יורה דעה סימן שט״ו סעיפים ה׳–י״ב
+day 30391 arukh_hashulchan	יורה דעה סימן שצ״ט סעיפים ז׳–י״ג
+day 30488 arukh_hashulchan	אורח חיים סימן כ״ז סעיף כ״א עד סימן כ״ח סעיף ו׳
+day 30585 arukh_hashulchan	אורח חיים סימן ק״ב סעיפים ב׳–י״א
+day 30682 arukh_hashulchan	אורח חיים סימן קס״ז סעיפים כ״א–כ״ח
+day 30779 arukh_hashulchan	אורח חיים סימן ר״מ סעיף י״ז עד סימן רמ״ב סעיף ד׳
+day 30876 arukh_hashulchan	אורח חיים סימן רצ״ו סעיפים ב׳–ט׳
+day 30973 arukh_hashulchan	אורח חיים סימן ש״כ סעיפים ט״ז–כ״ג
+day 31070 arukh_hashulchan	אורח חיים סימן שס״ה סעיף י״ח עד סימן שס״ו סעיף ג׳
+day 31167 arukh_hashulchan	אורח חיים סימן תמ״ח סעיפים י״א–י״ט
+day 31264 arukh_hashulchan	אורח חיים סימן תקט״ו סעיפים ד׳–י׳
+day 31361 arukh_hashulchan	אורח חיים סימן תרט״ז סעיף ה׳ עד סימן תרי״ח סעיף ב׳
+day 31458 arukh_hashulchan	יורה דעה סימן ס״ג סעיפים ט׳–י״ז
+day 31555 arukh_hashulchan	יורה דעה סימן ק״ד סעיפים ג׳–ט׳
+day 31652 arukh_hashulchan	יורה דעה סימן קכ״ב סעיף כ״א עד סימן קפ״ג סעיף ו׳
+day 31749 arukh_hashulchan	יורה דעה סימן קצ״ח סעיפים ל״ה–מ״ד
+day 31846 arukh_hashulchan	יורה דעה סימן רנ״ח סעיפים ל״ד–ל״ט
+day 31943 arukh_hashulchan	יורה דעה סימן רפ״ח סעיפים ד׳–י״ב
+day 32040 arukh_hashulchan	יורה דעה סימן ש״ל סעיפים א׳–ט׳
+day 32137 arukh_hashulchan	חושן משפט סימן רס״ב סעיפים ו׳–ט״ו
+day 32234 arukh_hashulchan	אורח חיים סימן מ״ג סעיפים ה׳–ט׳
+day 32331 arukh_hashulchan	אורח חיים סימן קכ״ז סעיף א׳ עד סימן קכ״ח סעיף ד׳
+day 32428 arukh_hashulchan	אורח חיים סימן קפ״ג סעיף ח׳ עד סימן קפ״ד סעיף ז׳
+day 32525 arukh_hashulchan	אורח חיים סימן רנ״ג סעיפים ב׳–ח׳
+day 32622 arukh_hashulchan	אורח חיים סימן ש״ב סעיף י״ט עד סימן ש״ג סעיף ד׳
+day 32719 arukh_hashulchan	אורח חיים סימן ש״ל סעיפים ב׳–ט׳
+day 32816 arukh_hashulchan	אורח חיים סימן שפ״ג סעיף ב׳ עד סימן שפ״ו סעיף ג׳
+day 32913 arukh_hashulchan	אורח חיים סימן תס״ב סעיפים ח׳–ט״ו
+day 33010 arukh_hashulchan	אורח חיים סימן תקמ״ה סעיפים ד׳–י׳
+day 33107 arukh_hashulchan	אורח חיים סימן תרל״ז סעיף ג׳ עד סימן תרל״ח סעיף ו׳
+day 33204 arukh_hashulchan	יורה דעה סימן פ״ו סעיפים כ״ד–ל׳
+day 33301 arukh_hashulchan	יורה דעה סימן ק״י סעיפים ל״ג–מ׳
+day 33398 arukh_hashulchan	יורה דעה סימן קפ״ז סעיפים ל״ח–מ״ה
+day 33495 arukh_hashulchan	יורה דעה סימן ר״א סעיפים קל״ז–קמ״ג
+day 33592 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ל״א–ל״ו
+day 33689 arukh_hashulchan	יורה דעה סימן רצ״ו סעיפים ע״א–ע״ט
+day 33786 arukh_hashulchan	יורה דעה סימן שנ״ב סעיף ד׳ עד סימן שנ״ז סעיף א׳
+day 33883 arukh_hashulchan	אורח חיים סימן א׳ סעיפים ט׳–ט״ז
+day 33980 arukh_hashulchan	אורח חיים סימן ס״א סעיפים ה׳–י״ב
+day 34077 arukh_hashulchan	אורח חיים סימן קמ״א סעיף ו׳ עד סימן קמ״ב סעיף ד׳
+day 34174 arukh_hashulchan	אורח חיים סימן ר״ד סעיפים ז׳–ט״ו
+day 34271 arukh_hashulchan	אורח חיים סימן רס״ו סעיף כ״ד עד סימן רס״ז סעיף ב׳
+day 34368 arukh_hashulchan	אורח חיים סימן ש״ט סעיפים ד׳–י״ב
+day 34465 arukh_hashulchan	אורח חיים סימן שמ״ה סעיפים ב׳–ח׳
+day 34562 arukh_hashulchan	אורח חיים סימן ת״כ סעיף א׳ עד סימן תכ״ב סעיף ז׳
+day 34659 arukh_hashulchan	אורח חיים סימן תפ״ח סעיף ב׳ עד סימן תפ״ט סעיף ו׳
+day 34756 arukh_hashulchan	אורח חיים סימן תקס״ח סעיפים ה׳–י״ג
+day 34853 arukh_hashulchan	אורח חיים סימן תרנ״ב סעיף ד׳ עד סימן תרנ״ה סעיף ב׳
+day 34950 arukh_hashulchan	יורה דעה סימן צ״ג סעיפים ד׳–י׳
+day 35047 arukh_hashulchan	יורה דעה סימן קי״ד סעיפים ה׳–י״ב
+day 35144 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים ח׳–ט״ו
+day 35241 arukh_hashulchan	יורה דעה סימן רמ״ב סעיפים מ״ח–נ״ד
+day 35338 arukh_hashulchan	יורה דעה סימן ר״ע סעיף ט״ו עד סימן רע״א סעיף ד׳
+day 35435 arukh_hashulchan	יורה דעה סימן ש״ה סעיפים ל״ג–מ״ב
+day 35532 arukh_hashulchan	יורה דעה סימן ש״פ סעיפים י״ד–כ״ב
+day 35629 arukh_hashulchan	אורח חיים סימן י״ד סעיפים ב׳–ט׳
+day 35726 arukh_hashulchan	אורח חיים סימן פ״ט סעיפים כ״ג–כ״ט
+day 35823 arukh_hashulchan	אורח חיים סימן קנ״ט סעיפים י״ב–י״ט
+day 35920 arukh_hashulchan	אורח חיים סימן רכ״ה סעיף י״א עד סימן רכ״ז סעיף ב׳
+day 36017 arukh_hashulchan	אורח חיים סימן רפ״ב סעיפים ז׳–י״ב
+day 36114 arukh_hashulchan	אורח חיים סימן שי״ז סעיף כ״ח עד סימן שי״ח סעיף ו׳
+day 36211 arukh_hashulchan	אורח חיים סימן שס״ב סעיפים ז׳–י״ג
+day 36308 arukh_hashulchan	אורח חיים סימן תמ״ב סעיפים י״ד–כ״א
+day 36405 arukh_hashulchan	אורח חיים סימן תק״ד סעיף ב׳ עד סימן תק״ה סעיף ד׳
+day 36502 arukh_hashulchan	אורח חיים סימן תקצ״א סעיף י״א עד סימן תקצ״ב סעיף ז׳
+day 36599 arukh_hashulchan	אורח חיים סימן תרפ״ח סעיפים ב׳–י׳
+day 36696 arukh_hashulchan	יורה דעה סימן צ״ט סעיפים י״ט–כ״ז
+day 36793 arukh_hashulchan	יורה דעה סימן קי״ט סעיף נ״ה עד סימן ק״כ סעיף ו׳
+day 36890 arukh_hashulchan	יורה דעה סימן קצ״ד סעיפים ל״ט–מ״ו
+day 36987 arukh_hashulchan	יורה דעה סימן רנ״א סעיף ט״ז עד סימן רנ״ב סעיף ב׳
+day 37084 arukh_hashulchan	יורה דעה סימן ר״פ סעיף י״ב עד סימן רפ״א סעיף ד׳
+day 37181 arukh_hashulchan	יורה דעה סימן שכ״ב סעיפים י׳–ט״ז
+day 37278 arukh_hashulchan	אבן העזר סימן א׳ סעיפים כ״ג–כ״ח
+day 37375 arukh_hashulchan	אורח חיים סימן ל״ב סעיפים נ״ז–ס״ג
+day 37472 arukh_hashulchan	אורח חיים סימן ק״ט סעיף י״ב עד סימן ק״י סעיף ו׳
+day 37569 arukh_hashulchan	אורח חיים סימן קע״א סעיף א׳ עד סימן קע״ג סעיף א׳
+day 37666 arukh_hashulchan	אורח חיים סימן רמ״ד סעיפים י״ז–כ״ג
+day 37763 arukh_hashulchan	אורח חיים סימן ש״א סעיפים י״ח–כ״ג
+day 37860 arukh_hashulchan	אורח חיים סימן שכ״ד סעיף ו׳ עד סימן שכ״ה סעיף ב׳
+day 37957 arukh_hashulchan	אורח חיים סימן שע״ב סעיפים ה׳–י״ב
+day 38054 arukh_hashulchan	אורח חיים סימן תנ״ב סעיפים א׳–ז׳
+day 38151 arukh_hashulchan	אורח חיים סימן תקכ״ז סעיפים ט׳–ט״ז
+day 38248 arukh_hashulchan	אורח חיים סימן תרכ״ז סעיף ה׳ עד סימן תרכ״ט סעיף ג׳
+day 38345 arukh_hashulchan	יורה דעה סימן פ״ד סעיפים ל״ג–מ״ב
+day 38442 arukh_hashulchan	יורה דעה סימן ק״ה סעיף ס״ז עד סימן ק״ו סעיף ג׳
+day 38539 arukh_hashulchan	יורה דעה סימן קפ״ד סעיפים ט״ו–כ״ב
+day 38636 arukh_hashulchan	יורה דעה סימן ר״א סעיפים י׳–י״ז
+day 38733 arukh_hashulchan	יורה דעה סימן רס״ד סעיפים ז׳–ט״ו
+day 38830 arukh_hashulchan	יורה דעה סימן רצ״ג סעיף כ״ח עד סימן רצ״ד סעיף ו׳
+day 38927 arukh_hashulchan	יורה דעה סימן של״ט סעיף ג׳ עד סימן ש״מ סעיף ג׳
+day 39024 arukh_hashulchan	חושן משפט סימן רס״ט סעיף ו׳ עד סימן ר״ע סעיף ז׳
+day 39121 arukh_hashulchan	אורח חיים סימן נ״ב סעיף ו׳ עד סימן נ״ג סעיף ה׳
+day 39218 arukh_hashulchan	אורח חיים סימן ק״ל סעיף ב׳ עד סימן קל״א סעיף ו׳
+day 39315 arukh_hashulchan	אורח חיים סימן קצ״ב סעיף ג׳ עד סימן קצ״ג סעיף ד׳
+day 39412 arukh_hashulchan	אורח חיים סימן רנ״ז סעיף כ׳ עד סימן רנ״ט סעיף ב׳
+day 39509 arukh_hashulchan	אורח חיים סימן ש״ו סעיפים י״ז–כ״ג
+day 39606 arukh_hashulchan	אורח חיים סימן של״ו סעיפים ב׳–י׳
+day 39703 arukh_hashulchan	אורח חיים סימן שצ״ח סעיפים ב׳–י׳
+day 39800 arukh_hashulchan	אורח חיים סימן תס״ח סעיף ו׳ עד סימן תס״ט סעיף ד׳
+day 39897 arukh_hashulchan	אורח חיים סימן תקנ״א סעיף ל״ד עד סימן תקנ״ב סעיף ד׳
+day 39994 arukh_hashulchan	אורח חיים סימן תרמ״ה סעיפים י״ג–כ״א
+day 40091 arukh_hashulchan	יורה דעה סימן צ׳ סעיפים ד׳–י״א
+day 40188 arukh_hashulchan	יורה דעה סימן ק״י סעיפים קט״ז–קכ״א
+day 40285 arukh_hashulchan	יורה דעה סימן קפ״ח סעיפים ל״ז–מ״ד
+day 40382 arukh_hashulchan	יורה דעה סימן ר״א סעיף רי״ז עד סימן ר״ב סעיף ה׳
+day 40479 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ק״ב–ק״ט
+day 40576 arukh_hashulchan	יורה דעה סימן רצ״ז סעיפים ע״ה–פ״ב
+day 40673 arukh_hashulchan	יורה דעה סימן שע״א סעיפים ד׳–י׳
+day 40770 arukh_hashulchan	אורח חיים סימן ז׳ סעיף ב׳ עד סימן ח׳ סעיף ד׳
+day 40867 arukh_hashulchan	אורח חיים סימן ע׳ סעיף ח׳ עד סימן ע״ב סעיף ד׳
+day 40964 arukh_hashulchan	אורח חיים סימן קנ״ג סעיפים ג׳–ח׳
+day 41061 arukh_hashulchan	אורח חיים סימן ר״ט סעיף י׳ עד סימן ר״י סעיף ג׳
+day 41158 arukh_hashulchan	אורח חיים סימן רע״א סעיף ל״ט עד סימן רע״ב סעיף ד׳
+day 41255 arukh_hashulchan	אורח חיים סימן שי״ג סעיפים כ״ב–כ״ט
+day 41352 arukh_hashulchan	אורח חיים סימן שמ״ט סעיפים א׳–ז׳
+day 41449 arukh_hashulchan	אורח חיים סימן תל״א סעיף כ״ו עד סימן תל״ב סעיף ג׳
+day 41546 arukh_hashulchan	אורח חיים סימן תצ״ו סעיף ה׳ עד סימן תצ״ז סעיף ט׳
+day 41643 arukh_hashulchan	אורח חיים סימן תקפ״א סעיף י״א עד סימן תקפ״ב סעיף ח׳
+day 41740 arukh_hashulchan	אורח חיים סימן תרע״א סעיפים ו׳–י״ד
+day 41837 arukh_hashulchan	יורה דעה סימן צ״ו סעיפים ח׳–י״ג
+day 41934 arukh_hashulchan	יורה דעה סימן קי״ז סעיפים י׳–ט״ז
+day 42031 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים ק״ד–קי״א
+day 42128 arukh_hashulchan	יורה דעה סימן רמ״ו סעיפים ד׳–י׳
+day 42225 arukh_hashulchan	יורה דעה סימן רע״ד סעיפים ב׳–ט׳
+day 42322 arukh_hashulchan	יורה דעה סימן ש״י סעיף א׳ עד סימן שי״ב סעיף ד׳
+day 42419 arukh_hashulchan	יורה דעה סימן שצ״ב סעיף ט׳ עד סימן שצ״ג סעיף ד׳
+day 42516 arukh_hashulchan	אורח חיים סימן כ״ה סעיפים ט״ז–כ״ב
+day 42613 arukh_hashulchan	אורח חיים סימן צ״ה סעיף ג׳ עד סימן צ״ז סעיף ב׳
+day 42710 arukh_hashulchan	אורח חיים סימן קס״ב סעיף כ״ח עד סימן קס״ד סעיף ג׳
+day 42807 arukh_hashulchan	אורח חיים סימן רל״ו סעיפים ד׳–י״א
+day 42904 arukh_hashulchan	אורח חיים סימן רפ״ט סעיף ד׳ עד סימן רצ״א סעיף ד׳
+day 43001 arukh_hashulchan	אורח חיים סימן שי״ט סעיפים י״ח–כ״ה
+day 43098 arukh_hashulchan	אורח חיים סימן שס״ג סעיפים נ״ג–ס׳
+day 43195 arukh_hashulchan	אורח חיים סימן תמ״ז סעיפים כ׳–כ״ו
+day 43292 arukh_hashulchan	אורח חיים סימן תקי״ב סעיף ו׳ עד סימן תקי״ג סעיף ג׳
+day 43389 arukh_hashulchan	אורח חיים סימן תרי״א סעיף ג׳ עד סימן תרי״ב סעיף ה׳
+day 43486 arukh_hashulchan	אורח חיים סימן תרצ״ה סעיפים א׳–י״א
+day 43583 arukh_hashulchan	יורה דעה סימן ק״ב סעיפים ט״ז–כ״ג
+day 43680 arukh_hashulchan	יורה דעה סימן קכ״א סעיפים י״ח–כ״ד
+day 43777 arukh_hashulchan	יורה דעה סימן קצ״ז סעיפים ט׳–ט״ז
+day 43874 arukh_hashulchan	יורה דעה סימן רנ״ז סעיף י״ז עד סימן רנ״ח סעיף ו׳
+day 43971 arukh_hashulchan	יורה דעה סימן רפ״ו סעיפים כ״ה–ל״ג
+day 44068 arukh_hashulchan	יורה דעה סימן שכ״ו סעיפים ז׳–י״ב
+day 44165 arukh_hashulchan	חושן משפט סימן רנ״ט סעיף י׳ עד סימן ר״ס סעיף ג׳
+day 44262 arukh_hashulchan	אורח חיים סימן ל״ח סעיפים ה׳–י״ב
+day 44359 arukh_hashulchan	אורח חיים סימן קכ״ב סעיף ח׳ עד סימן קכ״ג סעיף ז׳
+day 44456 arukh_hashulchan	אורח חיים סימן קע״ט סעיף ו׳ עד סימן ק״פ סעיף ג׳
+day 44553 arukh_hashulchan	אורח חיים סימן רמ״ט סעיפים ב׳–ט׳
+day 44650 arukh_hashulchan	אורח חיים סימן ש״א סעיפים ק׳–ק״ו
+day 44747 arukh_hashulchan	אורח חיים סימן שכ״ח סעיפים ל׳–ל״ז
+day 44844 arukh_hashulchan	אורח חיים סימן שפ״א סעיפים ג׳–י׳
+day 44941 arukh_hashulchan	אורח חיים סימן תנ״ח סעיף ד׳ עד סימן תנ״ט סעיף ח׳
+day 45038 arukh_hashulchan	אורח חיים סימן תקל״ט סעיפים ג׳–י״ב
+day 45135 arukh_hashulchan	אורח חיים סימן תרל״א סעיף ט״ו עד סימן תרל״ב סעיף ד׳
+day 45232 arukh_hashulchan	יורה דעה סימן פ״ה סעיפים ל׳–ל״ו
+day 45329 arukh_hashulchan	יורה דעה סימן ק״ט סעיף כ״ד עד סימן ק״י סעיף ג׳
+day 45426 arukh_hashulchan	יורה דעה סימן קפ״ו סעיף ט״ז עד סימן קפ״ז סעיף ד׳
+day 45523 arukh_hashulchan	יורה דעה סימן ר״א סעיפים ק״א–ק״ז
+day 45620 arukh_hashulchan	יורה דעה סימן רס״ו סעיף כ״א עד סימן רס״ז סעיף א׳
+day 45717 arukh_hashulchan	יורה דעה סימן רצ״ו סעיפים כ״ה–ל״ג
+day 45814 arukh_hashulchan	יורה דעה סימן שמ״ד סעיפים ג׳–י׳
+day 45911 arukh_hashulchan	חושן משפט סימן שע״ח סעיפים ו׳–ט״ו
+day 46008 arukh_hashulchan	אורח חיים סימן נ״ח סעיפים י״ג–י״ח
+day 46105 arukh_hashulchan	אורח חיים סימן קל״ז סעיף ו׳ עד סימן קל״ח סעיף ג׳
+day 46202 arukh_hashulchan	אורח חיים סימן ר״ב סעיפים כ״א–כ״ח
+day 46299 arukh_hashulchan	אורח חיים סימן רס״ד סעיף י׳ עד סימן רס״ה סעיף ו׳
+day 46396 arukh_hashulchan	אורח חיים סימן ש״ח סעיפים ל״ז–מ״ב
+day 46493 arukh_hashulchan	אורח חיים סימן ש״מ סעיפים י׳–י״ח
+day 46590 arukh_hashulchan	אורח חיים סימן ת״ט סעיף י״ג עד סימן ת״י סעיף ד׳
+day 46687 arukh_hashulchan	אורח חיים סימן תע״ו סעיף ב׳ עד סימן תע״ז סעיף ה׳
+day 46784 arukh_hashulchan	אורח חיים סימן תקס״ב סעיפים כ׳–כ״ז
+day 46881 arukh_hashulchan	אורח חיים סימן תרמ״ט סעיף כ׳ עד סימן תרנ״א סעיף א׳
+day 46978 arukh_hashulchan	יורה דעה סימן צ״ב סעיפים כ״ה–ל״א
+day 47075 arukh_hashulchan	יורה דעה סימן קי״ג סעיפים י״ב–כ׳
+day 47172 arukh_hashulchan	יורה דעה סימן קפ״ט סעיפים מ״ח–נ״ו
+day 47269 arukh_hashulchan	יורה דעה סימן רמ״ב סעיפים י״ד–י״ח
+day 47366 arukh_hashulchan	יורה דעה סימן רס״ח סעיפים ב׳–ח׳
+day 47463 arukh_hashulchan	יורה דעה סימן ש״ב סעיף י״א עד סימן ש״ה סעיף ב׳
+day 47560 arukh_hashulchan	יורה דעה סימן שע״ו סעיפים ה׳–י״ב
+day 47657 arukh_hashulchan	אורח חיים סימן י״א סעיפים י״א–י״ח
+day 47754 arukh_hashulchan	אורח חיים סימן פ״ג סעיף ח׳ עד סימן פ״ו סעיף א׳
+day 47851 arukh_hashulchan	אורח חיים סימן קנ״ו סעיף י״ד עד סימן קנ״ח סעיף ב׳
+day 47948 arukh_hashulchan	אורח חיים סימן ר״כ סעיפים ב׳–ח׳
+day 48045 arukh_hashulchan	אורח חיים סימן רע״ז סעיף ט׳ עד סימן רע״ט סעיף א׳
+day 48142 arukh_hashulchan	אורח חיים סימן שט״ז סעיפים כ״ה–ל״א
+day 48239 arukh_hashulchan	אורח חיים סימן שנ״ח סעיפים ט״ז–כ״ב
+day 48336 arukh_hashulchan	אורח חיים סימן ת״מ סעיפים ח׳–י״ד
+day 48433 arukh_hashulchan	אורח חיים סימן תק״א סעיפים ג׳–י״א
+day 48530 arukh_hashulchan	אורח חיים סימן תקפ״ט סעיפים ח׳–י״ד
+day 48627 arukh_hashulchan	אורח חיים סימן תר״פ סעיף א׳ עד סימן תרפ״ד סעיף ב׳
+day 48724 arukh_hashulchan	יורה דעה סימן צ״ח סעיפים ס׳–ס״ה
+day 48821 arukh_hashulchan	יורה דעה סימן קי״ט סעיפים כ׳–כ״ו
+day 48918 arukh_hashulchan	יורה דעה סימן קצ״ג סעיף א׳ עד סימן קצ״ד סעיף ג׳
+day 49015 arukh_hashulchan	יורה דעה סימן רמ״ט סעיפים י״ג–י״ט
+day 49112 arukh_hashulchan	יורה דעה סימן רע״ח סעיפים ד׳–י׳
+day 49209 arukh_hashulchan	יורה דעה סימן ש״כ סעיפים י״ד–כ״א
+day 49306 arukh_hashulchan	יורה דעה סימן ת״ב סעיף י״ז עד סימן ת״ג סעיף ח׳
+day 49403 arukh_hashulchan	אורח חיים סימן ל״ב סעיפים כ״א–כ״ז
+day 49500 arukh_hashulchan	אורח חיים סימן ק״ז סעיף ח׳ עד סימן ק״ח סעיף ג׳
+day 49597 arukh_hashulchan	אורח חיים סימן קס״ח סעיפים ל״ה–מ׳
+day 49694 arukh_hashulchan	אורח חיים סימן רמ״ב סעיף מ״ב עד סימן רמ״ג סעיף ג׳
+day 49791 arukh_hashulchan	אורח חיים סימן רצ״ט סעיפים ז׳–י״ב
+day 49888 arukh_hashulchan	אורח חיים סימן שכ״א סעיפים ל״ב–ל״ח
+day 49985 arukh_hashulchan	אורח חיים סימן שס״ח סעיף ה׳ עד סימן ש״ע סעיף א׳
+day 50082 arukh_hashulchan	אורח חיים סימן תנ״א סעיפים י׳–י״ז
+day 50179 arukh_hashulchan	אורח חיים סימן תקכ״א סעיף א׳ עד סימן תקכ״ה סעיף ג׳
+day 50276 arukh_hashulchan	אורח חיים סימן תרכ״ד סעיף ה׳ עד סימן תרכ״ה סעיף ד׳
+day 50373 arukh_hashulchan	יורה דעה סימן פ״ג סעיפים מ״ה–נ״א
+day 50470 arukh_hashulchan	יורה דעה סימן ק״ה סעיפים כ״ח–ל״ה
+day 50567 arukh_hashulchan	יורה דעה סימן קפ״ג סעיפים מ״ד–מ״ט
+day 50664 arukh_hashulchan	יורה דעה סימן קצ״ח סעיף פ״ז עד סימן קצ״ט סעיף א׳
+day 50761 arukh_hashulchan	יורה דעה סימן רס״ב סעיפים ז׳–ט״ו
+day 50858 arukh_hashulchan	יורה דעה סימן רצ״ב סעיפים י״ב–כ״א
+day 50955 arukh_hashulchan	יורה דעה סימן של״ד סעיפים כ״ב–כ״ט
+day 51052 arukh_hashulchan	חושן משפט סימן רס״ה סעיף ג׳ עד סימן רס״ז סעיף ד׳
+day 51149 arukh_hashulchan	אורח חיים סימן מ״ז סעיפים י״ב–כ׳
+day 51246 arukh_hashulchan	אורח חיים סימן קכ״ח סעיפים מ״א–מ״ו
+day 51343 arukh_hashulchan	אורח חיים סימן קפ״ח סעיפים ז׳–ט״ו
+day 51440 arukh_hashulchan	אורח חיים סימן רנ״ד סעיפים ט׳–ט״ו
+day 51537 arukh_hashulchan	אורח חיים סימן ש״ה סעיפים ה׳–י״ב
+day 51634 arukh_hashulchan	אורח חיים סימן של״ד סעיפים י״ג–י״ט
+day 51731 arukh_hashulchan	אורח חיים סימן שצ״ב סעיפים ג׳–י׳
+day 51828 arukh_hashulchan	אורח חיים סימן תס״ז סעיפים ט״ז–כ״ד
+day 51925 arukh_hashulchan	אורח חיים סימן תקמ״ט סעיף ד׳ עד סימן תקנ״א סעיף ב׳
+day 52022 arukh_hashulchan	אורח חיים סימן תר״מ סעיפים ה׳–י״ב
+day 52119 arukh_hashulchan	יורה דעה סימן פ״ז סעיפים ל״ה–מ״ב
+day 52216 arukh_hashulchan	יורה דעה סימן ק״י סעיפים ע״ז–פ״ד
+day 52313 arukh_hashulchan	יורה דעה סימן קפ״ז סעיפים פ״ג–צ״א
+day 52410 arukh_hashulchan	יורה דעה סימן ר״א סעיפים ק״פ–קפ״ז
+day 52507 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ע״א–ע״ו
+day 52604 arukh_hashulchan	יורה דעה סימן רצ״ז סעיפים ל״ד–מ״א
+day 52701 arukh_hashulchan	יורה דעה סימן שס״ד סעיף י׳ עד סימן שס״ה סעיף ג׳
+day 52798 arukh_hashulchan	אורח חיים סימן ד׳ סעיפים א׳–ח׳
+day 52895 arukh_hashulchan	אורח חיים סימן ס״ו סעיפים י׳–ט״ז
+day 52992 arukh_hashulchan	אורח חיים סימן קמ״ז סעיף ט״ו עד סימן קמ״ט סעיף ג׳
+day 53089 arukh_hashulchan	אורח חיים סימן ר״ח סעיפים א׳–ח׳
+day 53186 arukh_hashulchan	אורח חיים סימן רע״א סעיפים ו׳–י״ב
+day 53283 arukh_hashulchan	אורח חיים סימן שי״א סעיפים ט״ו–כ״ב
+day 53380 arukh_hashulchan	אורח חיים סימן שמ״ה סעיף מ״ה עד סימן שמ״ו סעיף ה׳
+day 53477 arukh_hashulchan	אורח חיים סימן תכ״ח סעיף ז׳ עד סימן תכ״ט סעיף ז׳
+day 53574 arukh_hashulchan	אורח חיים סימן תצ״ה סעיפים י׳–י״ד
+day 53671 arukh_hashulchan	אורח חיים סימן תקע״ו סעיפים ח׳–י״ח
+day 53768 arukh_hashulchan	אורח חיים סימן תרס״ג סעיף ג׳ עד סימן תרס״ד סעיף ט׳
+day 53865 arukh_hashulchan	יורה דעה סימן צ״ד סעיפים ל׳–ל״ה
+day 53962 arukh_hashulchan	יורה דעה סימן קט״ו סעיף כ״ו עד סימן קט״ז סעיף ד׳
+day 54059 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים ס״ג–ע״א
+day 54156 arukh_hashulchan	יורה דעה סימן רמ״ד סעיף י״ב עד סימן רמ״ה סעיף א׳
+day 54253 arukh_hashulchan	יורה דעה סימן רע״ב סעיפים ה׳–י״ב
+day 54350 arukh_hashulchan	יורה דעה סימן ש״ו סעיפים י״ד–כ״א
+day 54447 arukh_hashulchan	יורה דעה סימן שפ״ח סעיף ב׳ עד סימן שפ״ט סעיף ז׳
+day 54544 arukh_hashulchan	אורח חיים סימן י״ח סעיף ח׳ עד סימן כ׳ סעיף ג׳
+day 54641 arukh_hashulchan	אורח חיים סימן צ״א סעיף ז׳ עד סימן צ״ב סעיף ח׳
+day 54738 arukh_hashulchan	אורח חיים סימן ק״ס סעיף כ׳ עד סימן קס״א סעיף ב׳
+day 54835 arukh_hashulchan	אורח חיים סימן רל״ג סעיפים ד׳–י״א
+day 54932 arukh_hashulchan	אורח חיים סימן רפ״ו סעיפים ב׳–ח׳
+day 55029 arukh_hashulchan	אורח חיים סימן שי״ח סעיפים מ״א–מ״ו
+day 55126 arukh_hashulchan	אורח חיים סימן שס״ג סעיפים ט״ז–כ״ד
+day 55223 arukh_hashulchan	אורח חיים סימן תמ״ה סעיף ו׳ עד סימן תמ״ו סעיף ג׳
+day 55320 arukh_hashulchan	אורח חיים סימן תק״ט סעיפים ט׳–ט״ז
+day 55417 arukh_hashulchan	אורח חיים סימן תר״ד סעיף ז׳ עד סימן תר״ה סעיף ה׳
+day 55514 arukh_hashulchan	אורח חיים סימן תר״צ סעיף כ״ב עד סימן תרצ״א סעיף ה׳
+day 55611 arukh_hashulchan	יורה דעה סימן ק״א סעיפים ג׳–י׳
+day 55708 arukh_hashulchan	יורה דעה סימן ק״כ סעיפים מ״ב–מ״ח
+day 55805 arukh_hashulchan	יורה דעה סימן קצ״ו סעיפים ח׳–ט״ז
+day 55902 arukh_hashulchan	יורה דעה סימן רנ״ו סעיפים ב׳–ז׳
+day 55999 arukh_hashulchan	יורה דעה סימן רפ״ג סעיף ח׳ עד סימן רפ״ד סעיף ב׳
+day 56096 arukh_hashulchan	יורה דעה סימן שכ״ד סעיפים י״ח–כ״ד
+day 56193 arukh_hashulchan	אבן העזר סימן כ״א סעיף ח׳ עד סימן כ״ב סעיף ג׳
+day 56290 arukh_hashulchan	אורח חיים סימן ל״ד סעיף ג׳ עד סימן ל״ה סעיף א׳
+day 56387 arukh_hashulchan	אורח חיים סימן קי״ד סעיף י״ב עד סימן קי״ז סעיף ב׳
+day 56484 arukh_hashulchan	אורח חיים סימן קע״ו סעיף ח׳ עד סימן קע״ז סעיף ה׳
+day 56581 arukh_hashulchan	אורח חיים סימן רמ״ו סעיפים י״ח–כ״ד
+day 56678 arukh_hashulchan	אורח חיים סימן ש״א סעיפים ס׳–ס״ו
+day 56775 arukh_hashulchan	אורח חיים סימן שכ״ו סעיף ח׳ עד סימן שכ״ז סעיף ב׳
+day 56872 arukh_hashulchan	אורח חיים סימן שע״ו סעיפים א׳–ז׳
+day 56969 arukh_hashulchan	אורח חיים סימן תנ״ד סעיפים א׳–ט׳
+day 57066 arukh_hashulchan	אורח חיים סימן תקל״ב סעיף א׳ עד סימן תקל״ג סעיף ו׳
+day 57163 arukh_hashulchan	אורח חיים סימן תר״ל סעיפים י׳–י״ח
+day 57260 arukh_hashulchan	יורה דעה סימן פ״ד סעיפים פ״ה–צ״ב
+day 57357 arukh_hashulchan	יורה דעה סימן ק״ח סעיפים י״א–י״ח
+day 57454 arukh_hashulchan	יורה דעה סימן קפ״ה סעיפים י׳–י״ח
+day 57551 arukh_hashulchan	יורה דעה סימן ר״א סעיפים ס׳–ס״ז
+day 57648 arukh_hashulchan	יורה דעה סימן רס״ה סעיפים כ״ה–ל״א
+day 57745 arukh_hashulchan	יורה דעה סימן רצ״ה סעיפים ו׳–י״ג
+day 57842 arukh_hashulchan	יורה דעה סימן שמ״א סעיפים ה׳–י״ב
+day 57939 arukh_hashulchan	חושן משפט סימן שס״ז סעיפים כ׳–כ״ח
+day 58036 arukh_hashulchan	אורח חיים סימן נ״ה סעיפים י״ב–י״ט
+day 58133 arukh_hashulchan	אורח חיים סימן קל״ה סעיפים ו׳–י״א
+day 58230 arukh_hashulchan	אורח חיים סימן קצ״ז סעיף ח׳ עד סימן קצ״ט סעיף ג׳
+day 58327 arukh_hashulchan	אורח חיים סימן רס״ג סעיפים א׳–ז׳
+day 58424 arukh_hashulchan	אורח חיים סימן ש״ז סעיף ל״ג עד סימן ש״ח סעיף ו׳
+day 58521 arukh_hashulchan	אורח חיים סימן של״ח סעיפים ח׳–י״ד
+day 58618 arukh_hashulchan	אורח חיים סימן ת״ד סעיף ג׳ עד סימן ת״ה סעיף ג׳
+day 58715 arukh_hashulchan	אורח חיים סימן תע״ג סעיפים י״ב–י״ח
+day 58812 arukh_hashulchan	אורח חיים סימן תקנ״ח סעיף ב׳ עד סימן תקנ״ט סעיף ח׳
+day 58909 arukh_hashulchan	אורח חיים סימן תרמ״ח סעיפים כ״א–כ״ח
+day 59006 arukh_hashulchan	יורה דעה סימן צ״א סעיפים כ״ט–ל״ה
+day 59103 arukh_hashulchan	יורה דעה סימן קי״ב סעיפים א׳–ט׳
+day 59200 arukh_hashulchan	יורה דעה סימן קפ״ט סעיפים י׳–ט״ז
+day 59297 arukh_hashulchan	יורה דעה סימן ר״מ סעיפים כ״ט–ל״ו
+day 59394 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים קמ״ד–ק״נ
+day 59491 arukh_hashulchan	יורה דעה סימן ש׳ סעיף כ״ה עד סימן ש״א סעיף ו׳
+day 59588 arukh_hashulchan	יורה דעה סימן שע״ד סעיפים ו׳–י״ד
+day 59685 arukh_hashulchan	אורח חיים סימן ט׳ סעיף כ״ד עד סימן י׳ סעיף ג׳
+day 59782 arukh_hashulchan	אורח חיים סימן ע״ו סעיף י״ט עד סימן ע״ח סעיף ה׳
+day 59879 arukh_hashulchan	אורח חיים סימן קנ״ג סעיף מ״ג עד סימן קנ״ד סעיף ג׳
+day 59976 arukh_hashulchan	אורח חיים סימן רט״ו סעיף ד׳ עד סימן רט״ז סעיף ז׳
+day 60073 arukh_hashulchan	אורח חיים סימן רע״ה סעיפים ז׳–י״ד
+day 60170 arukh_hashulchan	אורח חיים סימן שט״ו סעיפים ח׳–ט״ו
+day 60267 arukh_hashulchan	אורח חיים סימן שנ״ה סעיפים י״ג–כ׳
+day 60364 arukh_hashulchan	אורח חיים סימן תל״ו סעיף ט׳ עד סימן תל״ז סעיף ב׳
+day 60461 arukh_hashulchan	אורח חיים סימן תצ״ח סעיפים כ״ג–כ״ט
+day 60558 arukh_hashulchan	אורח חיים סימן תקפ״ו סעיפים כ׳–כ״ה
+day 60655 arukh_hashulchan	אורח חיים סימן תרע״ג סעיף י״ז עד סימן תרע״ה סעיף ד׳
+day 60752 arukh_hashulchan	יורה דעה סימן צ״ח סעיפים כ״ב–כ״ח
+day 60849 arukh_hashulchan	יורה דעה סימן קי״ח סעיפים כ״ט–ל״ד
+day 60946 arukh_hashulchan	יורה דעה סימן קצ״א סעיפים ט״ז–כ״ב
+day 61043 arukh_hashulchan	יורה דעה סימן רמ״ז סעיף א׳ עד סימן רמ״ח סעיף א׳
+day 61140 arukh_hashulchan	יורה דעה סימן רע״ו סעיפים ו׳–י״ג
+day 61237 arukh_hashulchan	יורה דעה סימן שט״ו סעיף י״ג עד סימן שט״ז סעיף ז׳
+day 61334 arukh_hashulchan	יורה דעה סימן שצ״ט סעיפים י״ד–י״ט
+day 61431 arukh_hashulchan	אורח חיים סימן כ״ח סעיף ז׳ עד סימן ל׳ סעיף ב׳
+day 61528 arukh_hashulchan	אורח חיים סימן ק״ב סעיף י״ב עד סימן ק״ד סעיף ג׳
+day 61625 arukh_hashulchan	אורח חיים סימן קס״ז סעיף כ״ט עד סימן קס״ח סעיף ג׳
+day 61722 arukh_hashulchan	אורח חיים סימן רמ״ב סעיפים ה׳–י״ג
+day 61819 arukh_hashulchan	אורח חיים סימן רצ״ו סעיפים י׳–ט״ז
+day 61916 arukh_hashulchan	אורח חיים סימן ש״כ סעיפים כ״ד–ל״ב
+day 62013 arukh_hashulchan	אורח חיים סימן שס״ו סעיפים ד׳–י׳
+day 62110 arukh_hashulchan	אורח חיים סימן תמ״ח סעיפים כ׳–כ״ו
+day 62207 arukh_hashulchan	אורח חיים סימן תקט״ו סעיף י״א עד סימן תקט״ז סעיף א׳
+day 62304 arukh_hashulchan	אורח חיים סימן תרי״ח סעיפים ג׳–י״א
+day 62401 arukh_hashulchan	יורה דעה סימן פ״ג סעיפים ה׳–ט׳
+day 62498 arukh_hashulchan	יורה דעה סימן ק״ד סעיפים י׳–ט״ו
+day 62595 arukh_hashulchan	יורה דעה סימן קפ״ג סעיפים ז׳–י״ב
+day 62692 arukh_hashulchan	יורה דעה סימן קצ״ח סעיפים מ״ה–נ״ב
+day 62789 arukh_hashulchan	יורה דעה סימן רנ״ט סעיפים א׳–ח׳
+day 62886 arukh_hashulchan	יורה דעה סימן רפ״ט סעיפים א׳–ט׳
+day 62983 arukh_hashulchan	יורה דעה סימן ש״ל סעיף י׳ עד סימן של״ג סעיף ד׳
+day 63080 arukh_hashulchan	חושן משפט סימן רס״ב סעיפים ט״ז–כ״ב
+day 63177 arukh_hashulchan	אורח חיים סימן מ״ג סעיף י׳ עד סימן מ״ד סעיף ג׳
+day 63274 arukh_hashulchan	אורח חיים סימן קכ״ח סעיפים ה׳–י״א
+day 63371 arukh_hashulchan	אורח חיים סימן קפ״ד סעיף ח׳ עד סימן קפ״ה סעיף ו׳
+day 63468 arukh_hashulchan	אורח חיים סימן רנ״ג סעיפים ט׳–י״ח
+day 63565 arukh_hashulchan	אורח חיים סימן ש״ג סעיפים ה׳–י״ג
+day 63662 arukh_hashulchan	אורח חיים סימן ש״ל סעיף י׳ עד סימן של״א סעיף ב׳
+day 63759 arukh_hashulchan	אורח חיים סימן שפ״ו סעיפים ד׳–י׳
+day 63856 arukh_hashulchan	אורח חיים סימן תס״ג סעיף א׳ עד סימן תס״ה סעיף ה׳
+day 63953 arukh_hashulchan	אורח חיים סימן תקמ״ה סעיפים י״א–י״ז
+day 64050 arukh_hashulchan	אורח חיים סימן תרל״ח סעיף ז׳ עד סימן תרל״ט סעיף ב׳
+day 64147 arukh_hashulchan	יורה דעה סימן פ״ו סעיף ל״א עד סימן פ״ז סעיף ו׳
+day 64244 arukh_hashulchan	יורה דעה סימן ק״י סעיפים מ״א–מ״ח
+day 64341 arukh_hashulchan	יורה דעה סימן קפ״ז סעיפים מ״ו–נ״ד
+day 64438 arukh_hashulchan	יורה דעה סימן ר״א סעיפים קמ״ד–ק״נ
+day 64535 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ל״ז–מ״ג
+day 64632 arukh_hashulchan	יורה דעה סימן רצ״ו סעיפים פ׳–פ״ט
+day 64729 arukh_hashulchan	יורה דעה סימן שנ״ז סעיף ב׳ עד סימן ש״ס סעיף א׳
+day 64826 arukh_hashulchan	אורח חיים סימן א׳ סעיפים י״ז–כ״ב
+day 64923 arukh_hashulchan	אורח חיים סימן ס״א סעיף י״ג עד סימן ס״ב סעיף ו׳
+day 65020 arukh_hashulchan	אורח חיים סימן קמ״ב סעיף ה׳ עד סימן קמ״ג סעיף ו׳
+day 65117 arukh_hashulchan	אורח חיים סימן ר״ד סעיפים ט״ז–כ״ב
+day 65214 arukh_hashulchan	אורח חיים סימן רס״ז סעיף ג׳ עד סימן רס״ח סעיף א׳
+day 65311 arukh_hashulchan	אורח חיים סימן ש״ט סעיף י״ג עד סימן ש״י סעיף ו׳
+day 65408 arukh_hashulchan	אורח חיים סימן שמ״ה סעיפים ט׳–ט״ו
+day 65505 arukh_hashulchan	אורח חיים סימן תכ״ב סעיף ח׳ עד סימן תכ״ג סעיף ג׳
+day 65602 arukh_hashulchan	אורח חיים סימן תפ״ט סעיפים ז׳–י״ד
+day 65699 arukh_hashulchan	אורח חיים סימן תקס״ח סעיף י״ד עד סימן תק״ע סעיף א׳
+day 65796 arukh_hashulchan	אורח חיים סימן תרנ״ה סעיף ג׳ עד סימן תרנ״ז סעיף א׳
+day 65893 arukh_hashulchan	יורה דעה סימן צ״ג סעיפים י״א–י״ח
+day 65990 arukh_hashulchan	יורה דעה סימן קי״ד סעיפים י״ג–כ׳
+day 66087 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים ט״ז–כ״ה
+day 66184 arukh_hashulchan	יורה דעה סימן רמ״ב סעיפים נ״ה–ס׳
+day 66281 arukh_hashulchan	יורה דעה סימן רע״א סעיפים ה׳–י״א
+day 66378 arukh_hashulchan	יורה דעה סימן ש״ה סעיפים מ״ג–נ׳
+day 66475 arukh_hashulchan	יורה דעה סימן ש״פ סעיפים כ״ג–ל״א
+day 66572 arukh_hashulchan	אורח חיים סימן י״ד סעיף י׳ עד סימן ט״ו סעיף ג׳
+day 66669 arukh_hashulchan	אורח חיים סימן פ״ט סעיף ל׳ עד סימן צ׳ סעיף ו׳
+day 66766 arukh_hashulchan	אורח חיים סימן קנ״ט סעיפים כ׳–כ״ו
+day 66863 arukh_hashulchan	אורח חיים סימן רכ״ז סעיף ג׳ עד סימן ר״ל סעיף ב׳
+day 66960 arukh_hashulchan	אורח חיים סימן רפ״ב סעיף י״ג עד סימן רפ״ג סעיף ג׳
+day 67057 arukh_hashulchan	אורח חיים סימן שי״ח סעיפים ז׳–י״ב
+day 67154 arukh_hashulchan	אורח חיים סימן שס״ב סעיפים י״ד–כ״א
+day 67251 arukh_hashulchan	אורח חיים סימן תמ״ב סעיפים כ״ב–ל׳
+day 67348 arukh_hashulchan	אורח חיים סימן תק״ה סעיף ה׳ עד סימן תק״ו סעיף ד׳
+day 67445 arukh_hashulchan	אורח חיים סימן תקצ״ב סעיף ח׳ עד סימן תקצ״ז סעיף א׳
+day 67542 arukh_hashulchan	אורח חיים סימן תרפ״ח סעיפים י״א–י״ז
+day 67639 arukh_hashulchan	יורה דעה סימן צ״ט סעיפים כ״ח–ל״ה
+day 67736 arukh_hashulchan	יורה דעה סימן ק״כ סעיפים ז׳–י״ד
+day 67833 arukh_hashulchan	יורה דעה סימן קצ״ד סעיפים מ״ז–נ״ה
+day 67930 arukh_hashulchan	יורה דעה סימן רנ״ב סעיפים ג׳–ט׳
+day 68027 arukh_hashulchan	יורה דעה סימן רפ״א סעיפים ה׳–י״ג
+day 68124 arukh_hashulchan	יורה דעה סימן שכ״ב סעיף י״ז עד סימן שכ״ג סעיף א׳
+day 68221 arukh_hashulchan	אבן העזר סימן א׳ סעיף כ״ט עד סימן ב׳ סעיף ז׳
+day 68318 arukh_hashulchan	אורח חיים סימן ל״ב סעיפים ס״ד–ע״ב
+day 68415 arukh_hashulchan	אורח חיים סימן ק״י סעיפים ז׳–י״ג
+day 68512 arukh_hashulchan	אורח חיים סימן קע״ג סעיף ב׳ עד סימן קע״ד סעיף ו׳
+day 68609 arukh_hashulchan	אורח חיים סימן רמ״ד סעיף כ״ד עד סימן רמ״ה סעיף ו׳
+day 68706 arukh_hashulchan	אורח חיים סימן ש״א סעיפים כ״ד–ל״א
+day 68803 arukh_hashulchan	אורח חיים סימן שכ״ה סעיפים ג׳–ט׳
+day 68900 arukh_hashulchan	אורח חיים סימן שע״ב סעיפים י״ג–כ׳
+day 68997 arukh_hashulchan	אורח חיים סימן תנ״ב סעיפים ח׳–י״ז
+day 69094 arukh_hashulchan	אורח חיים סימן תקכ״ז סעיפים י״ז–כ״ה
+day 69191 arukh_hashulchan	אורח חיים סימן תרכ״ט סעיפים ד׳–י״ב
+day 69288 arukh_hashulchan	יורה דעה סימן פ״ד סעיפים מ״ג–נ״א
+day 69385 arukh_hashulchan	יורה דעה סימן ק״ו סעיפים ד׳–י״א
+day 69482 arukh_hashulchan	יורה דעה סימן קפ״ד סעיפים כ״ג–כ״ח
+day 69579 arukh_hashulchan	יורה דעה סימן ר״א סעיפים י״ח–כ״ו
+day 69676 arukh_hashulchan	יורה דעה סימן רס״ד סעיפים ט״ז–כ״ג
+day 69773 arukh_hashulchan	יורה דעה סימן רצ״ד סעיפים ז׳–י״ד
+day 69870 arukh_hashulchan	יורה דעה סימן ש״מ סעיפים ד׳–י״א
+day 69967 arukh_hashulchan	חושן משפט סימן רע״א סעיפים א׳–ה׳
+day 70064 arukh_hashulchan	אורח חיים סימן נ״ג סעיפים ו׳–י״ג
+day 70161 arukh_hashulchan	אורח חיים סימן קל״א סעיפים ז׳–י״ב
+day 70258 arukh_hashulchan	אורח חיים סימן קצ״ג סעיפים ה׳–י״ב
+day 70355 arukh_hashulchan	אורח חיים סימן רנ״ט סעיפים ג׳–י״א
+day 70452 arukh_hashulchan	אורח חיים סימן ש״ו סעיף כ״ד עד סימן ש״ז סעיף ה׳
+day 70549 arukh_hashulchan	אורח חיים סימן של״ו סעיפים י״א–י״ח
+day 70646 arukh_hashulchan	אורח חיים סימן שצ״ח סעיפים י״א–י״ז
+day 70743 arukh_hashulchan	אורח חיים סימן תס״ט סעיף ה׳ עד סימן תע״א סעיף ג׳
+day 70840 arukh_hashulchan	אורח חיים סימן תקנ״ב סעיפים ה׳–י״ב
+day 70937 arukh_hashulchan	אורח חיים סימן תרמ״ו סעיפים א׳–ט׳
+day 71034 arukh_hashulchan	יורה דעה סימן צ׳ סעיפים י״ב–י״ז
+day 71131 arukh_hashulchan	יורה דעה סימן ק״י סעיפים קכ״ב–קל״א
+day 71228 arukh_hashulchan	יורה דעה סימן קפ״ח סעיפים מ״ה–נ״א
+day 71325 arukh_hashulchan	יורה דעה סימן ר״ב סעיפים ו׳–י״א
+day 71422 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ק״י–קט״ז
+day 71519 arukh_hashulchan	יורה דעה סימן רצ״ז סעיף פ״ג עד סימן רצ״ט סעיף ג׳
+day 71616 arukh_hashulchan	יורה דעה סימן שע״א סעיפים י״א–י״ט
+day 71713 arukh_hashulchan	אורח חיים סימן ח׳ סעיפים ה׳–י״ב
+day 71810 arukh_hashulchan	אורח חיים סימן ע״ג סעיף א׳ עד סימן ע״ד סעיף ד׳
+day 71907 arukh_hashulchan	אורח חיים סימן קנ״ג סעיפים ט׳–ט״ז
+day 72004 arukh_hashulchan	אורח חיים סימן ר״י סעיף ד׳ עד סימן רי״א סעיף ד׳
+day 72101 arukh_hashulchan	אורח חיים סימן רע״ב סעיפים ה׳–י״א
+day 72198 arukh_hashulchan	אורח חיים סימן שי״ג סעיף ל׳ עד סימן שי״ד סעיף ג׳
+day 72295 arukh_hashulchan	אורח חיים סימן ש״נ סעיפים א׳–ז׳
+day 72392 arukh_hashulchan	אורח חיים סימן תל״ב סעיף ד׳ עד סימן תל״ג סעיף ה׳
+day 72489 arukh_hashulchan	אורח חיים סימן תצ״ז סעיפים י׳–י״ח
+day 72586 arukh_hashulchan	אורח חיים סימן תקפ״ב סעיף ט׳ עד סימן תקפ״ג סעיף ד׳
+day 72683 arukh_hashulchan	אורח חיים סימן תרע״א סעיפים ט״ו–כ״א
+day 72780 arukh_hashulchan	יורה דעה סימן צ״ו סעיפים י״ד–כ׳
+day 72877 arukh_hashulchan	יורה דעה סימן קי״ז סעיפים י״ז–כ״ו
+day 72974 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים קי״ב–קי״ט
+day 73071 arukh_hashulchan	יורה דעה סימן רמ״ו סעיפים י״א–י״ח
+day 73168 arukh_hashulchan	יורה דעה סימן רע״ד סעיף י׳ עד סימן רע״ה סעיף ב׳
+day 73265 arukh_hashulchan	יורה דעה סימן שי״ב סעיף ה׳ עד סימן שי״ג סעיף ה׳
+day 73362 arukh_hashulchan	יורה דעה סימן שצ״ג סעיפים ה׳–י״ב
+day 73459 arukh_hashulchan	אורח חיים סימן כ״ה סעיף כ״ג עד סימן כ״ו סעיף א׳
+day 73556 arukh_hashulchan	אורח חיים סימן צ״ז סעיף ג׳ עד סימן צ״ח סעיף ג׳
+day 73653 arukh_hashulchan	אורח חיים סימן קס״ד סעיף ד׳ עד סימן קס״ה סעיף ד׳
+day 73750 arukh_hashulchan	אורח חיים סימן רל״ו סעיף י״ב עד סימן רל״ח סעיף ג׳
+day 73847 arukh_hashulchan	אורח חיים סימן רצ״א סעיפים ה׳–י״ב
+day 73944 arukh_hashulchan	אורח חיים סימן שי״ט סעיפים כ״ו–ל״ב
+day 74041 arukh_hashulchan	אורח חיים סימן שס״ג סעיף ס״א עד סימן שס״ד סעיף ג׳
+day 74138 arukh_hashulchan	אורח חיים סימן תמ״ז סעיפים כ״ז–ל״ב
+day 74235 arukh_hashulchan	אורח חיים סימן תקי״ג סעיפים ד׳–י״א
+day 74332 arukh_hashulchan	אורח חיים סימן תרי״ב סעיף ו׳ עד סימן תרי״ג סעיף ב׳
+day 74429 arukh_hashulchan	אורח חיים סימן תרצ״ה סעיף י״ב עד סימן תרצ״ו סעיף ב׳
+day 74526 arukh_hashulchan	יורה דעה סימן ק״ב סעיף כ״ד עד סימן ק״ג סעיף ג׳
+day 74623 arukh_hashulchan	יורה דעה סימן קכ״א סעיפים כ״ה–ל״א
+day 74720 arukh_hashulchan	יורה דעה סימן קצ״ז סעיף י״ז עד סימן קצ״ח סעיף ח׳
+day 74817 arukh_hashulchan	יורה דעה סימן רנ״ח סעיפים ז׳–ט״ו
+day 74914 arukh_hashulchan	יורה דעה סימן רפ״ו סעיפים ל״ד–מ׳
+day 75011 arukh_hashulchan	יורה דעה סימן שכ״ו סעיף י״ג עד סימן שכ״ז סעיף ה׳
+day 75108 arukh_hashulchan	חושן משפט סימן ר״ס סעיפים ד׳–י׳
+day 75205 arukh_hashulchan	אורח חיים סימן ל״ח סעיף י״ג עד סימן ל״ט סעיף ו׳
+day 75302 arukh_hashulchan	אורח חיים סימן קכ״ג סעיף ח׳ עד סימן קכ״ד סעיף ז׳
+day 75399 arukh_hashulchan	אורח חיים סימן ק״פ סעיף ד׳ עד סימן קפ״א סעיף ו׳
+day 75496 arukh_hashulchan	אורח חיים סימן רמ״ט סעיף י׳ עד סימן רנ״א סעיף א׳
+day 75593 arukh_hashulchan	אורח חיים סימן ש״א סעיפים ק״ז–קי״ד
+day 75690 arukh_hashulchan	אורח חיים סימן שכ״ח סעיפים ל״ח–מ״ה
+day 75787 arukh_hashulchan	אורח חיים סימן שפ״א סעיף י״א עד סימן שפ״ב סעיף ז׳
+day 75884 arukh_hashulchan	אורח חיים סימן תנ״ט סעיף ט׳ עד סימן ת״ס סעיף ב׳
+day 75981 arukh_hashulchan	אורח חיים סימן תקל״ט סעיף י״ג עד סימן תק״מ סעיף א׳
+day 76078 arukh_hashulchan	אורח חיים סימן תרל״ב סעיפים ה׳–י״ב
+day 76175 arukh_hashulchan	יורה דעה סימן פ״ה סעיפים ל״ז–מ״ד
+day 76272 arukh_hashulchan	יורה דעה סימן ק״י סעיפים ד׳–ט׳
+day 76369 arukh_hashulchan	יורה דעה סימן קפ״ז סעיפים ה׳–י״ג
+day 76466 arukh_hashulchan	יורה דעה סימן ר״א סעיפים ק״ח–קי״ד
+day 76563 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ב׳–ח׳
+day 76660 arukh_hashulchan	יורה דעה סימן רצ״ו סעיפים ל״ד–מ״ב
+day 76757 arukh_hashulchan	יורה דעה סימן שמ״ד סעיף י״א עד סימן שמ״ה סעיף ה׳
+day 76854 arukh_hashulchan	חושן משפט סימן שע״ח סעיפים ט״ז–כ״א
+day 76951 arukh_hashulchan	אורח חיים סימן נ״ח סעיף י״ט עד סימן נ״ט סעיף ו׳
+day 77048 arukh_hashulchan	אורח חיים סימן קל״ח סעיף ד׳ עד סימן קל״ט סעיף ז׳
+day 77145 arukh_hashulchan	אורח חיים סימן ר״ב סעיפים כ״ט–ל״ו
+day 77242 arukh_hashulchan	אורח חיים סימן רס״ה סעיפים ז׳–י״ב
+day 77339 arukh_hashulchan	אורח חיים סימן ש״ח סעיפים מ״ג–נ׳
+day 77436 arukh_hashulchan	אורח חיים סימן ש״מ סעיפים י״ט–כ״ו
+day 77533 arukh_hashulchan	אורח חיים סימן ת״י סעיף ה׳ עד סימן תי״ד סעיף ג׳
+day 77630 arukh_hashulchan	אורח חיים סימן תע״ז סעיף ו׳ עד סימן תע״ט סעיף ג׳
+day 77727 arukh_hashulchan	אורח חיים סימן תקס״ב סעיף כ״ח עד סימן תקס״ד סעיף א׳
+day 77824 arukh_hashulchan	אורח חיים סימן תרנ״א סעיפים ב׳–ט׳
+day 77921 arukh_hashulchan	יורה דעה סימן צ״ב סעיפים ל״ב–ל״ח
+day 78018 arukh_hashulchan	יורה דעה סימן קי״ג סעיפים כ״א–כ״ט
+day 78115 arukh_hashulchan	יורה דעה סימן קפ״ט סעיפים נ״ז–ס״ה
+day 78212 arukh_hashulchan	יורה דעה סימן רמ״ב סעיפים י״ט–כ״ה
+day 78309 arukh_hashulchan	יורה דעה סימן רס״ח סעיף ט׳ עד סימן רס״ט סעיף א׳
+day 78406 arukh_hashulchan	יורה דעה סימן ש״ה סעיפים ג׳–ט׳
+day 78503 arukh_hashulchan	יורה דעה סימן שע״ו סעיף י״ג עד סימן שע״ח סעיף ב׳
+day 78600 arukh_hashulchan	אורח חיים סימן י״א סעיפים י״ט–כ״ד
+day 78697 arukh_hashulchan	אורח חיים סימן פ״ו סעיף ב׳ עד סימן פ״ח סעיף א׳
+day 78794 arukh_hashulchan	אורח חיים סימן קנ״ח סעיפים ג׳–ח׳
+day 78891 arukh_hashulchan	אורח חיים סימן רכ״א סעיף א׳ עד סימן רכ״ג סעיף א׳
+day 78988 arukh_hashulchan	אורח חיים סימן רע״ט סעיפים ב׳–ח׳
+day 79085 arukh_hashulchan	אורח חיים סימן שט״ז סעיף ל״ב עד סימן שי״ז סעיף א׳
+day 79182 arukh_hashulchan	אורח חיים סימן שנ״ח סעיף כ״ג עד סימן ש״ס סעיף ב׳
+day 79279 arukh_hashulchan	אורח חיים סימן ת״מ סעיף ט״ו עד סימן תמ״א סעיף ב׳
+day 79376 arukh_hashulchan	אורח חיים סימן תק״א סעיף י״ב עד סימן תק״ב סעיף ג׳
+day 79473 arukh_hashulchan	אורח חיים סימן תק״צ סעיפים א׳–ח׳
+day 79570 arukh_hashulchan	אורח חיים סימן תרפ״ד סעיף ג׳ עד סימן תרפ״ה סעיף ה׳
+day 79667 arukh_hashulchan	יורה דעה סימן צ״ח סעיפים ס״ו–ע״ד
+day 79764 arukh_hashulchan	יורה דעה סימן קי״ט סעיפים כ״ז–ל״ד
+day 79861 arukh_hashulchan	יורה דעה סימן קצ״ד סעיפים ד׳–י״א
+day 79958 arukh_hashulchan	יורה דעה סימן רמ״ט סעיף כ׳ עד סימן ר״נ סעיף ז׳
+day 80055 arukh_hashulchan	יורה דעה סימן רע״ח סעיף י״א עד סימן רע״ט סעיף ד׳
+day 80152 arukh_hashulchan	יורה דעה סימן ש״כ סעיף כ״ב עד סימן שכ״א סעיף י׳
+day 80249 arukh_hashulchan	אבן העזר סימן א׳ סעיפים א׳–ג׳
+day 80346 arukh_hashulchan	אורח חיים סימן ל״ב סעיפים כ״ח–ל״ד
+day 80443 arukh_hashulchan	אורח חיים סימן ק״ח סעיפים ד׳–י״א
+day 80540 arukh_hashulchan	אורח חיים סימן קס״ח סעיפים מ״א–מ״ט
+day 80637 arukh_hashulchan	אורח חיים סימן רמ״ג סעיפים ד׳–י״א
+day 80734 arukh_hashulchan	אורח חיים סימן רצ״ט סעיפים י״ג–כ׳
+day 80831 arukh_hashulchan	אורח חיים סימן שכ״א סעיף ל״ט עד סימן שכ״ב סעיף ג׳
+day 80928 arukh_hashulchan	אורח חיים סימן ש״ע סעיפים ב׳–י׳
+day 81025 arukh_hashulchan	אורח חיים סימן תנ״א סעיפים י״ח–כ״ו
+day 81122 arukh_hashulchan	אורח חיים סימן תקכ״ו סעיפים א׳–ח׳
+day 81219 arukh_hashulchan	אורח חיים סימן תרכ״ה סעיף ה׳ עד סימן תרכ״ו סעיף ו׳
+day 81316 arukh_hashulchan	יורה דעה סימן פ״ג סעיף נ״ב עד סימן פ״ד סעיף ט׳
+day 81413 arukh_hashulchan	יורה דעה סימן ק״ה סעיפים ל״ו–מ״ג
+day 81510 arukh_hashulchan	יורה דעה סימן קפ״ג סעיפים נ׳–נ״ו
+day 81607 arukh_hashulchan	יורה דעה סימן קצ״ט סעיפים ב׳–י״א
+day 81704 arukh_hashulchan	יורה דעה סימן רס״ב סעיף ט״ז עד סימן רס״ג סעיף ג׳
+day 81801 arukh_hashulchan	יורה דעה סימן רצ״ג סעיפים א׳–ה׳
+day 81898 arukh_hashulchan	יורה דעה סימן של״ד סעיפים ל׳–ל״ז
+day 81995 arukh_hashulchan	חושן משפט סימן רס״ז סעיפים ה׳–י״ד
+day 82092 arukh_hashulchan	אורח חיים סימן מ״ז סעיף כ״א עד סימן מ״ח סעיף א׳
+day 82189 arukh_hashulchan	אורח חיים סימן קכ״ח סעיפים מ״ז–נ״ג
+day 82286 arukh_hashulchan	אורח חיים סימן קפ״ח סעיפים ט״ז–כ״ב
+day 82383 arukh_hashulchan	אורח חיים סימן רנ״ד סעיף ט״ז עד סימן רנ״ה סעיף ב׳
+day 82480 arukh_hashulchan	אורח חיים סימן ש״ה סעיפים י״ג–י״ח
+day 82577 arukh_hashulchan	אורח חיים סימן של״ד סעיפים כ׳–כ״ח
+day 82674 arukh_hashulchan	אורח חיים סימן שצ״ב סעיף י״א עד סימן שצ״ג סעיף ד׳
+day 82771 arukh_hashulchan	אורח חיים סימן תס״ז סעיפים כ״ה–ל״ג
+day 82868 arukh_hashulchan	אורח חיים סימן תקנ״א סעיפים ג׳–ט׳
+day 82965 arukh_hashulchan	אורח חיים סימן תר״מ סעיפים י״ג–י״ט
+day 83062 arukh_hashulchan	יורה דעה סימן פ״ז סעיף מ״ג עד סימן פ״ח סעיף ח׳
+day 83159 arukh_hashulchan	יורה דעה סימן ק״י סעיפים פ״ה–צ״ב
+day 83256 arukh_hashulchan	יורה דעה סימן קפ״ז סעיף צ״ב עד סימן קפ״ח סעיף ו׳
+day 83353 arukh_hashulchan	יורה דעה סימן ר״א סעיפים קפ״ח–קצ״ד
+day 83450 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים ע״ז–פ״ג
+day 83547 arukh_hashulchan	יורה דעה סימן רצ״ז סעיפים מ״ב–מ״ט
+day 83644 arukh_hashulchan	יורה דעה סימן שס״ו סעיף א׳ עד סימן שס״ח סעיף א׳
+day 83741 arukh_hashulchan	אורח חיים סימן ד׳ סעיפים ט׳–ט״ו
+day 83838 arukh_hashulchan	אורח חיים סימן ס״ו סעיף י״ז עד סימן ס״ח סעיף א׳
+day 83935 arukh_hashulchan	אורח חיים סימן ק״נ סעיפים א׳–ז׳
+day 84032 arukh_hashulchan	אורח חיים סימן ר״ח סעיפים ט׳–ט״ז
+day 84129 arukh_hashulchan	אורח חיים סימן רע״א סעיפים י״ג–י״ט
+day 84226 arukh_hashulchan	אורח חיים סימן שי״ב סעיפים א׳–ז׳
+day 84323 arukh_hashulchan	אורח חיים סימן שמ״ו סעיפים ו׳–י״ב
+day 84420 arukh_hashulchan	אורח חיים סימן תכ״ט סעיף ח׳ עד סימן תל״א סעיף ג׳
+day 84517 arukh_hashulchan	אורח חיים סימן תצ״ה סעיפים ט״ו–כ״א
+day 84614 arukh_hashulchan	אורח חיים סימן תקע״ו סעיף י״ט עד סימן תקע״ח סעיף ב׳
+day 84711 arukh_hashulchan	אורח חיים סימן תרס״ד סעיף י׳ עד סימן תרס״ו סעיף ד׳
+day 84808 arukh_hashulchan	יורה דעה סימן צ״ה סעיפים א׳–ח׳
+day 84905 arukh_hashulchan	יורה דעה סימן קט״ז סעיפים ה׳–י״א
+day 85002 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים ע״ב–ע״ט
+day 85099 arukh_hashulchan	יורה דעה סימן רמ״ה סעיפים ב׳–ח׳
+day 85196 arukh_hashulchan	יורה דעה סימן רע״ג סעיפים א׳–ז׳
+day 85293 arukh_hashulchan	יורה דעה סימן ש״ו סעיף כ״ב עד סימן ש״ח סעיף ג׳
+day 85390 arukh_hashulchan	יורה דעה סימן שפ״ט סעיף ח׳ עד סימן ש״צ סעיף ד׳
+day 85487 arukh_hashulchan	אורח חיים סימן כ׳ סעיף ד׳ עד סימן כ״ב סעיף ב׳
+day 85584 arukh_hashulchan	אורח חיים סימן צ״ב סעיף ט׳ עד סימן צ״ג סעיף ה׳
+day 85681 arukh_hashulchan	אורח חיים סימן קס״א סעיף ג׳ עד סימן קס״ב סעיף ב׳
+day 85778 arukh_hashulchan	אורח חיים סימן רל״ג סעיף י״ב עד סימן רל״ד סעיף ו׳
+day 85875 arukh_hashulchan	אורח חיים סימן רפ״ו סעיפים ט׳–י״ד
+day 85972 arukh_hashulchan	אורח חיים סימן שי״ח סעיפים מ״ז–נ״ד
+day 86069 arukh_hashulchan	אורח חיים סימן שס״ג סעיפים כ״ה–ל״ג
+day 86166 arukh_hashulchan	אורח חיים סימן תמ״ו סעיפים ד׳–י״א
+day 86263 arukh_hashulchan	אורח חיים סימן תק״ט סעיף י״ז עד סימן תק״י סעיף ז׳
+day 86360 arukh_hashulchan	אורח חיים סימן תר״ו סעיף א׳ עד סימן תר״ז סעיף ב׳
+day 86457 arukh_hashulchan	אורח חיים סימן תרצ״א סעיפים ו׳–י״א
+day 86554 arukh_hashulchan	יורה דעה סימן ק״א סעיפים י״א–י״ח
+day 86651 arukh_hashulchan	יורה דעה סימן ק״כ סעיפים מ״ט–נ״ו
+day 86748 arukh_hashulchan	יורה דעה סימן קצ״ו סעיפים י״ז–כ״ד
+day 86845 arukh_hashulchan	יורה דעה סימן רנ״ו סעיפים ח׳–י״ד
+day 86942 arukh_hashulchan	יורה דעה סימן רפ״ד סעיף ג׳ עד סימן רפ״ה סעיף ה׳
+day 87039 arukh_hashulchan	יורה דעה סימן שכ״ד סעיפים כ״ה–ל״א
+day 87136 arukh_hashulchan	אבן העזר סימן כ״ב סעיפים ד׳–ט״ו
+day 87233 arukh_hashulchan	אורח חיים סימן ל״ה סעיף ב׳ עד סימן ל״ו סעיף ח׳
+day 87330 arukh_hashulchan	אורח חיים סימן קי״ז סעיפים ג׳–ט׳
+day 87427 arukh_hashulchan	אורח חיים סימן קע״ז סעיף ו׳ עד סימן קע״ח סעיף א׳
+day 87524 arukh_hashulchan	אורח חיים סימן רמ״ז סעיפים א׳–ח׳
+day 87621 arukh_hashulchan	אורח חיים סימן ש״א סעיפים ס״ז–ע״ד
+day 87718 arukh_hashulchan	אורח חיים סימן שכ״ז סעיף ג׳ עד סימן שכ״ח סעיף ו׳
+day 87815 arukh_hashulchan	אורח חיים סימן שע״ו סעיף ח׳ עד סימן שע״ז סעיף ז׳
+day 87912 arukh_hashulchan	אורח חיים סימן תנ״ד סעיף י׳ עד סימן תנ״ה סעיף ו׳
+day 88009 arukh_hashulchan	אורח חיים סימן תקל״ג סעיף ז׳ עד סימן תקל״ד סעיף ט׳
+day 88106 arukh_hashulchan	אורח חיים סימן תר״ל סעיפים י״ט–כ״ה
+day 88203 arukh_hashulchan	יורה דעה סימן פ״ד סעיף צ״ג עד סימן פ״ה סעיף ז׳
+day 88300 arukh_hashulchan	יורה דעה סימן ק״ח סעיף י״ט עד סימן ק״ט סעיף ב׳
+day 88397 arukh_hashulchan	יורה דעה סימן קפ״ה סעיפים י״ט–כ״ז
+day 88494 arukh_hashulchan	יורה דעה סימן ר״א סעיפים ס״ח–ע״ד
+day 88591 arukh_hashulchan	יורה דעה סימן רס״ה סעיפים ל״ב–ל״ז
+day 88688 arukh_hashulchan	יורה דעה סימן רצ״ה סעיף י״ד עד סימן רצ״ו סעיף א׳
+day 88785 arukh_hashulchan	יורה דעה סימן שמ״א סעיפים י״ג–י״ט
+day 88882 arukh_hashulchan	חושן משפט סימן שס״ח סעיף א׳ עד סימן שס״ט סעיף ז׳
+day 88979 arukh_hashulchan	אורח חיים סימן נ״ה סעיף כ׳ עד סימן נ״ו סעיף ב׳
+day 89076 arukh_hashulchan	אורח חיים סימן קל״ה סעיפים י״ב–י״ט
+day 89173 arukh_hashulchan	אורח חיים סימן קצ״ט סעיף ד׳ עד סימן ר״א סעיף א׳
+day 89270 arukh_hashulchan	אורח חיים סימן רס״ג סעיפים ח׳–ט״ו
+day 89367 arukh_hashulchan	אורח חיים סימן ש״ח סעיפים ז׳–י״ג
+day 89464 arukh_hashulchan	אורח חיים סימן של״ח סעיף ט״ו עד סימן של״ט סעיף ח׳
+day 89561 arukh_hashulchan	אורח חיים סימן ת״ה סעיפים ד׳–י״ב
+day 89658 arukh_hashulchan	אורח חיים סימן תע״ג סעיפים י״ט–כ״ו
+day 89755 arukh_hashulchan	אורח חיים סימן תקנ״ט סעיף ט׳ עד סימן תק״ס סעיף ח׳
+day 89852 arukh_hashulchan	אורח חיים סימן תרמ״ח סעיפים כ״ט–ל״ז
+day 89949 arukh_hashulchan	יורה דעה סימן צ״א סעיף ל״ו עד סימן צ״ב סעיף ה׳
+day 90046 arukh_hashulchan	יורה דעה סימן קי״ב סעיפים י׳–י״ז
+day 90143 arukh_hashulchan	יורה דעה סימן קפ״ט סעיפים י״ז–כ״ג
+day 90240 arukh_hashulchan	יורה דעה סימן ר״מ סעיפים ל״ז–מ״ג
+day 90337 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים קנ״א–קנ״ז
+day 90434 arukh_hashulchan	יורה דעה סימן ש״א סעיפים ז׳–י״ג
+day 90531 arukh_hashulchan	יורה דעה סימן שע״ד סעיף ט״ו עד סימן שע״ה סעיף ב׳
+day 90628 arukh_hashulchan	אורח חיים סימן י׳ סעיפים ד׳–ט׳
+day 90725 arukh_hashulchan	אורח חיים סימן ע״ט סעיפים א׳–ט׳
+day 90822 arukh_hashulchan	אורח חיים סימן קנ״ד סעיפים ד׳–י׳
+day 90919 arukh_hashulchan	אורח חיים סימן רט״ז סעיף ח׳ עד סימן רי״ז סעיף א׳
+day 91016 arukh_hashulchan	אורח חיים סימן רע״ה סעיף ט״ו עד סימן רע״ו סעיף ה׳
+day 91113 arukh_hashulchan	אורח חיים סימן שט״ו סעיף ט״ז עד סימן שט״ז סעיף ד׳
+day 91210 arukh_hashulchan	אורח חיים סימן שנ״ה סעיף כ״א עד סימן שנ״ז סעיף א׳
+day 91307 arukh_hashulchan	אורח חיים סימן תל״ז סעיף ג׳ עד סימן תל״ח סעיף ד׳
+day 91404 arukh_hashulchan	אורח חיים סימן תצ״ח סעיפים ל׳–ל״ז
+day 91501 arukh_hashulchan	אורח חיים סימן תקפ״ו סעיפים כ״ו–ל״ג
+day 91598 arukh_hashulchan	אורח חיים סימן תרע״ה סעיף ה׳ עד סימן תרע״ו סעיף ו׳
+day 91695 arukh_hashulchan	יורה דעה סימן צ״ח סעיפים כ״ט–ל״ו
+day 91792 arukh_hashulchan	יורה דעה סימן קי״ח סעיפים ל״ה–מ׳
+day 91889 arukh_hashulchan	יורה דעה סימן קצ״א סעיפים כ״ג–ל׳
+day 91986 arukh_hashulchan	יורה דעה סימן רמ״ח סעיפים ב׳–ח׳
+day 92083 arukh_hashulchan	יורה דעה סימן רע״ו סעיפים י״ד–כ׳
+day 92180 arukh_hashulchan	יורה דעה סימן שט״ז סעיפים ח׳–י״ז
+day 92277 arukh_hashulchan	יורה דעה סימן שצ״ט סעיף כ׳ עד סימן ת׳ סעיף ה׳
+day 92374 arukh_hashulchan	אורח חיים סימן ל׳ סעיף ג׳ עד סימן ל״א סעיף ב׳
+day 92471 arukh_hashulchan	אורח חיים סימן ק״ד סעיפים ד׳–י״א
+day 92568 arukh_hashulchan	אורח חיים סימן קס״ח סעיפים ד׳–י״ב
+day 92665 arukh_hashulchan	אורח חיים סימן רמ״ב סעיפים י״ד–כ׳
+day 92762 arukh_hashulchan	אורח חיים סימן רצ״ו סעיף י״ז עד סימן רצ״ז סעיף ז׳
+day 92859 arukh_hashulchan	אורח חיים סימן ש״כ סעיף ל״ג עד סימן שכ״א סעיף ד׳
+day 92956 arukh_hashulchan	אורח חיים סימן שס״ו סעיפים י״א–י״ז
+day 93053 arukh_hashulchan	אורח חיים סימן תמ״ח סעיף כ״ז עד סימן ת״נ סעיף א׳
+day 93150 arukh_hashulchan	אורח חיים סימן תקט״ז סעיף ב׳ עד סימן תקי״ח סעיף ג׳
+day 93247 arukh_hashulchan	אורח חיים סימן תרי״ח סעיף י״ב עד סימן תרי״ט סעיף ד׳
+day 93344 arukh_hashulchan	יורה דעה סימן פ״ג סעיפים י׳–י״ט
+day 93441 arukh_hashulchan	יורה דעה סימן ק״ד סעיף ט״ז עד סימן ק״ה סעיף ז׳
+day 93538 arukh_hashulchan	יורה דעה סימן קפ״ג סעיפים י״ג–כ״א
+day 93635 arukh_hashulchan	יורה דעה סימן קצ״ח סעיפים נ״ג–ס״ב
+day 93732 arukh_hashulchan	יורה דעה סימן רנ״ט סעיפים ט׳–י״ד
+day 93829 arukh_hashulchan	יורה דעה סימן רפ״ט סעיפים י׳–ט״ז
+day 93926 arukh_hashulchan	יורה דעה סימן של״ג סעיפים ה׳–י״ב
+day 94023 arukh_hashulchan	חושן משפט סימן רס״ב סעיף כ״ג עד סימן רס״ג סעיף ד׳
+day 94120 arukh_hashulchan	אורח חיים סימן מ״ה סעיף א׳ עד סימן מ״ו סעיף ד׳
+day 94217 arukh_hashulchan	אורח חיים סימן קכ״ח סעיפים י״ב–י״ז
+day 94314 arukh_hashulchan	אורח חיים סימן קפ״ה סעיפים ז׳–י״ג
+day 94411 arukh_hashulchan	אורח חיים סימן רנ״ג סעיפים י״ט–כ״ה
+day 94508 arukh_hashulchan	אורח חיים סימן ש״ג סעיפים י״ד–כ׳
+day 94605 arukh_hashulchan	אורח חיים סימן של״א סעיפים ג׳–ט׳
+day 94702 arukh_hashulchan	אורח חיים סימן שפ״ו סעיף י״א עד סימן שפ״ז סעיף ב׳
+day 94799 arukh_hashulchan	אורח חיים סימן תס״ו סעיפים א׳–ט׳
+day 94896 arukh_hashulchan	אורח חיים סימן תקמ״ה סעיף י״ח עד סימן תקמ״ו סעיף ה׳
+day 94993 arukh_hashulchan	אורח חיים סימן תרל״ט סעיפים ג׳–י׳
+day 95090 arukh_hashulchan	יורה דעה סימן פ״ז סעיפים ז׳–י״ב
+day 95187 arukh_hashulchan	יורה דעה סימן ק״י סעיפים מ״ט–נ״ג
+day 95284 arukh_hashulchan	יורה דעה סימן קפ״ז סעיפים נ״ה–ס׳
+day 95381 arukh_hashulchan	יורה דעה סימן ר״א סעיפים קנ״א–קנ״ז
+day 95478 arukh_hashulchan	יורה דעה סימן רס״ז סעיפים מ״ד–מ״ט
+day 95575 arukh_hashulchan	יורה דעה סימן רצ״ז סעיפים א׳–ח׳
+day 95672 arukh_hashulchan	יורה דעה סימן ש״ס סעיף ב׳ עד סימן שס״ב סעיף ג׳
+day 95769 arukh_hashulchan	אורח חיים סימן א׳ סעיפים כ״ג–כ״ט
+day 95866 arukh_hashulchan	אורח חיים סימן ס״ב סעיף ז׳ עד סימן ס״ג סעיף ו׳
+day 95963 arukh_hashulchan	אורח חיים סימן קמ״ג סעיף ז׳ עד סימן קמ״ד סעיף ו׳
+day 96060 arukh_hashulchan	אורח חיים סימן ר״ד סעיף כ״ג עד סימן ר״ה סעיף א׳
+day 96157 arukh_hashulchan	אורח חיים סימן רס״ח סעיפים ב׳–ח׳
+day 96254 arukh_hashulchan	אורח חיים סימן ש״י סעיפים ז׳–י״ב
+day 96351 arukh_hashulchan	אורח חיים סימן שמ״ה סעיפים ט״ז–כ״ג
+day 96448 arukh_hashulchan	אורח חיים סימן תכ״ג סעיף ד׳ עד סימן תכ״ה סעיף ב׳
+day 96545 arukh_hashulchan	אורח חיים סימן תפ״ט סעיף ט״ו עד סימן ת״צ סעיף ה׳
+day 96642 arukh_hashulchan	אורח חיים סימן תק״ע סעיף ב׳ עד סימן תקע״ב סעיף ה׳
+day 96739 arukh_hashulchan	אורח חיים סימן תרנ״ז סעיף ב׳ עד סימן תרנ״ח סעיף ז׳
+day 96836 arukh_hashulchan	יורה דעה סימן צ״ד סעיפים א׳–ח׳
+day 96933 arukh_hashulchan	יורה דעה סימן קי״ד סעיף כ״א עד סימן קט״ו סעיף ב׳
+day 97030 arukh_hashulchan	יורה דעה סימן ק״צ סעיפים כ״ו–ל״ד
+day 97127 arukh_hashulchan	יורה דעה סימן רמ״ב סעיפים ס״א–ס״ח
+day 97224 arukh_hashulchan	יורה דעה סימן רע״א סעיפים י״ב–י״ח
+day 97321 arukh_hashulchan	יורה דעה סימן ש״ה סעיפים נ״א–ס׳
+day 97418 arukh_hashulchan	יורה דעה סימן ש״פ סעיף ל״ב עד סימן שפ״א סעיף ו׳
+day 97515 arukh_hashulchan	אורח חיים סימן ט״ו סעיפים ד׳–י״ב
+day 97612 arukh_hashulchan	אורח חיים סימן צ׳ סעיפים ז׳–י״ג
+day 97709 arukh_hashulchan	אורח חיים סימן קנ״ט סעיפים כ״ז–ל״ד
+day 97806 arukh_hashulchan	אורח חיים סימן ר״ל סעיף ג׳ עד סימן רל״א סעיף ו׳
+day 97903 arukh_hashulchan	אורח חיים סימן רפ״ד סעיפים א׳–ו׳
+day 98000 arukh_hashulchan	אורח חיים סימן שי״ח סעיפים י״ג–י״ח
+day 98097 arukh_hashulchan	אורח חיים סימן שס״ב סעיפים כ״ב–כ״ח
+day 98194 arukh_hashulchan	אורח חיים סימן תמ״ב סעיף ל״א עד סימן תמ״ג סעיף ו׳
+day 98291 arukh_hashulchan	אורח חיים סימן תק״ו סעיף ה׳ עד סימן תק״ז סעיף ה׳
+day 98388 arukh_hashulchan	אורח חיים סימן תקצ״ז סעיף ב׳ עד סימן ת״ר סעיף ג׳
+day 98485 arukh_hashulchan	אורח חיים סימן תרפ״ח סעיף י״ח עד סימן תרפ״ט סעיף ה׳
+day 98582 arukh_hashulchan	יורה דעה סימן צ״ט סעיפים ל״ו–מ״ג
+day 98679 arukh_hashulchan	יורה דעה סימן ק״כ סעיפים ט״ו–כ׳
+day 98776 arukh_hashulchan	יורה דעה סימן קצ״ד סעיף נ״ו עד סימן קצ״ה סעיף ז׳
+day 98873 arukh_hashulchan	יורה דעה סימן רנ״ב סעיף י׳ עד סימן רנ״ג סעיף ד׳
+day 98970 arukh_hashulchan	יורה דעה סימן רפ״א סעיף י״ד עד סימן רפ״ב סעיף ז׳

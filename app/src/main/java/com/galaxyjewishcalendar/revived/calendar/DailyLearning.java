@@ -44,7 +44,8 @@ public final class DailyLearning {
         CHOFETZ_CHAIM("chofetz_chaim", "חפץ חיים"),
         SHEMIRAT_HALASHON("shemirat_halashon", "שמירת הלשון"),
         TANYA("tanya", "תניא יומי"),
-        TEHILLIM("tehillim", "תהילים לפי ימי החודש");
+        TEHILLIM("tehillim", "תהילים לפי ימי החודש"),
+        ARUKH_HASHULCHAN("arukh_hashulchan", "ערוך השולחן היומי");
 
         public final String id, label;
 

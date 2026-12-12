@@ -95,6 +95,7 @@ public class DailyLearningTest {
         assertEquals("חלק א׳, שער התבונה, פרק ג׳, קטעים א׳–ב׳", LEARNING.of(Cycle.SHEMIRAT_HALASHON, d));
         assertEquals("לקוטי אמרים פרק ד׳", LEARNING.of(Cycle.TANYA, d));
         assertEquals("תהילים א׳–ט׳", LEARNING.of(Cycle.TEHILLIM, d));
+        assertEquals("אורח חיים סימן שצ״ט סעיף י״ג עד סימן ת״א סעיף ב׳", LEARNING.of(Cycle.ARUKH_HASHULCHAN, d));
     }
 
     @Test public void noYerushalmiOnYomKippurAndTishaBav() {

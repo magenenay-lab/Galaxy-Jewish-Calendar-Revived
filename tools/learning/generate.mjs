@@ -199,6 +199,20 @@ function chapRange(b, e) {
     return `פרק ${g(a.k)} קטע ${g(a.s)} עד פרק ${g(z.k)} קטע ${g(z.s)}`;
 }
 
+function arukh(r) {
+    const part = he(r.k);
+    const [b, e] = String(r.v).split('-');
+    const [sa, ka] = b.split('.');
+    if (e === undefined) return ka === undefined ? `${part} סימן ${g(sa)}` : `${part} סימן ${g(sa)} סעיף ${g(ka)}`;
+    if (!e.includes('.')) {
+        if (ka === undefined) return `${part} ${items('סימן', 'סימנים', sa, e)}`;
+        return `${part} סימן ${g(sa)} ${items('סעיף', 'סעיפים', ka, e)}`;
+    }
+    const [sb, kb] = e.split('.');
+    if (ka === undefined) return `${part} סימן ${g(sa)} עד סימן ${g(sb)} סעיף ${g(kb)}`;
+    return `${part} סימן ${g(sa)} סעיף ${g(ka)} עד סימן ${g(sb)} סעיף ${g(kb)}`;
+}
+
 // ---------- the schedules ----------
 const mishnaIndex = new L.MishnaYomiIndex();
 const nachIndex = new L.NachYomiIndex();
@@ -226,6 +240,7 @@ const SCHEDULES = [
     { id: 'shemirat_halashon', kind: 'hebrew', fn: h => shemiratHaLashon(L.shemiratHaLashon(h)) },
     { id: 'tanya', kind: 'tanya', fn: h => tanya(L.tanyaYomi(h)) },
     { id: 'tehillim', kind: 'hebrew', fn: h => psalms(L.dailyPsalms(h)) },
+    { id: 'arukh_hashulchan', kind: 'cycle', start: startOf(new Date(2020, 4, 28), L.arukhHaShulchanYomi), fn: h => arukh(L.arukhHaShulchanYomi(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it
