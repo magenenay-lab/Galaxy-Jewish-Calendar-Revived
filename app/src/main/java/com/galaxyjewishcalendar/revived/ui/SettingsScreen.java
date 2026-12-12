@@ -351,12 +351,23 @@ public final class SettingsScreen extends LinearLayout {
     }
 
     /** One small, quiet line: this app is a modified version of free software, as its licence (GPL-3.0) requires it to state. */
+    /** This edition's public source (GPL-3.0): the fork's branch that holds it. */
+    static final String SOURCE_URL = "https://github.com/magenenay-lab/Galaxy-Jewish-Calendar-Revived/tree/magen-einai";
+
+    /** The licence in one small line; a tap opens the source code. */
     private TextView licenseLine() {
         TextView t = Widgets.text(ctx, 12, Colors.DISABLED_TEXT, Typeface.DEFAULT);
-        t.setText("מבוסס על תוכנה חופשית, עם שינויים, ברישיון GPL-3.0. קוד המקור זמין לפי בקשה. טבלאות הלימוד היומי נוצרו מ־hebcal (רישיון BSD).");
+        t.setText("מבוסס על תוכנה חופשית, עם שינויים, ברישיון GPL-3.0. קוד המקור פתוח: github.com/magenenay-lab. טבלאות הלימוד היומי נוצרו מ־hebcal (רישיון BSD).");
         t.setGravity(Gravity.CENTER);
         t.setLineSpacing(0, 1.1f);
-        t.setPadding(Ui.dpi(ctx, 24), Ui.dpi(ctx, 16), Ui.dpi(ctx, 24), 0);
+        t.setPadding(Ui.dpi(ctx, 24), Ui.dpi(ctx, 16), Ui.dpi(ctx, 24), Ui.dpi(ctx, 4));
+        t.setContentDescription("קוד המקור של האפליקציה, ברישיון GPL-3.0. לחיצה פותחת אותו בדפדפן");
+        t.setBackground(Ui.ripple(ctx, 0x00000000, 12));
+        t.setClickable(true);
+        t.setOnClickListener(v -> {
+            try { ctx.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(SOURCE_URL)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
+            catch (android.content.ActivityNotFoundException e) { /* no browser: nothing happens */ }
+        });
         return t;
     }
 
