@@ -34,7 +34,10 @@ public final class DailyLearning {
         AMUD("amud", "עמוד יומי (דרשו)"),
         MISHNA("mishna", "משנה יומית"),
         PEREK("perek", "פרק יומי במשנה"),
-        NACH("nach", "נ״ך יומי");
+        NACH("nach", "נ״ך יומי"),
+        RAMBAM1("rambam1", "רמב״ם, פרק אחד ליום"),
+        RAMBAM3("rambam3", "רמב״ם, שלושה פרקים ליום"),
+        SEFER_HAMITZVOT("sefer_hamitzvot", "ספר המצוות");
 
         public final String id, label;
 

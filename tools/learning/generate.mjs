@@ -49,9 +49,72 @@ function mishna(pair) {
 
 const chapter = r => `${he(r.k)} פרק ${g(r.v)}`;
 
+/**
+ * A Rambam reading as a range. Most are chapters (a number, or "8-9"). The first days of the cycle read the introduction:
+ * "Transmission of the Oral Law" and the two lists of mitzvot are counted in items, and the overview of the work as
+ * "book:item" ("1:1-4:8" is books 1 to 4).
+ */
+const RAMBAM_ITEMS = new Set(['Transmission of the Oral Law', 'Positive Mitzvot', 'Negative Mitzvot']);
+const RAMBAM_BOOKS = 'Overview of Mishneh Torah Contents';
+function rambamPart(r) {
+    const [a, b] = String(r.perek).split('-');
+    const num = x => Number(String(x).split(':')[0]);
+    return { name: r.name, from: num(a), to: num(b ?? a) };
+}
+function rambamText(x) {
+    if (x.name === RAMBAM_BOOKS) return `${he(x.name)}, ספרים ${range(x.from, x.to)}`;
+    if (RAMBAM_ITEMS.has(x.name)) return `${he(x.name)} ${range(x.from, x.to)}`;
+    return `${he(x.name)} ${x.from === x.to ? 'פרק' : 'פרקים'} ${range(x.from, x.to)}`;
+}
+
+const rambam1 = r => rambamText(rambamPart(r));
+
+function rambam3(list) {
+    const groups = [];
+    for (const r of list) {
+        const x = rambamPart(r);
+        const last = groups[groups.length - 1];
+        if (last && last.name === x.name && last.to + 1 === x.from) last.to = x.to;
+        else groups.push(x);
+    }
+    return groups.map(rambamText).join('; ');
+}
+
+const SHM_TEXT = {
+    'Maimonides’ Introduction to Sefer Hamitzvot': 'הקדמת הרמב״ם לספר המצוות',
+    'Principle 1-3': 'שורשים א׳–ג׳',
+    'Principle 4-9': 'שורשים ד׳–ט׳',
+    'Principle 10-14': 'שורשים י׳–י״ד',
+    'Nusach HaTefila': 'נוסח התפילה',
+    'Order of Prayer': 'סדר התפילות',
+    'Text of the Haggadah': 'נוסח ההגדה',
+    'Laws of Megillah and Chanukah Chapters 1-2': 'הלכות מגילה וחנוכה פרקים א׳–ב׳',
+    'Laws of Megillah and Chanukah Chapters 3-4': 'הלכות מגילה וחנוכה פרקים ג׳–ד׳',
+};
+function seferHaMitzvot(r) {
+    const parts = [];
+    for (const t of r.reading.split(', ')) {
+        const m = /^([PN])(\d+)$/.exec(t);
+        const kind = m ? (m[1] === 'P' ? 'מצוות עשה' : 'מצוות לא תעשה') : null;
+        const last = parts[parts.length - 1];
+        if (m && last && last.kind === kind) last.items.push(g(m[2]));
+        else if (m) parts.push({ kind, items: [g(m[2])] });
+        else if (SHM_TEXT[t]) parts.push({ text: SHM_TEXT[t] });
+        else throw new Error(`unknown Sefer HaMitzvot entry ${t}`);
+    }
+    return parts.map(p => (p.text ? p.text : `${p.kind} ${p.items.join(', ')}`)).join('; ');
+}
+
 // ---------- the schedules ----------
 const mishnaIndex = new L.MishnaYomiIndex();
 const nachIndex = new L.NachYomiIndex();
+/** The first day a schedule has a reading: from a few days before the given date, the first one the library accepts. */
+function startOf(d, fn) {
+    for (let a = greg2abs(d) - 3; a < greg2abs(d) + 4; a++) {
+        try { fn(new HDate(a)); return a; } catch { /* before the start */ }
+    }
+    throw new Error(`no start near ${d}`);
+}
 
 /** id: file name and the key the app stores; label: what the app shows; fn: hebcal reading to Hebrew, or null for "none today". */
 const SCHEDULES = [
@@ -62,6 +125,9 @@ const SCHEDULES = [
     { id: 'mishna', kind: 'cycle', start: L.mishnaYomiStart, fn: h => mishna(mishnaIndex.lookup(h)) },
     { id: 'perek', kind: 'cycle', start: L.perekYomiStart, fn: h => chapter(L.perekYomi(h)) },
     { id: 'nach', kind: 'cycle', start: L.nachYomiStart, fn: h => chapter(nachIndex.lookup(h)) },
+    { id: 'rambam1', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.dailyRambam1), fn: h => rambam1(L.dailyRambam1(h)) },
+    { id: 'rambam3', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.dailyRambam3), fn: h => rambam3(L.dailyRambam3(h)) },
+    { id: 'sefer_hamitzvot', kind: 'cycle', start: startOf(new Date(1984, 3, 29), L.seferHaMitzvot), fn: h => seferHaMitzvot(L.seferHaMitzvot(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it

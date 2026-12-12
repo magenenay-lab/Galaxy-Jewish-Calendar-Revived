@@ -88,6 +88,9 @@ public class DailyLearningTest {
         assertEquals("נגעים פרק ז׳ משנה ה׳ עד פרק ח׳ משנה א׳", LEARNING.of(Cycle.MISHNA, d));
         assertEquals("ראש השנה פרק ב׳", LEARNING.of(Cycle.PEREK, d));
         assertEquals("יחזקאל פרק ל״ח", LEARNING.of(Cycle.NACH, d));
+        assertEquals("הלכות שחיטה פרק י״ד", LEARNING.of(Cycle.RAMBAM1, d));
+        assertEquals("הלכות נחלות פרקים ט׳–י״א", LEARNING.of(Cycle.RAMBAM3, d));
+        assertEquals("מצוות עשה רמ״ח", LEARNING.of(Cycle.SEFER_HAMITZVOT, d));
     }
 
     @Test public void noYerushalmiOnYomKippurAndTishaBav() {
