@@ -51,6 +51,7 @@ const chapter = r => `${he(r.k)} פרק ${g(r.v)}`;
 
 // ---------- the schedules ----------
 const mishnaIndex = new L.MishnaYomiIndex();
+const nachIndex = new L.NachYomiIndex();
 
 /** id: file name and the key the app stores; label: what the app shows; fn: hebcal reading to Hebrew, or null for "none today". */
 const SCHEDULES = [
@@ -60,6 +61,7 @@ const SCHEDULES = [
     { id: 'amud', kind: 'cycle', start: L.dirshuAmudYomiStart, fn: h => amud(L.calculateDirshuAmud(h)) },
     { id: 'mishna', kind: 'cycle', start: L.mishnaYomiStart, fn: h => mishna(mishnaIndex.lookup(h)) },
     { id: 'perek', kind: 'cycle', start: L.perekYomiStart, fn: h => chapter(L.perekYomi(h)) },
+    { id: 'nach', kind: 'cycle', start: L.nachYomiStart, fn: h => chapter(nachIndex.lookup(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it
