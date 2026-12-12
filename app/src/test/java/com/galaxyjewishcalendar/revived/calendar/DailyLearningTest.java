@@ -85,6 +85,8 @@ public class DailyLearningTest {
         assertEquals("סנהדרין נ״ג", LEARNING.of(Cycle.YERUSHALMI, d));
         assertEquals("כתובות ל״ז", LEARNING.of(Cycle.YERUSHALMI_OZ, d));
         assertEquals("סוכה כ״ח ע״ב", LEARNING.of(Cycle.AMUD, d));
+        assertEquals("נגעים פרק ז׳ משנה ה׳ עד פרק ח׳ משנה א׳", LEARNING.of(Cycle.MISHNA, d));
+        assertEquals("ראש השנה פרק ב׳", LEARNING.of(Cycle.PEREK, d));
     }
 
     @Test public void noYerushalmiOnYomKippurAndTishaBav() {

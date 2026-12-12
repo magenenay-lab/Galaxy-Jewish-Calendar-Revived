@@ -30,13 +30,27 @@ const g = n => {
     if (!Number.isInteger(v) || v <= 0) throw new Error(`not a number: ${n}`);
     return gematriya(v);
 };
+const same = (a, b) => b === undefined || String(a) === String(b);
+const range = (a, b) => (same(a, b) ? g(a) : `${g(a)}–${g(b)}`);
 
 // ---------- the Hebrew wording of each schedule ----------
 const daf = r => `${he(r.name)} ${g(r.blatt)}`;
 
 const amud = r => `${he(r.name)} ${g(r.amud)} ע״${r.side === 'a' ? 'א' : 'ב'}`;
 
+function mishna(pair) {
+    const [a, b] = pair;
+    const [ca, ma] = a.v.split(':');
+    const [cb, mb] = b.v.split(':');
+    if (a.k === b.k && ca === cb) return `${he(a.k)} פרק ${g(ca)}, משניות ${range(ma, mb)}`;
+    const second = a.k === b.k ? `פרק ${g(cb)} משנה ${g(mb)}` : `${he(b.k)} פרק ${g(cb)} משנה ${g(mb)}`;
+    return `${he(a.k)} פרק ${g(ca)} משנה ${g(ma)} עד ${second}`;
+}
+
+const chapter = r => `${he(r.k)} פרק ${g(r.v)}`;
+
 // ---------- the schedules ----------
+const mishnaIndex = new L.MishnaYomiIndex();
 
 /** id: file name and the key the app stores; label: what the app shows; fn: hebcal reading to Hebrew, or null for "none today". */
 const SCHEDULES = [
@@ -44,6 +58,8 @@ const SCHEDULES = [
     { id: 'yerushalmi', kind: 'vilna', start: L.vilna.startAbs, fn: h => { const r = L.yerushalmiYomi(h, L.vilna); return r ? daf(r) : null; } },
     { id: 'yerushalmi_oz', kind: 'cycle', start: L.schottenstein.startAbs, fn: h => daf(L.yerushalmiYomi(h, L.schottenstein)) },
     { id: 'amud', kind: 'cycle', start: L.dirshuAmudYomiStart, fn: h => amud(L.calculateDirshuAmud(h)) },
+    { id: 'mishna', kind: 'cycle', start: L.mishnaYomiStart, fn: h => mishna(mishnaIndex.lookup(h)) },
+    { id: 'perek', kind: 'cycle', start: L.perekYomiStart, fn: h => chapter(L.perekYomi(h)) },
 ];
 
 const LIMIT = greg2abs(new Date(2241, 0, 1)); // the app's calendar ends in 2240 (Hebrew 6000); every table is checked up to it

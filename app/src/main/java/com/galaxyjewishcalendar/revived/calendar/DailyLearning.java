@@ -31,7 +31,9 @@ public final class DailyLearning {
         BAVLI("bavli", "דף יומי בבלי"),
         YERUSHALMI("yerushalmi", "ירושלמי יומי (וילנא)"),
         YERUSHALMI_OZ("yerushalmi_oz", "ירושלמי יומי (עוז והדר)"),
-        AMUD("amud", "עמוד יומי (דרשו)");
+        AMUD("amud", "עמוד יומי (דרשו)"),
+        MISHNA("mishna", "משנה יומית"),
+        PEREK("perek", "פרק יומי במשנה");
 
         public final String id, label;
 
