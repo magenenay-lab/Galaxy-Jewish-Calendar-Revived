@@ -6,7 +6,10 @@ import android.view.ViewGroup;
 import com.galaxyjewishcalendar.revived.calendar.MonthModel;
 import java.time.LocalDate;
 
-/** The 5 or 6 week rows of day cells. Fills the space it is given; 3 dp gaps; column 0 (Sunday) is at the right in RTL. */
+/**
+ * The 5 or 6 week rows of day cells. Fills the space it is given; 3 dp gaps; column 0 (Sunday) is at the right in RTL. Asked for its
+ * natural height (inside the month screen's scrolling page), it is as tall as its rows at the smallest readable cell.
+ */
 public final class MonthGrid extends ViewGroup {
     public interface OnDay { void onDay(LocalDate date); }
 
@@ -29,6 +32,9 @@ public final class MonthGrid extends ViewGroup {
 
     public void setOnDay(OnDay l) { listener = l; }
 
+    /** The smallest day cell: the big date of the small tiers with 6 dp above and below it, growing with the user's font size. */
+    public static int minCellPx(Context c) { return Math.round(Ui.sp(c, CellView.SMALL_DATE_SP) + Ui.dp(c, 12)); }
+
     public void setModel(MonthModel m, CellStyle style) {
         rows = m.rows;
         shown = m.cells.size();
@@ -49,7 +55,8 @@ public final class MonthGrid extends ViewGroup {
     }
 
     @Override protected void onMeasure(int wSpec, int hSpec) {
-        setMeasuredDimension(resolveSize(0, wSpec), resolveSize(0, hSpec));
+        int natural = rows * minCellPx(getContext()) + (rows - 1) * Ui.dpi(getContext(), 3);
+        setMeasuredDimension(resolveSize(0, wSpec), resolveSize(natural, hSpec));
     }
 
     @Override protected void onLayout(boolean changed, int l, int t, int r, int b) {

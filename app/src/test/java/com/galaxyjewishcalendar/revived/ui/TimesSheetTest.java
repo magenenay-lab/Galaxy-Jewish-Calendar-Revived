@@ -24,9 +24,10 @@ public class TimesSheetTest extends AppDriver {
         idle();
     }
 
-    private <T extends View> T first(Class<T> type) {
+    /** The first view of that type on show inside {@code in} (the month screen under the card has a scrolling page too). */
+    private <T extends View> T first(Class<T> type, View in) {
         List<View> out = new ArrayList<>();
-        walk(activity.getWindow().getDecorView(), out);
+        walk(in, out);
         for (View v : out) if (type.isInstance(v) && v.isShown()) return type.cast(v);
         throw new AssertionError("no " + type.getSimpleName());
     }
@@ -194,7 +195,7 @@ public class TimesSheetTest extends AppDriver {
 
     @Test public void opensScrolledToTheNowLine() {
         open(20 * 60);
-        ScrollView sv = first(ScrollView.class);
+        ScrollView sv = first(ScrollView.class, timesSheet());
         assertTrue("scrolled down to now, was " + sv.getScrollY(), sv.getScrollY() > 0);
         assertTrue("the now line is on screen", top(nowLine(), sheet()) > 0 && top(nowLine(), sheet()) < sheet().getHeight());
     }
@@ -258,7 +259,7 @@ public class TimesSheetTest extends AppDriver {
 
     @Test public void pullingTheTitleDownClosesEvenWhenTheListIsScrolled() {
         open(20 * 60);
-        assertTrue(first(ScrollView.class).getScrollY() > 0);
+        assertTrue(first(ScrollView.class, timesSheet()).getScrollY() > 0);
         Sheet sheet = sheet();
         View title = need("זמני היום", true, 0);
         float x = sheet.getWidth() / 2f, y = top(title, sheet) + title.getHeight() / 2f;
@@ -271,7 +272,7 @@ public class TimesSheetTest extends AppDriver {
     @Test public void pullingTheScrolledListScrollsInsteadOfClosing() {
         open(20 * 60);
         Sheet sheet = sheet();
-        ScrollView sv = first(ScrollView.class);
+        ScrollView sv = first(ScrollView.class, timesSheet());
         int before = sv.getScrollY();
         float x = sheet.getWidth() / 2f, y = sheet.getHeight() * 0.4f;
         drag(sheet, x, y, x, y + 400, 6, 200);

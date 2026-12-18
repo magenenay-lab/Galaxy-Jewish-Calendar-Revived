@@ -127,6 +127,8 @@ System font for everything you read in sentences: title 20 sp bold, body 17 sp, 
 
 Spacing steps are 4, 8, 12, 16, 20, 24 dp. Touch targets are at least 48 dp. A page body has 12 to 16 dp side padding, a card 20 dp. Every title bar is 56 dp high.
 
+The month grid fills the space between the month bar and the day's card, and shows less in each day as it gets shorter (the tiers in `ui/Tier.java`). It never gets smaller than a readable day, the big date with 6 dp above and below it (`MonthGrid.minCellPx`, growing with the font size): on a screen too short for that (a small phone, a large display size or font), the page below the top bar scrolls instead, and the day's card is reached by scrolling.
+
 **Leave enough margin, always.** Nothing touches an edge, a line or a neighbour. Inside a card: at least 14 dp of padding on every side, and 10 to 14 dp above and below a separating line. Between a card and what is around it: 12 dp. Between groups (a date block and a card, a card and a list): 16 dp. Text next to a line or a box edge gets at least 8 dp. When unsure, give more room, not less; a design that looks tight or "broken" is fixed with space, not by shrinking text. Check every new screen at a large font size too.
 
 ## Elevation & Depth

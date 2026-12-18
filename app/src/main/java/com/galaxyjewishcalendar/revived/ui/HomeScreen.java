@@ -11,6 +11,7 @@ import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 import com.galaxyjewishcalendar.revived.Prefs;
 import com.galaxyjewishcalendar.revived.R;
@@ -23,7 +24,11 @@ import com.galaxyjewishcalendar.revived.zmanim.MomentTimes;
 import com.kosherjava.zmanim.util.GeoLocation;
 import java.time.LocalDate;
 
-/** The month screen: top bar, month/year bar, weekday row, day grid and the bottom card for the selected day. */
+/**
+ * The month screen: top bar, month/year bar, weekday row, day grid and the bottom card for the selected day. Below the top bar the
+ * page scrolls, but only on a screen too short for the month at a readable size: there the days keep their size (see
+ * {@link MonthGrid#minCellPx}) and the card is reached by scrolling; on any other screen the grid takes every spare dp.
+ */
 public final class HomeScreen extends LinearLayout {
     /** Screens and sheets that come in later phases. */
     public interface Host {
@@ -127,11 +132,19 @@ public final class HomeScreen extends LinearLayout {
         end.addView(iconButton(R.drawable.ic_events, "אירועי היום", 44, Colors.TEXT, v -> host().openEvents()));
         end.addView(iconButton(R.drawable.ic_more, "עוד", 44, Colors.TEXT, v -> host().openMenu()));
 
+        // ---- below the top bar: one page that fills the screen, and scrolls only when the month cannot fit at a readable size
+        ScrollView page = new ScrollView(c);
+        page.setFillViewport(true); // content shorter than the screen is stretched to it, so the grid gets the spare height
+        LinearLayout content = new LinearLayout(c);
+        content.setOrientation(VERTICAL);
+        page.addView(content, new ScrollView.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+        addView(page, new LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
+
         // ---- month / year bar
         LinearLayout nav = new LinearLayout(c);
         nav.setGravity(Gravity.CENTER_VERTICAL);
         nav.setPadding(Ui.dpi(c, 8), Ui.dpi(c, 8), Ui.dpi(c, 8), Ui.dpi(c, 6));
-        addView(nav, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+        content.addView(nav, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
         nav.addView(iconButton(R.drawable.ic_chev2_right, "שנה אחורה", 44, Colors.TEXT, v -> shiftYear(-1)));
         nav.addView(iconButton(R.drawable.ic_chev_right, "חודש אחורה", 44, Colors.TEXT, v -> shiftMonth(-1)));
         monthBtn = titleButton();
@@ -145,7 +158,7 @@ public final class HomeScreen extends LinearLayout {
         LinearLayout body = new LinearLayout(c);
         body.setOrientation(VERTICAL);
         body.setPadding(Ui.dpi(c, 4), 0, Ui.dpi(c, 4), Ui.dpi(c, 8));
-        addView(body, new LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
+        content.addView(body, new LayoutParams(LayoutParams.MATCH_PARENT, 0, 1));
 
         LinearLayout wd = new LinearLayout(c); // the weekday letters stand on the page itself, quiet, like the head of a printed luach
         String[] letters = {"א׳", "ב׳", "ג׳", "ד׳", "ה׳", "ו׳", "ש׳"};
@@ -190,7 +203,7 @@ public final class HomeScreen extends LinearLayout {
         card.setPadding(Ui.dpi(c, 20), Ui.dpi(c, 14), Ui.dpi(c, 20), Ui.dpi(c, 16));
         card.setClipToPadding(false);
         card.setClipChildren(false); // the next-event row slides up from below its slot
-        addView(card, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+        content.addView(card, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
 
         LinearLayout row = new LinearLayout(c);
         row.setGravity(Gravity.TOP);

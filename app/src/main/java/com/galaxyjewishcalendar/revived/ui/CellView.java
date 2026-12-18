@@ -18,6 +18,9 @@ import com.galaxyjewishcalendar.revived.calendar.MonthModel;
  * holiday name (or a dot) at the bottom. A real View per day so TalkBack gets one focusable button per day.
  */
 public final class CellView extends View {
+    /** Size of the big date in the small tiers (C and D), in sp; the larger tiers use 25. */
+    static final int SMALL_DATE_SP = 23;
+
     private final Paint bg = new Paint(Paint.ANTI_ALIAS_FLAG), edge = new Paint(Paint.ANTI_ALIAS_FLAG), ring = new Paint(Paint.ANTI_ALIAS_FLAG), dot = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final TextPaint main = new TextPaint(Paint.ANTI_ALIAS_FLAG), sub = new TextPaint(Paint.ANTI_ALIAS_FLAG), label = new TextPaint(Paint.ANTI_ALIAS_FLAG);
     private final RectF rect = new RectF();
@@ -82,7 +85,7 @@ public final class CellView extends View {
         this.twoLines = twoLines;
         String desc = cell.description + (cell.today ? ", היום" : "") + (cell.selected ? ", נבחר" : "") + (cell.hasEvents ? ", יש אירועים" : "");
         setContentDescription(desc);
-        float big = style.tier == Tier.C || style.tier == Tier.D ? 23 : 25;
+        float big = style.tier == Tier.C || style.tier == Tier.D ? SMALL_DATE_SP : 25;
         main.setTextSize(Ui.sp(getContext(), big));
         labelLayout = null;
         invalidate();
