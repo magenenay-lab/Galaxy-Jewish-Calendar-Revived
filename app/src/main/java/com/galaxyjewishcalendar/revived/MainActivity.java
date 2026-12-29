@@ -29,6 +29,7 @@ public class MainActivity extends Activity implements HomeScreen.Host {
     private com.galaxyjewishcalendar.revived.place.PlaceProvider place;
     private FrameLayout root;
     private static final String STATE_DAY = "day";
+    private boolean night, lookStale; // the phone's dark mode as the screen was built; a new one still to be drawn
 
     /** A screen 600 dp wide or more (the usual tablet limit) may rotate; narrower ones stay portrait. */
     public static boolean mayRotate(int smallestWidthDp) { return smallestWidthDp >= 600; }
@@ -37,6 +38,7 @@ public class MainActivity extends Activity implements HomeScreen.Host {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         prefs = new Prefs(this);
+        night = isNight(getResources().getConfiguration());
         Colors.apply(this, prefs.themeMode()); // light, dark or automatic, from the in-app appearance setting; a change recreates the screen
         com.galaxyjewishcalendar.revived.ui.Fonts.init(this);
         // phones stay portrait (the manifest says so, and the month grid has no room sideways); a tablet or an unfolded foldable may rotate
@@ -90,7 +92,7 @@ public class MainActivity extends Activity implements HomeScreen.Host {
         root.addView(agenda, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
         place = new com.galaxyjewishcalendar.revived.place.PlaceProvider(this, prefs);
         home.setPlace(place.current());
-        if (savedInstanceState != null && savedInstanceState.containsKey(STATE_DAY)) home.goTo(LocalDate.ofEpochDay(savedInstanceState.getLong(STATE_DAY))); // a font or dark-mode change recreates the screen: stay on the day
+        if (savedInstanceState != null && savedInstanceState.containsKey(STATE_DAY)) home.goTo(LocalDate.ofEpochDay(savedInstanceState.getLong(STATE_DAY))); // a font-size change or a new look recreates the screen: stay on the day
         if (!place.hasPermission() && !prefs.askedLocation()) { prefs.setAskedLocation(); place.requestPermission(this); }
         events = new EventsController(this, root, home);
         zmanReminders = new ZmanRemindersController(this, root, place::current, home::mode, prefs);
@@ -110,8 +112,35 @@ public class MainActivity extends Activity implements HomeScreen.Host {
             return insets;
         });
         setContentView(root);
+        root.getViewTreeObserver().addOnGlobalLayoutListener(this::redrawWhenFree); // whatever closes on top is a layout
         lightBars();
         registerBack();
+    }
+
+    private static boolean isNight(android.content.res.Configuration c) {
+        return (c.uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK) == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    /**
+     * The phone switched dark / light. The manifest keeps the screen alive for it (rebuilding it would close whatever is open and
+     * lose what was typed): with the appearance on automatic the new colours are drawn once nothing is open; light or dark chosen
+     * in the app need nothing.
+     */
+    @Override public void onConfigurationChanged(android.content.res.Configuration c) {
+        super.onConfigurationChanged(c);
+        lookStale = prefs.themeMode() == Prefs.THEME_AUTO && isNight(c) != night;
+        redrawWhenFree();
+    }
+
+    /** A new look waits until the month is alone on screen: a form, a card, settings or the bar with "ביטול" would be lost. */
+    private void redrawWhenFree() {
+        if (!lookStale) return;
+        for (int i = 0; i < root.getChildCount(); i++) {
+            View v = root.getChildAt(i);
+            if (v != home && v.getVisibility() == View.VISIBLE) return;
+        }
+        lookStale = false;
+        recreate(); // the month comes back on the same day (onSaveInstanceState)
     }
 
     /** Dark status and navigation icons on the light theme, light ones on the dark theme. */

@@ -100,7 +100,7 @@ components:
 
 ## Overview
 
-A calm, high-contrast calendar for people who do not see well, in the Magen Einai and Netluk edition. Nothing flashes, nothing is faint, every target is large. The app is Hebrew and always right to left; the start of a line is the right edge. It is light or dark as the phone is set: `Colors.apply` picks the set before any screen is built, and the screen is rebuilt when the phone switches.
+A calm, high-contrast calendar for people who do not see well, in the Magen Einai and Netluk edition. Nothing flashes, nothing is faint, every target is large. The app is Hebrew and always right to left; the start of a line is the right edge. It is light or dark as the phone is set: `Colors.apply` picks the set before any screen is built. When the phone switches, the screen is not thrown away: with the appearance on automatic it is built again in the new set only once the month is alone on screen (no form, card, settings or undo bar open), so nothing typed or undoable is lost; with light or dark chosen in the app nothing changes.
 
 The source of truth in code is `ui/Colors.java`, `ui/Fonts.java`, `ui/Motion.java`, `ui/Ui.java`, `ui/Widgets.java` and `ui/TopBar.java`. This file lists the main values and rules; when you change one, update the other in the same commit. Do not put a new colour, duration or radius in a screen: add it to those files first.
 
